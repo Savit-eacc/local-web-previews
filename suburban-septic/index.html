@@ -4,22 +4,23 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Suburban Septic Service | Medina, Summit, Lorain &amp; Cuyahoga Counties, OH</title>
-  <meta name="description" content="Family-owned septic pumping, real estate inspections, system design &amp; installation, aerators, and sump pumps across Northeast Ohio for over 39 years." />
+  <meta name="description" content="Family-owned septic pumping, real estate inspections, system design and installation, aerators, and sump pumps across Northeast Ohio for over 39 years." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #f5f8f6;
+      --bg: #f4f7f5;
       --surface: #ffffff;
-      --forest: #0b3b2e;
-      --forest-deep: #07281f;
+      --emerald-deep: #06251d;
+      --emerald: #0b3b2e;
       --teal: #0f766e;
       --teal-soft: #e6f4f1;
-      --ink: #11241d;
+      --gold: #d4af37;
+      --gold-light: #f0d77a;
+      --ink: #10241d;
       --muted: #4b655a;
-      --border: #d5e2dc;
-      --accent: #d97706;
+      --border: #d2e0da;
       --radius: 18px;
       --ease: cubic-bezier(0.22, 1, 0.36, 1);
     }
@@ -36,339 +37,295 @@
     }
     a { color: inherit; text-decoration: none; }
     h1, h2, .serif { font-family: "Fraunces", Georgia, serif; letter-spacing: -0.02em; }
-    .container { width: 100%; max-width: 1180px; margin: 0 auto; padding: 0 22px; }
+    .crest-font { font-family: "Cinzel", Georgia, serif; letter-spacing: 0.14em; }
+    .container { width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 22px; }
 
     .scroll-progress {
-      position: fixed;
-      top: 0;
-      left: 0;
-      height: 3px;
-      width: 0%;
-      z-index: 90;
-      background: linear-gradient(90deg, var(--teal), #34d399);
+      position: fixed; top: 0; left: 0; height: 3px; width: 0%; z-index: 90;
+      background: linear-gradient(90deg, var(--gold), #34d399, var(--gold-light));
     }
     .preview-bar {
-      background: var(--forest-deep);
-      color: #d1fae5;
+      background: #041913;
+      border-bottom: 1px solid rgba(212, 175, 55, 0.25);
+      color: #d8ece4;
       font-size: 12px;
       text-align: center;
       padding: 8px 14px;
     }
+    .preview-bar strong { color: var(--gold-light); }
 
-    /* Header */
     header {
-      position: sticky;
-      top: 0;
-      z-index: 60;
-      background: rgba(245, 248, 246, 0.86);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-      border-bottom: 1px solid var(--border);
-      transition: background 0.25s, box-shadow 0.25s;
+      position: sticky; top: 0; z-index: 60;
+      background: rgba(6, 37, 29, 0.86);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      color: #f4faf7;
+      border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+      transition: background 0.25s;
     }
-    header.scrolled {
-      background: rgba(255, 255, 255, 0.94);
-      box-shadow: 0 8px 28px rgba(11, 59, 46, 0.06);
-    }
+    header.scrolled { background: rgba(6, 37, 29, 0.96); }
     .nav { display: flex; align-items: center; justify-content: space-between; padding: 13px 0; gap: 16px; }
-    .brand { display: flex; align-items: center; gap: 11px; }
-    .brand-mark {
-      width: 38px;
-      height: 38px;
-      border-radius: 11px;
-      background: linear-gradient(135deg, var(--forest), var(--teal));
-      display: grid;
-      place-items: center;
-      color: #d1fae5;
-      flex-shrink: 0;
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .crest-mark {
+      width: 40px; height: 40px; border-radius: 11px;
+      border: 1px solid rgba(212, 175, 55, 0.6);
+      background: linear-gradient(135deg, rgba(212, 175, 55, 0.2), rgba(15, 118, 110, 0.25));
+      display: grid; place-items: center; color: var(--gold-light); flex-shrink: 0;
     }
-    .brand-name { font-weight: 800; font-size: 17px; color: var(--forest); line-height: 1.1; }
-    .brand-sub { font-size: 11px; color: var(--muted); }
-    .nav-links { display: flex; gap: 24px; font-size: 14px; font-weight: 600; color: var(--muted); }
-    .nav-links a { transition: color 0.2s; }
-    .nav-links a:hover { color: var(--forest); }
+    .brand-name { font-family: "Cinzel", serif; font-weight: 700; font-size: 16px; letter-spacing: 0.08em; line-height: 1.1; }
+    .brand-sub { font-size: 11px; color: #b5d1c6; }
+    .nav-links { display: flex; gap: 24px; font-size: 14px; font-weight: 600; color: #c7ddd4; }
+    .nav-links a:hover { color: var(--gold-light); }
     .nav-cta {
-      background: var(--forest);
-      color: #fff;
-      font-weight: 700;
-      font-size: 14px;
-      padding: 10px 18px;
-      border-radius: 11px;
-      white-space: nowrap;
-      transition: transform 0.2s var(--ease), background 0.2s;
+      position: relative; overflow: hidden;
+      background: linear-gradient(135deg, var(--gold-light), #b58d1f);
+      color: #072219; font-weight: 800; font-size: 14px;
+      padding: 10px 18px; border-radius: 11px; white-space: nowrap;
+      box-shadow: 0 8px 22px rgba(212, 175, 55, 0.28);
+      transition: transform 0.2s var(--ease);
     }
-    .nav-cta:hover { background: var(--teal); transform: translateY(-2px); }
+    .nav-cta:hover { transform: translateY(-2px); }
 
-    /* Hero with subtle animated topographic contours */
+    /* Full-bleed royal estate hero */
     .hero {
       position: relative;
-      padding: 66px 0 64px;
-      background: linear-gradient(180deg, #e7f2ed 0%, var(--bg) 100%);
-      border-bottom: 1px solid var(--border);
+      min-height: 680px;
+      padding: 72px 0 68px;
+      color: #f6fbf8;
       overflow: hidden;
+      display: flex;
+      align-items: center;
+      border-bottom: 2px solid rgba(212, 175, 55, 0.35);
+    }
+    .hero-photo {
+      position: absolute; inset: 0;
+      background: url("./assets/hero.jpg") center center / cover no-repeat;
+      transform: scale(1.04);
+      animation: kenBurns 22s ease-in-out infinite alternate;
+    }
+    .hero-scrim {
+      position: absolute; inset: 0;
+      background:
+        linear-gradient(100deg, rgba(5, 29, 22, 0.92) 0%, rgba(6, 37, 29, 0.78) 52%, rgba(6, 37, 29, 0.62) 100%),
+        radial-gradient(circle at 20% 20%, rgba(212, 175, 55, 0.14), transparent 55%);
     }
     .topo-bg {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      opacity: 0.42;
-      pointer-events: none;
-      animation: topoDrift 18s ease-in-out infinite alternate;
+      position: absolute; inset: 0; width: 100%; height: 100%;
+      opacity: 0.28; pointer-events: none;
     }
     .hero-grid {
-      position: relative;
-      z-index: 2;
-      display: grid;
-      grid-template-columns: 1.08fr 0.92fr;
-      gap: 44px;
-      align-items: start;
+      position: relative; z-index: 3;
+      display: grid; grid-template-columns: 1.08fr 0.92fr; gap: 44px; align-items: start;
     }
-    .badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: #fff;
-      border: 1px solid #b6d6c9;
-      color: var(--forest);
-      font-weight: 700;
-      font-size: 12px;
-      padding: 7px 14px;
-      border-radius: 999px;
+    .royal-crest {
+      display: inline-flex; align-items: center; gap: 10px;
+      padding: 7px 16px; border-radius: 999px;
+      border: 1px solid rgba(212, 175, 55, 0.58);
+      background: rgba(6, 37, 29, 0.65);
+      backdrop-filter: blur(8px);
+      color: var(--gold-light);
+      font-family: "Cinzel", serif;
+      font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase;
       margin-bottom: 20px;
-      box-shadow: 0 4px 14px rgba(11, 59, 46, 0.06);
     }
     h1 {
-      font-size: clamp(38px, 4.9vw, 58px);
+      font-size: clamp(38px, 4.9vw, 60px);
       line-height: 1.05;
-      color: var(--forest-deep);
+      color: #fff;
       margin-bottom: 18px;
+      text-shadow: 0 4px 24px rgba(0, 0, 0, 0.35);
     }
-    h1 em { font-style: italic; color: var(--teal); font-weight: 600; }
-    .hero-lead { font-size: 17px; color: var(--muted); max-width: 540px; margin-bottom: 28px; }
+    h1 em { font-style: italic; color: var(--gold-light); font-weight: 600; }
+    .hero-lead { font-size: 17px; color: #d6e8e0; max-width: 540px; margin-bottom: 28px; }
     .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 30px; }
     .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 13px 22px;
-      border-radius: 12px;
-      font-weight: 700;
-      font-size: 15px;
-      font-family: inherit;
-      border: 1px solid transparent;
-      cursor: pointer;
+      position: relative; overflow: hidden;
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 14px 23px; border-radius: 12px; font-weight: 800; font-size: 15px;
+      font-family: inherit; border: 1px solid transparent; cursor: pointer;
       transition: transform 0.2s var(--ease), box-shadow 0.2s, background 0.2s;
     }
-    .btn-primary {
-      background: var(--forest);
-      color: #fff;
-      box-shadow: 0 12px 26px rgba(11, 59, 46, 0.2);
+    .btn-gold {
+      background: linear-gradient(135deg, var(--gold-light), #b58d1f);
+      color: #062118;
+      box-shadow: 0 12px 28px rgba(212, 175, 55, 0.28);
     }
-    .btn-primary:hover { background: var(--teal); transform: translateY(-2px); box-shadow: 0 16px 32px rgba(15, 118, 110, 0.28); }
-    .btn-outline { background: #fff; border-color: var(--border); color: var(--forest); }
-    .btn-outline:hover { border-color: var(--teal); transform: translateY(-2px); }
+    .btn-gold::after, .nav-cta::after {
+      content: ""; position: absolute; top: 0; left: -120%; width: 65%; height: 100%;
+      background: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.45), transparent);
+      transform: skewX(-24deg);
+      animation: sheen 5.5s ease-in-out infinite;
+    }
+    .btn-gold:hover { transform: translateY(-2px); box-shadow: 0 16px 34px rgba(212, 175, 55, 0.4); }
+    .btn-glass {
+      background: rgba(255, 255, 255, 0.1);
+      border-color: rgba(255, 255, 255, 0.28);
+      color: #fff;
+      backdrop-filter: blur(8px);
+    }
+    .btn-glass:hover { background: rgba(255, 255, 255, 0.18); transform: translateY(-2px); }
 
     .stats-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; max-width: 520px; }
     .stat-card {
-      background: rgba(255, 255, 255, 0.85);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 14px;
-      backdrop-filter: blur(8px);
+      background: rgba(6, 37, 29, 0.72);
+      border: 1px solid rgba(212, 175, 55, 0.3);
+      border-radius: 14px; padding: 14px; backdrop-filter: blur(8px);
     }
-    .stat-num { font-family: "Fraunces", serif; font-size: 28px; font-weight: 700; color: var(--forest); line-height: 1.05; }
-    .stat-lbl { font-size: 12px; color: var(--muted); margin-top: 2px; }
+    .stat-num { font-family: "Fraunces", serif; font-size: 28px; font-weight: 700; color: var(--gold-light); line-height: 1.05; }
+    .stat-lbl { font-size: 12px; color: #cde2d9; margin-top: 2px; }
 
     /* Estimator Card */
     .quote-card {
-      background: var(--surface);
-      border: 1px solid rgba(15, 118, 110, 0.22);
+      background: rgba(255, 255, 255, 0.97);
+      color: var(--ink);
+      border: 1px solid rgba(212, 175, 55, 0.5);
       border-radius: 22px;
       padding: 28px;
-      box-shadow: 0 28px 65px rgba(11, 59, 46, 0.12);
+      box-shadow: 0 32px 75px rgba(0, 0, 0, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.9);
     }
-    .quote-card h2 { font-size: 27px; color: var(--forest-deep); margin-bottom: 4px; }
-    .card-sub { font-size: 13px; color: var(--muted); margin-bottom: 16px; }
+    .quote-card h2 { font-size: 27px; color: var(--emerald-deep); margin-bottom: 4px; }
+    .card-sub { font-size: 13px; color: var(--muted); margin-bottom: 15px; }
     .pos-badge {
-      display: none;
-      margin-bottom: 12px;
-      background: #fef3c7;
-      border: 1px solid #fcd34d;
-      color: #92400e;
-      font-size: 12px;
-      font-weight: 700;
-      padding: 7px 11px;
-      border-radius: 9px;
+      display: none; margin-bottom: 12px;
+      background: #fef3c7; border: 1px solid #f59e0b; color: #92400e;
+      font-size: 12px; font-weight: 700; padding: 7px 11px; border-radius: 9px;
     }
     .pos-badge.show { display: block; animation: fadeIn 0.25s var(--ease); }
     label { display: block; font-size: 12px; font-weight: 700; color: var(--ink); margin-bottom: 5px; }
     select, input {
-      width: 100%;
-      border: 1px solid var(--border);
-      background: #f8fbf9;
-      color: var(--ink);
-      border-radius: 11px;
-      padding: 11px 12px;
-      font-size: 14px;
-      font-family: inherit;
-      outline: none;
+      width: 100%; border: 1px solid var(--border); background: #f8fbf9; color: var(--ink);
+      border-radius: 11px; padding: 11px 12px; font-size: 14px; font-family: inherit; outline: none;
       transition: border-color 0.2s, box-shadow 0.2s;
     }
     select:focus, input:focus { border-color: var(--teal); box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.14); }
-    .field { margin-bottom: 13px; }
+    .field { margin-bottom: 12px; }
     .row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
     .tank-pills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
     .tank-pill {
-      padding: 9px 6px;
-      border-radius: 10px;
-      border: 1px solid var(--border);
-      background: #f8fbf9;
-      font-size: 12px;
-      font-weight: 700;
-      color: var(--muted);
-      cursor: pointer;
-      text-align: center;
+      padding: 9px 6px; border-radius: 10px; border: 1px solid var(--border); background: #f8fbf9;
+      font-size: 12px; font-weight: 700; color: var(--muted); cursor: pointer; text-align: center;
       transition: all 0.2s var(--ease);
     }
     .tank-pill small { display: block; font-weight: 500; font-size: 10px; opacity: 0.85; }
     .tank-pill.active {
-      background: var(--teal-soft);
-      border-color: var(--teal);
-      color: var(--forest);
+      background: var(--teal-soft); border-color: var(--teal); color: var(--emerald-deep);
       box-shadow: 0 4px 12px rgba(15, 118, 110, 0.12);
     }
     .est-box {
-      background: linear-gradient(135deg, #ecfdf5, #f0fdfa);
-      border: 1px solid #99f6e4;
-      border-radius: 14px;
-      padding: 15px 17px;
-      margin: 15px 0;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 10px;
+      background: linear-gradient(135deg, #ecfdf5, #fefce8);
+      border: 1px solid rgba(212, 175, 55, 0.45);
+      border-radius: 14px; padding: 14px 16px; margin: 14px 0;
+      display: flex; justify-content: space-between; align-items: center; gap: 10px;
     }
     .est-val {
-      font-family: "Fraunces", serif;
-      font-size: 30px;
-      font-weight: 700;
-      color: var(--forest);
+      font-family: "Fraunces", serif; font-size: 30px; font-weight: 700; color: var(--emerald-deep);
       transition: transform 0.2s var(--ease);
     }
     .est-val.pop { transform: scale(1.06); }
     .confirm {
-      display: none;
-      margin-top: 12px;
-      background: #dcfce7;
-      border: 1px solid #86efac;
-      color: #14532d;
-      padding: 12px 14px;
-      border-radius: 11px;
-      font-size: 13px;
+      display: none; margin-top: 12px; background: #dcfce7; border: 1px solid #86efac;
+      color: #14532d; padding: 12px 14px; border-radius: 11px; font-size: 13px;
     }
 
-    /* County ticker */
-    .county-strip {
-      background: var(--forest);
-      color: #d1fae5;
-      padding: 14px 0;
-      overflow: hidden;
-    }
+    .county-strip { background: var(--emerald-deep); color: var(--gold-light); padding: 14px 0; overflow: hidden; border-bottom: 1px solid rgba(212, 175, 55, 0.25); }
     .marquee {
-      display: flex;
-      width: max-content;
-      gap: 42px;
-      animation: marquee 26s linear infinite;
-      font-size: 13px;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
+      display: flex; width: max-content; gap: 42px; animation: marquee 26s linear infinite;
+      font-family: "Cinzel", serif; font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
     }
     .marquee span { display: inline-flex; align-items: center; gap: 10px; white-space: nowrap; }
-    .marquee span::before { content: "●"; color: #34d399; font-size: 8px; }
+    .marquee span::before { content: "◆"; color: #34d399; font-size: 9px; }
 
-    /* Sections */
-    section { padding: 76px 0; border-bottom: 1px solid var(--border); }
-    .kicker { font-size: 12px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--teal); margin-bottom: 8px; }
-    .sec-title { font-size: clamp(30px, 4vw, 44px); color: var(--forest-deep); line-height: 1.08; margin-bottom: 10px; }
+    /* Filigree divider */
+    .gold-rule {
+      display: flex; align-items: center; gap: 14px; max-width: 240px; margin-bottom: 12px;
+      color: #b58d1f; font-size: 11px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase;
+    }
+    .gold-rule::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, var(--gold), transparent); }
+
+    section { padding: 78px 0; border-bottom: 1px solid var(--border); position: relative; }
+    .subtle-topo {
+      background-image: radial-gradient(rgba(11, 59, 46, 0.055) 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+    .sec-title { font-size: clamp(31px, 4.1vw, 46px); color: var(--emerald-deep); line-height: 1.08; margin-bottom: 10px; }
     .sec-lead { color: var(--muted); max-width: 630px; margin-bottom: 34px; font-size: 16px; }
+
+    /* Fleet Showcase */
+    .showcase {
+      display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 40px; align-items: center;
+    }
+    .photo-frame {
+      position: relative; border-radius: 22px; overflow: hidden;
+      border: 2px solid rgba(212, 175, 55, 0.55);
+      box-shadow: 0 28px 60px rgba(6, 37, 29, 0.2);
+      aspect-ratio: 16 / 10;
+    }
+    .photo-frame img {
+      width: 100%; height: 100%; object-fit: cover; display: block;
+      transition: transform 0.65s var(--ease);
+    }
+    .photo-frame:hover img { transform: scale(1.04); }
+    .photo-caption {
+      position: absolute; left: 16px; bottom: 16px; right: 16px;
+      background: rgba(6, 37, 29, 0.82); backdrop-filter: blur(8px);
+      border: 1px solid rgba(212, 175, 55, 0.4);
+      border-radius: 12px; padding: 11px 14px; color: #f1f8f5;
+      display: flex; justify-content: space-between; align-items: center; font-size: 13px;
+    }
+    .photo-caption strong { color: var(--gold-light); }
+
     .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
     .tile {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 25px;
-      transition: transform 0.25s var(--ease), box-shadow 0.25s, border-color 0.25s;
+      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 25px; transition: transform 0.25s var(--ease), box-shadow 0.25s, border-color 0.25s;
     }
-    .tile:hover {
-      transform: translateY(-5px);
-      border-color: #8cc4b5;
-      box-shadow: 0 18px 36px rgba(11, 59, 46, 0.08);
-    }
+    .tile:hover { transform: translateY(-5px); border-color: var(--gold); box-shadow: 0 18px 38px rgba(11, 59, 46, 0.09); }
     .icon-circle {
-      width: 44px;
-      height: 44px;
-      border-radius: 12px;
-      background: var(--teal-soft);
-      color: var(--teal);
-      display: grid;
-      place-items: center;
-      margin-bottom: 14px;
+      width: 44px; height: 44px; border-radius: 12px;
+      background: linear-gradient(135deg, var(--teal-soft), #fef9c3);
+      color: var(--emerald); display: grid; place-items: center; margin-bottom: 14px;
+      border: 1px solid rgba(212, 175, 55, 0.3);
     }
-    .tile h3 { font-size: 18px; color: var(--forest); margin-bottom: 7px; }
+    .tile h3 { font-size: 18px; color: var(--emerald-deep); margin-bottom: 7px; }
     .tile p { font-size: 14px; color: var(--muted); }
 
-    /* Process */
-    .process-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
-    .process-step {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 26px;
-    }
-    .process-num { font-family: "Fraunces", serif; font-size: 38px; color: rgba(15, 118, 110, 0.28); line-height: 1; margin-bottom: 10px; }
-    .process-step h3 { font-size: 19px; color: var(--forest); margin-bottom: 6px; }
-    .process-step p { font-size: 14px; color: var(--muted); }
-
-    /* FAQ */
     .faq-list { max-width: 820px; display: grid; gap: 12px; }
     .faq-item { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; }
-    .faq-item.open { border-color: var(--teal); }
+    .faq-item.open { border-color: var(--gold); }
     .faq-q {
-      width: 100%; background: none; border: none; color: var(--forest-deep);
+      width: 100%; background: none; border: none; color: var(--emerald-deep);
       text-align: left; padding: 18px 20px; font-size: 16px; font-weight: 700; font-family: inherit;
       display: flex; justify-content: space-between; align-items: center; cursor: pointer; gap: 14px;
     }
-    .faq-plus { color: var(--teal); font-size: 22px; transition: transform 0.25s var(--ease); }
+    .faq-plus { color: #b58d1f; font-size: 22px; transition: transform 0.25s var(--ease); }
     .faq-item.open .faq-plus { transform: rotate(45deg); }
     .faq-a { max-height: 0; overflow: hidden; transition: max-height 0.3s var(--ease); }
     .faq-a p { padding: 0 20px 18px; color: var(--muted); font-size: 14px; }
 
-    footer { padding: 46px 0 90px; color: var(--muted); font-size: 14px; background: #edf3f0; }
+    footer { padding: 48px 0 92px; color: #b8cfc5; font-size: 14px; background: var(--emerald-deep); border-top: 2px solid rgba(212, 175, 55, 0.35); }
     .footer-grid { display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 24px; }
-    .footer-grid h4 { color: var(--forest); margin-bottom: 8px; font-size: 15px; }
+    .footer-grid h4 { color: var(--gold-light); margin-bottom: 8px; font-family: "Cinzel", serif; font-size: 15px; letter-spacing: 0.08em; }
 
     .mobile-bar {
       display: none; position: fixed; bottom: 0; left: 0; right: 0;
-      background: rgba(255, 255, 255, 0.96); backdrop-filter: blur(10px);
-      border-top: 1px solid var(--border); padding: 10px 14px; gap: 10px; z-index: 70;
+      background: rgba(6, 37, 29, 0.96); backdrop-filter: blur(10px);
+      border-top: 1px solid rgba(212, 175, 55, 0.35); padding: 10px 14px; gap: 10px; z-index: 70;
     }
-    .mobile-bar a { flex: 1; text-align: center; padding: 12px; border-radius: 11px; font-weight: 700; font-size: 14px; }
+    .mobile-bar a { flex: 1; text-align: center; padding: 12px; border-radius: 11px; font-weight: 800; font-size: 14px; }
 
     [data-reveal] { opacity: 0; transform: translateY(20px); transition: opacity 0.6s var(--ease), transform 0.6s var(--ease); }
     [data-reveal].is-visible { opacity: 1; transform: translateY(0); }
 
-    @keyframes topoDrift { from { transform: translateY(0) scale(1); } to { transform: translateY(-14px) scale(1.03); } }
+    @keyframes kenBurns { from { transform: scale(1.03); } to { transform: scale(1.1); } }
+    @keyframes sheen { 0%, 62% { left: -120%; } 100% { left: 145%; } }
     @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
     @keyframes fadeIn { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: translateY(0); } }
 
     @media (max-width: 960px) {
-      .hero-grid, .grid-3, .process-grid, .footer-grid { grid-template-columns: 1fr; }
+      .hero-grid, .showcase, .grid-3, .footer-grid { grid-template-columns: 1fr; }
       .nav-links { display: none; }
       .mobile-bar { display: flex; }
-      .hero { padding: 40px 0 46px; }
+      .hero { min-height: auto; padding: 44px 0 48px; }
       section { padding: 54px 0; }
     }
     @media (prefers-reduced-motion: reduce) {
@@ -379,22 +336,22 @@
 </head>
 <body>
   <div class="scroll-progress" id="scrollProgress"></div>
-  <div class="preview-bar"><strong>Studio Redesign Preview</strong> prepared for Suburban Septic Service (Medina, OH) — instant estimate &amp; 4-county scheduler</div>
+  <div class="preview-bar"><strong>Royal Studio Preview</strong> prepared for Suburban Septic Service (Medina, OH) · instant quote &amp; 4-county scheduler</div>
 
   <header id="siteHeader">
     <div class="container nav">
       <a class="brand" href="#top">
-        <div class="brand-mark">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+        <div class="crest-mark">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
         </div>
         <div>
-          <div class="brand-name">Suburban Septic Service</div>
+          <div class="brand-name">SUBURBAN SEPTIC</div>
           <div class="brand-sub">4229 Beck Road · Medina, OH · 39+ Years</div>
         </div>
       </a>
       <nav class="nav-links">
+        <a href="#fleet">Our Care</a>
         <a href="#services">Services</a>
-        <a href="#process">How It Works</a>
         <a href="#faq">FAQ</a>
       </nav>
       <a class="nav-cta" href="tel:3307224262">Call (330) 722-4262</a>
@@ -403,20 +360,20 @@
 
   <main id="top">
     <div class="hero">
+      <div class="hero-photo" aria-hidden="true"></div>
+      <div class="hero-scrim" aria-hidden="true"></div>
       <svg class="topo-bg" viewBox="0 0 1440 700" fill="none" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-        <path d="M-80 540 C 260 430, 480 620, 820 470 S 1240 280, 1520 380" stroke="#0f766e" stroke-width="1.3" opacity="0.28"/>
-        <path d="M-80 480 C 280 360, 520 560, 860 400 S 1260 210, 1520 310" stroke="#0f766e" stroke-width="1.2" opacity="0.22"/>
-        <path d="M-80 420 C 310 300, 560 490, 900 330 S 1280 140, 1520 240" stroke="#0b3b2e" stroke-width="1.1" opacity="0.16"/>
-        <path d="M-80 600 C 240 500, 450 670, 790 540 S 1220 350, 1520 450" stroke="#0b3b2e" stroke-width="1.1" opacity="0.18"/>
+        <path d="M-80 540 C 260 430, 480 620, 820 470 S 1240 280, 1520 380" stroke="#d4af37" stroke-width="1.2" opacity="0.35"/>
+        <path d="M-80 460 C 280 340, 520 540, 860 380 S 1260 190, 1520 290" stroke="#34d399" stroke-width="1" opacity="0.28"/>
       </svg>
       <div class="container hero-grid">
         <div data-reveal>
-          <div class="badge">Family-Owned in Northeast Ohio for Over 39 Years</div>
-          <h1>Dependable septic care, <em>quoted clearly</em> in 30 seconds.</h1>
-          <p class="hero-lead">From routine tank pumping and real estate inspections to full system design, aerators, and commercial grease traps — trusted across Medina, Summit, Lorain, and Cuyahoga Counties.</p>
+          <div class="royal-crest">♛ Est. 39+ Years · Northeast Ohio</div>
+          <h1>Dependable estate &amp; home septic care, <em>quoted in 30 seconds.</em></h1>
+          <p class="hero-lead">Family-owned wastewater specialists protecting homes and commercial properties across Medina, Summit, Lorain, and Cuyahoga Counties with spotless service and honest pricing.</p>
           <div class="actions">
-            <a class="btn btn-primary" href="#quote">Get Instant Estimate →</a>
-            <a class="btn btn-outline" href="tel:3307224262">Call (330) 722-4262</a>
+            <a class="btn btn-gold" href="#quote">Get Instant Estimate →</a>
+            <a class="btn btn-glass" href="tel:3307224262">Call (330) 722-4262</a>
           </div>
           <div class="stats-row">
             <div class="stat-card">
@@ -436,7 +393,7 @@
 
         <aside class="quote-card" id="quote" data-reveal style="transition-delay:110ms;">
           <h2>Instant Septic Estimator</h2>
-          <p class="card-sub">Choose your service, county, and tank size for an immediate Northeast Ohio ballpark range.</p>
+          <p class="card-sub">Select your service, county, and tank size for an immediate Northeast Ohio range.</p>
           <div class="pos-badge" id="posBadge">📋 Real Estate Priority: Written inspection reports prepared for buyers, sellers &amp; Ohio agents.</div>
           <form id="septicForm">
             <div class="field">
@@ -480,7 +437,7 @@
               <div><label for="sphone">Phone</label><input id="sphone" type="tel" required placeholder="(330) 555-0148" /></div>
             </div>
             <div class="field"><label for="saddr">Service City / ZIP</label><input id="saddr" required placeholder="Medina, OH 44256" /></div>
-            <button type="submit" class="btn btn-primary" style="width:100%;">Request Scheduling Callback</button>
+            <button type="submit" class="btn btn-gold" style="width:100%;">Request Scheduling Callback</button>
             <div class="confirm" id="septicConfirm"></div>
           </form>
         </aside>
@@ -489,102 +446,55 @@
 
     <div class="county-strip">
       <div class="marquee">
-        <span>Medina County</span>
-        <span>Summit County</span>
-        <span>Lorain County</span>
-        <span>Cuyahoga County</span>
-        <span>Mon–Fri 8AM–5PM</span>
-        <span>Over 39 Years Experience</span>
-        <span>Medina County</span>
-        <span>Summit County</span>
-        <span>Lorain County</span>
-        <span>Cuyahoga County</span>
-        <span>Mon–Fri 8AM–5PM</span>
-        <span>Over 39 Years Experience</span>
+        <span>Medina County</span><span>Summit County</span><span>Lorain County</span><span>Cuyahoga County</span>
+        <span>Mon–Fri 8AM–5PM</span><span>39+ Years Excellence</span>
+        <span>Medina County</span><span>Summit County</span><span>Lorain County</span><span>Cuyahoga County</span>
+        <span>Mon–Fri 8AM–5PM</span><span>39+ Years Excellence</span>
       </div>
     </div>
 
+    <section id="fleet" class="subtle-topo">
+      <div class="container showcase">
+        <div class="photo-frame" data-reveal>
+          <img src="./assets/craft.jpg" alt="Spotless emerald and chrome utility service truck on a wooded Ohio estate driveway" loading="lazy" />
+          <div class="photo-caption">
+            <span><strong>Northeast Ohio Fleet</strong> · Clean, on-time arrival</span>
+            <span>4229 Beck Rd, Medina</span>
+          </div>
+        </div>
+        <div data-reveal style="transition-delay:100ms;">
+          <div class="gold-rule">Standard of Care</div>
+          <h2 class="sec-title">Respect for your lawn, driveway &amp; peace of mind.</h2>
+          <p style="color:var(--muted);font-size:16px;margin-bottom:20px;">For more than 39 years, homeowners, real estate agents, and commercial property managers across Northeast Ohio have trusted Suburban Septic Service to handle essential below-ground work cleanly and honestly.</p>
+          <a class="btn btn-gold" href="#quote">Schedule Service Now →</a>
+        </div>
+      </div>
+    </section>
+
     <section id="services">
       <div class="container">
-        <div class="kicker" data-reveal>Full-Service Wastewater</div>
+        <div class="gold-rule" data-reveal>Full-Service Wastewater</div>
         <h2 class="sec-title" data-reveal>Everything Below Ground, Handled Right</h2>
-        <p class="sec-lead" data-reveal>Affordable, clean, county-compliant service for homeowners, commercial properties, and real estate transactions.</p>
+        <p class="sec-lead" data-reveal>County-compliant pumping, inspections, and equipment replacement backed by nearly four decades of local expertise.</p>
         <div class="grid-3">
-          <article class="tile" data-reveal>
-            <div class="icon-circle"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg></div>
-            <h3>Septic Cleaning &amp; Plans</h3>
-            <p>Thorough residential &amp; commercial tank pumping plus recurring maintenance plans to protect your leach field.</p>
-          </article>
-          <article class="tile" data-reveal style="transition-delay:70ms;">
-            <div class="icon-circle"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div>
-            <h3>Real Estate Inspections</h3>
-            <p>Point-of-sale and residential septic inspections documenting tank, baffle, and system condition clearly.</p>
-          </article>
-          <article class="tile" data-reveal style="transition-delay:140ms;">
-            <div class="icon-circle"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
-            <h3>System Design &amp; Install</h3>
-            <p>Complete new septic installations and replacements engineered to Northeast Ohio health department standards.</p>
-          </article>
-          <article class="tile" data-reveal>
-            <div class="icon-circle"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4"/></svg></div>
-            <h3>Aerators &amp; Compressors</h3>
-            <p>Fast troubleshooting and replacement when your aerobic system alarm sounds or air pressure drops.</p>
-          </article>
-          <article class="tile" data-reveal style="transition-delay:70ms;">
-            <div class="icon-circle"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div>
-            <h3>Sump Pump Replacement</h3>
-            <p>Heavy-duty effluent and basement sump pump installs built for Ohio spring thaws and storm surges.</p>
-          </article>
-          <article class="tile" data-reveal style="transition-delay:140ms;">
-            <div class="icon-circle"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></div>
-            <h3>Grease Traps &amp; Snaking</h3>
-            <p>Scheduled commercial grease trap cleanings and main sewer line snaking with straightforward pricing.</p>
-          </article>
+          <article class="tile" data-reveal><div class="icon-circle"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg></div><h3>Septic Cleaning &amp; Plans</h3><p>Thorough residential &amp; commercial tank pumping plus recurring maintenance plans to protect your leach field.</p></article>
+          <article class="tile" data-reveal style="transition-delay:70ms;"><div class="icon-circle"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div><h3>Real Estate Inspections</h3><p>Point-of-sale and residential septic inspections documenting tank, baffle, and system condition clearly.</p></article>
+          <article class="tile" data-reveal style="transition-delay:140ms;"><div class="icon-circle"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div><h3>System Design &amp; Install</h3><p>Complete new septic installations and replacements engineered to Northeast Ohio health department standards.</p></article>
+          <article class="tile" data-reveal><div class="icon-circle"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></svg></div><h3>Aerators &amp; Compressors</h3><p>Fast troubleshooting and replacement when your aerobic system alarm sounds or air pressure drops.</p></article>
+          <article class="tile" data-reveal style="transition-delay:70ms;"><div class="icon-circle"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div><h3>Sump Pump Replacement</h3><p>Heavy-duty effluent and basement sump pump installs built for Ohio spring thaws and storm surges.</p></article>
+          <article class="tile" data-reveal style="transition-delay:140ms;"><div class="icon-circle"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></div><h3>Grease Traps &amp; Snaking</h3><p>Scheduled commercial grease trap cleanings and main sewer line snaking with straightforward pricing.</p></article>
         </div>
       </div>
     </section>
 
-    <section id="process" style="background:#edf4f1;">
+    <section id="faq" class="subtle-topo">
       <div class="container">
-        <div class="kicker" data-reveal>Simple Process</div>
-        <h2 class="sec-title" data-reveal>Quote → Dispatch → Clean &amp; Documented</h2>
-        <div class="process-grid">
-          <div class="process-step" data-reveal>
-            <div class="process-num">01</div>
-            <h3>Pick Your Service</h3>
-            <p>Use the estimator above to send your county, approximate tank size, and best phone number in under 30 seconds.</p>
-          </div>
-          <div class="process-step" data-reveal style="transition-delay:80ms;">
-            <div class="process-num">02</div>
-            <h3>Quick Confirmation Call</h3>
-            <p>Our Medina office confirms access details, exact flat pricing, and a dependable Mon–Fri arrival window.</p>
-          </div>
-          <div class="process-step" data-reveal style="transition-delay:160ms;">
-            <div class="process-num">03</div>
-            <h3>Clean Job &amp; Honest Notes</h3>
-            <p>We pump, inspect, or replace your equipment carefully and flag any early wear before it becomes an emergency.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="faq">
-      <div class="container">
-        <div class="kicker" data-reveal>FAQ</div>
+        <div class="gold-rule" data-reveal>FAQ</div>
         <h2 class="sec-title" data-reveal>Quick Answers for Homeowners</h2>
         <div class="faq-list" data-reveal>
-          <div class="faq-item">
-            <button class="faq-q" type="button">How often should I have my septic tank pumped?<span class="faq-plus">+</span></button>
-            <div class="faq-a"><p>Most households pump every 3 to 5 years depending on tank size and family size. Regular pumping is the cheapest way to protect your leach field from costly backups.</p></div>
-          </div>
-          <div class="faq-item">
-            <button class="faq-q" type="button">Which Ohio counties do you service?<span class="faq-plus">+</span></button>
-            <div class="faq-a"><p>We serve Medina, Summit, Lorain, and Cuyahoga Counties from our home base at 4229 Beck Road in Medina, OH.</p></div>
-          </div>
-          <div class="faq-item">
-            <button class="faq-q" type="button">What if my septic aerator alarm is buzzing?<span class="faq-plus">+</span></button>
-            <div class="faq-a"><p>Select "Aerator / Air Compressor Replacement" in the estimator or call us at (330) 722-4262 during business hours so we can diagnose the pump or compressor quickly.</p></div>
-          </div>
+          <div class="faq-item"><button class="faq-q" type="button">How often should I have my septic tank pumped?<span class="faq-plus">+</span></button><div class="faq-a"><p>Most households pump every 3 to 5 years depending on tank size and family size. Regular pumping is the cheapest way to protect your leach field from costly backups.</p></div></div>
+          <div class="faq-item"><button class="faq-q" type="button">Which Ohio counties do you service?<span class="faq-plus">+</span></button><div class="faq-a"><p>We serve Medina, Summit, Lorain, and Cuyahoga Counties from our home base at 4229 Beck Road in Medina, OH.</p></div></div>
+          <div class="faq-item"><button class="faq-q" type="button">What if my septic aerator alarm is buzzing?<span class="faq-plus">+</span></button><div class="faq-a"><p>Select "Aerator / Air Compressor Replacement" in the estimator or call us at (330) 722-4262 during business hours so we can diagnose the pump or compressor quickly.</p></div></div>
         </div>
       </div>
     </section>
@@ -594,28 +504,19 @@
     <div class="container footer-grid">
       <div><h4>Suburban Septic Service</h4><p>4229 Beck Road, Medina, OH<br/>Family-owned wastewater specialists for 39+ years.</p></div>
       <div><h4>Office Hours</h4><p>Monday – Friday: 8:00 AM – 5:00 PM<br/>Closed Weekends</p></div>
-      <div><h4>Direct Contact</h4><p>Phone: <a href="tel:3307224262" style="color:var(--forest);font-weight:700;">(330) 722-4262</a><br/>Email: <a href="mailto:SuburbanSeptic@gmail.com">SuburbanSeptic@gmail.com</a></p></div>
+      <div><h4>Direct Contact</h4><p>Phone: <a href="tel:3307224262" style="color:var(--gold-light);font-weight:700;">(330) 722-4262</a><br/>Email: <a href="mailto:SuburbanSeptic@gmail.com">SuburbanSeptic@gmail.com</a></p></div>
     </div>
   </footer>
 
   <div class="mobile-bar">
-    <a href="tel:3307224262" style="background:var(--forest);color:#fff;">Call (330) 722-4262</a>
-    <a href="#quote" style="background:var(--teal-soft);border:1px solid #99f6e4;color:var(--forest);">Instant Quote</a>
+    <a href="tel:3307224262" style="background:linear-gradient(135deg,var(--gold-light),#b58d1f);color:#062118;">Call (330) 722-4262</a>
+    <a href="#quote" style="background:rgba(255,255,255,0.12);border:1px solid rgba(212,175,55,0.4);color:#fff;">Instant Quote</a>
   </div>
 
   <script>
-    const RATES = {
-      pump: [325, 475],
-      inspect: [350, 550],
-      aerator: [650, 1450],
-      sump: [450, 950],
-      grease: [375, 850],
-      snake: [195, 425],
-      install: [9500, 19500]
-    };
-    const COUNTY_FEE = { medina: 0, summit: 20, lorain: 25, cuyahoga: 30 };
+    const RATES = { pump:[325,475], inspect:[350,550], aerator:[650,1450], sump:[450,950], grease:[375,850], snake:[195,425], install:[9500,19500] };
+    const COUNTY_FEE = { medina:0, summit:20, lorain:25, cuyahoga:30 };
     let tankMult = 1;
-
     const progress = document.getElementById("scrollProgress");
     const header = document.getElementById("siteHeader");
     window.addEventListener("scroll", () => {
@@ -623,81 +524,53 @@
       progress.style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + "%";
       header.classList.toggle("scrolled", window.scrollY > 18);
     }, { passive: true });
-
     const revealObs = new IntersectionObserver((entries) => {
-      entries.forEach((e) => {
-        if (e.isIntersecting) { e.target.classList.add("is-visible"); revealObs.unobserve(e.target); }
-      });
+      entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("is-visible"); revealObs.unobserve(e.target); } });
     }, { threshold: 0.12 });
     document.querySelectorAll("[data-reveal]").forEach((el) => revealObs.observe(el));
-
     const counterObs = new IntersectionObserver((entries) => {
       entries.forEach((e) => {
         if (!e.isIntersecting) return;
-        const el = e.target;
-        const target = parseInt(el.dataset.count, 10);
-        const suffix = el.dataset.suffix || "";
-        const t0 = performance.now();
+        const el = e.target, target = parseInt(el.dataset.count, 10), suffix = el.dataset.suffix || "", t0 = performance.now();
         function tick(now) {
           const p = Math.min(1, (now - t0) / 900);
           el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3))) + suffix;
           if (p < 1) requestAnimationFrame(tick);
         }
-        requestAnimationFrame(tick);
-        counterObs.unobserve(el);
+        requestAnimationFrame(tick); counterObs.unobserve(el);
       });
     }, { threshold: 0.5 });
     document.querySelectorAll("[data-count]").forEach((el) => counterObs.observe(el));
-
     function fmt(n) { return "$" + (Math.round(n / 5) * 5).toLocaleString("en-US"); }
     function calc(animate = true) {
-      const svc = document.getElementById("svc").value;
-      const county = document.getElementById("county").value;
-      const [lo, hi] = RATES[svc];
-      const fee = svc === "install" ? 0 : COUNTY_FEE[county];
+      const svc = document.getElementById("svc").value, county = document.getElementById("county").value;
+      const [lo, hi] = RATES[svc], fee = svc === "install" ? 0 : COUNTY_FEE[county];
       const m = (svc === "pump" || svc === "grease") ? tankMult : 1;
       const el = document.getElementById("septicEst");
       el.textContent = `${fmt(lo * m + fee)} – ${fmt(hi * m + fee)}`;
       document.getElementById("posBadge").classList.toggle("show", svc === "inspect");
-      if (animate) {
-        el.classList.remove("pop");
-        void el.offsetWidth;
-        el.classList.add("pop");
-        setTimeout(() => el.classList.remove("pop"), 220);
-      }
+      if (animate) { el.classList.remove("pop"); void el.offsetWidth; el.classList.add("pop"); setTimeout(() => el.classList.remove("pop"), 220); }
     }
     document.getElementById("svc").addEventListener("change", () => calc(true));
     document.getElementById("county").addEventListener("change", () => calc(true));
     document.querySelectorAll("#tankGroup .tank-pill").forEach((pill) => {
       pill.addEventListener("click", () => {
         document.querySelectorAll("#tankGroup .tank-pill").forEach((p) => p.classList.remove("active"));
-        pill.classList.add("active");
-        tankMult = parseFloat(pill.dataset.mult);
-        calc(true);
+        pill.classList.add("active"); tankMult = parseFloat(pill.dataset.mult); calc(true);
       });
     });
     calc(false);
-
     document.getElementById("septicForm").addEventListener("submit", (e) => {
       e.preventDefault();
-      const name = document.getElementById("sname").value.trim();
-      const addr = document.getElementById("saddr").value.trim();
-      const est = document.getElementById("septicEst").textContent;
       const box = document.getElementById("septicConfirm");
       box.style.display = "block";
-      box.textContent = `Demo confirmation: Request queued for ${name} (${addr}), est. ${est}. On the live site this routes directly to SuburbanSeptic@gmail.com.`;
+      box.textContent = `Demo confirmation: Request queued for ${document.getElementById("sname").value.trim()} (${document.getElementById("saddr").value.trim()}), est. ${document.getElementById("septicEst").textContent}. Live site routes directly to SuburbanSeptic@gmail.com.`;
     });
-
     document.querySelectorAll(".faq-q").forEach((btn) => {
       btn.addEventListener("click", () => {
-        const item = btn.parentElement;
-        const ans = item.querySelector(".faq-a");
-        const isOpen = item.classList.contains("open");
-        document.querySelectorAll(".faq-item.open").forEach((o) => {
-          o.classList.remove("open");
-          o.querySelector(".faq-a").style.maxHeight = null;
-        });
-        if (!isOpen) { item.classList.add("open"); ans.style.maxHeight = ans.scrollHeight + "px"; }
+        const item = btn.parentElement, ans = item.querySelector(".faq-a"), open = item.classList.contains("open");
+        document.querySelectorAll(".faq-item.open").forEach((o) => { o.classList.remove("open"); o.querySelector(".faq-a").style.maxHeight = null; });
+        if (!open) { item.classList.add("open"); ans.style.maxHeight = ans.scrollHeight + "px"; }
       });
     });
   </script>
