@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fritz Bros., Inc. | Well Drilling &amp; Pump Services in Honesdale, PA Since 1930</title>
+  <meta name="description" content="Family-owned and operated since 1930 in Honesdale, PA (100 Cliff Street). Residential and commercial well drilling, pump repair, and plumbing &amp; heating supplies serving Wayne and Pike Counties." />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Fritz Bros., Inc.",
+    "foundingDate": "1930",
+    "telephone": "+1-570-253-2660",
+    "email": "fritzbro@ptd.net",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "100 Cliff Street",
+      "addressLocality": "Honesdale",
+      "addressRegion": "PA",
+      "postalCode": "18431",
+      "addressCountry": "US"
+    },
+    "areaServed": ["Wayne County, PA", "Pike County, PA"]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #09110e;
+      --bg-soft: #0d1713;
+      --surface: #121f1a;
+      --brass: #cfa95c;
+      --brass-soft: #e6cb8e;
+      --text: #f3f1eb;
+      --muted: #98a8a0;
+      --line: rgba(207, 169, 92, 0.18);
+      --line-subtle: rgba(243, 241, 235, 0.08);
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg); color: var(--text);
+      line-height: 1.65; overflow-x: hidden; -webkit-font-smoothing: antialiased;
+    }
+    .topo-bg {
+      background-image: url("data:image/svg+xml,%3Csvg width='160' height='160' viewBox='0 0 160 160' xmlns='http://www.w3.org/2000/svg'%3E%3Ccircle cx='80' cy='80' r='58' fill='none' stroke='%23cfa95c' stroke-width='0.5' opacity='0.035'/%3E%3Ccircle cx='80' cy='80' r='34' fill='none' stroke='%23f3f1eb' stroke-width='0.4' opacity='0.025'/%3E%3C/svg%3E");
+    }
+    a { color: inherit; text-decoration: none; }
+    h1, h2, h3 { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 500; letter-spacing: -0.01em; }
+    .container { width: 100%; max-width: 1180px; margin: 0 auto; padding: 0 28px; }
+    .scroll-line { position: fixed; top: 0; left: 0; height: 2px; width: 0%; z-index: 90; background: linear-gradient(90deg, var(--brass), var(--brass-soft)); }
+    .preview-note { background: #060c0a; border-bottom: 1px solid var(--line-subtle); color: var(--muted); font-size: 11.5px; letter-spacing: 0.04em; text-align: center; padding: 8px 16px; }
+    .preview-note strong { color: var(--brass-soft); font-weight: 600; }
+    header { position: sticky; top: 0; z-index: 60; background: rgba(9, 17, 14, 0.86); backdrop-filter: blur(18px); border-bottom: 1px solid var(--line-subtle); }
+    .nav { display: flex; align-items: center; justify-content: space-between; padding: 16px 0; gap: 20px; }
+    .brand { display: flex; align-items: center; gap: 14px; }
+    .monogram { width: 38px; height: 38px; border: 1px solid rgba(207, 169, 92, 0.55); display: grid; place-items: center; font-family: "Cormorant Garamond", serif; font-size: 18px; color: var(--brass-soft); }
+    .brand-title { font-family: "Cormorant Garamond", serif; font-size: 20px; font-weight: 600; letter-spacing: 0.03em; line-height: 1.05; }
+    .brand-sub { font-size: 11px; color: var(--muted); letter-spacing: 0.06em; text-transform: uppercase; margin-top: 2px; }
+    .nav-links { display: flex; gap: 30px; font-size: 12.5px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+    .nav-links a:hover { color: var(--brass-soft); }
+    .nav-cta { border: 1px solid rgba(207, 169, 92, 0.55); color: var(--brass-soft); padding: 10px 20px; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; white-space: nowrap; transition: all 0.25s var(--ease); }
+    .nav-cta:hover { background: var(--brass); color: #09110e; }
+
+    .hero { position: relative; min-height: 750px; display: flex; align-items: center; padding: 84px 0 80px; overflow: hidden; border-bottom: 1px solid var(--line-subtle); }
+    .hero-bg { position: absolute; inset: 0; background: url("./assets/hero.jpg") right center / cover no-repeat; transform: scale(1.01); animation: slowDrift 28s ease-in-out infinite alternate; }
+    .hero-veil {
+      position: absolute; inset: 0;
+      background:
+        linear-gradient(95deg, rgba(9, 17, 14, 0.94) 0%, rgba(9, 17, 14, 0.78) 50%, rgba(9, 17, 14, 0.30) 100%),
+        linear-gradient(180deg, rgba(9, 17, 14, 0.38) 0%, transparent 32%, rgba(9, 17, 14, 0.88) 100%);
+    }
+    .hero-grid { position: relative; z-index: 2; display: grid; grid-template-columns: 1.12fr 0.88fr; gap: 58px; align-items: center; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 12px; font-size: 11px; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; color: var(--brass-soft); margin-bottom: 24px; }
+    .eyebrow::before { content: ""; width: 32px; height: 1px; background: var(--brass); }
+    h1 { font-size: clamp(48px, 6vw, 74px); line-height: 0.98; margin-bottom: 22px; }
+    h1 em { font-style: italic; color: var(--brass-soft); }
+    .lead { font-size: 16.5px; color: #cfd8d3; max-width: 500px; margin-bottom: 34px; line-height: 1.7; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 44px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; padding: 15px 28px; font-size: 12.5px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; border: 1px solid transparent; cursor: pointer; font-family: inherit; transition: all 0.25s var(--ease); }
+    .btn-primary { background: var(--brass); color: #09110e; }
+    .btn-primary:hover { background: var(--brass-soft); transform: translateY(-1px); }
+    .btn-ghost { border-color: rgba(243, 241, 235, 0.26); color: var(--text); background: rgba(9, 17, 14, 0.42); }
+    .btn-ghost:hover { border-color: var(--brass); color: var(--brass-soft); }
+    .hero-meta { display: flex; gap: 36px; flex-wrap: wrap; border-top: 1px solid var(--line-subtle); padding-top: 22px; max-width: 480px; }
+    .meta-title { font-family: "Cormorant Garamond", serif; font-size: 32px; color: var(--brass-soft); line-height: 1; }
+    .meta-lbl { font-size: 11px; color: var(--muted); letter-spacing: 0.08em; text-transform: uppercase; margin-top: 6px; }
+
+    .estimator { background: rgba(13, 23, 19, 0.92); backdrop-filter: blur(22px); border: 1px solid var(--line); padding: 36px 34px; box-shadow: 0 36px 90px rgba(0, 0, 0, 0.48); }
+    .estimator h2 { font-size: 32px; line-height: 1.05; margin-bottom: 6px; }
+    .est-sub { font-size: 13px; color: var(--muted); margin-bottom: 22px; }
+    .field { margin-bottom: 16px; }
+    label { display: block; font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #c7d2cc; margin-bottom: 7px; }
+    select, input { width: 100%; background: rgba(7, 13, 10, 0.88); border: 1px solid rgba(243, 241, 235, 0.14); color: var(--text); padding: 12px 14px; font-size: 14px; font-family: inherit; outline: none; transition: border-color 0.2s; }
+    select:focus, input:focus { border-color: var(--brass); }
+    .row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .result-strip { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 16px 0; margin: 20px 0; display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+    .result-lbl { font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+    .result-val { font-family: "Cormorant Garamond", serif; font-size: 35px; font-weight: 600; color: var(--brass-soft); line-height: 1; }
+    .confirm-msg { display: none; margin-top: 14px; border: 1px solid rgba(207, 169, 92, 0.45); background: rgba(207, 169, 92, 0.08); color: var(--brass-soft); padding: 12px 14px; font-size: 13px; }
+
+    section { padding: 104px 0; border-bottom: 1px solid var(--line-subtle); }
+    .sec-head { max-width: 610px; margin-bottom: 54px; }
+    .sec-head h2 { font-size: clamp(38px, 4.6vw, 54px); line-height: 1.04; margin-bottom: 14px; }
+    .sec-head p { color: var(--muted); font-size: 15.5px; }
+    .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line-subtle); border: 1px solid var(--line-subtle); }
+    .svc-card { background: var(--bg-soft); padding: 42px 32px; transition: background 0.3s var(--ease); }
+    .svc-card:hover { background: var(--surface); }
+    .svc-num { font-family: "Cormorant Garamond", serif; font-size: 15px; color: var(--brass); letter-spacing: 0.16em; margin-bottom: 18px; }
+    .svc-card h3 { font-size: 29px; margin-bottom: 12px; }
+    .svc-card p { font-size: 14.5px; color: var(--muted); }
+
+    .heritage-grid { display: grid; grid-template-columns: 0.85fr 1.15fr; gap: 70px; align-items: start; }
+    .heritage-year { font-family: "Cormorant Garamond", serif; font-size: clamp(72px, 10vw, 126px); line-height: 0.85; color: var(--brass); opacity: 0.9; margin-bottom: 18px; }
+    .heritage-list { display: grid; gap: 28px; border-left: 1px solid var(--line); padding-left: 36px; }
+    .heritage-item h3 { font-size: 26px; color: var(--brass-soft); margin-bottom: 6px; }
+    .heritage-item p { font-size: 14.5px; color: var(--muted); }
+
+    footer { padding: 72px 0 96px; background: #060c0a; color: var(--muted); font-size: 14px; }
+    .footer-grid { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 40px; }
+    .footer-grid h4 { font-family: "Cormorant Garamond", serif; font-size: 20px; color: var(--brass-soft); margin-bottom: 14px; letter-spacing: 0.04em; }
+    .footer-copy { border-top: 1px solid var(--line-subtle); margin-top: 48px; padding-top: 24px; font-size: 12px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+    .mobile-bar { display: none; position: fixed; bottom: 0; left: 0; right: 0; z-index: 70; background: rgba(9, 17, 14, 0.96); border-top: 1px solid var(--line); padding: 10px 14px; gap: 10px; }
+    .mobile-bar a { flex: 1; text-align: center; padding: 12px; font-size: 12.5px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; }
+    [data-reveal] { opacity: 0; transform: translateY(18px); transition: opacity 0.7s var(--ease), transform 0.7s var(--ease); }
+    [data-reveal].is-visible { opacity: 1; transform: translateY(0); }
+    @keyframes slowDrift { from { transform: scale(1.0); } to { transform: scale(1.05); } }
+    @media (max-width: 960px) {
+      .hero-grid, .services-grid, .heritage-grid, .footer-grid { grid-template-columns: 1fr; }
+      .heritage-list { border-left: none; border-top: 1px solid var(--line); padding-left: 0; padding-top: 28px; }
+      .nav-links { display: none; }
+      .mobile-bar { display: flex; }
+      .hero { min-height: auto; padding: 54px 0 58px; }
+      section { padding: 72px 0; }
+      .hero-grid { gap: 40px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+      [data-reveal] { opacity: 1; transform: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="scroll-line" id="scrollLine"></div>
+  <div class="preview-note"><strong>Studio Preview</strong> prepared for Fritz Bros., Inc. (Honesdale, PA) · clean heritage layout &amp; free estimate request</div>
+
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#top">
+        <div class="monogram">FB</div>
+        <div>
+          <div class="brand-title">Fritz Bros., Inc.</div>
+          <div class="brand-sub">Honesdale, PA · Est. 1930</div>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#heritage">Heritage</a>
+        <a href="#contact">Visit Us</a>
+      </nav>
+      <a class="nav-cta" href="tel:5702532660">(570) 253-2660</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" style="padding:84px 0 80px;">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-veil" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div data-reveal>
+          <div class="eyebrow">Family-Owned &amp; Operated Since 1930</div>
+          <h1>Dependable Water &amp; Well Craft for <em>Generations.</em></h1>
+          <p class="lead">Residential and commercial well drilling, pump repair, and full plumbing and heating supplies serving Wayne County, Pike County, and the surrounding Pennsylvania region.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#estimate">Request Free Estimate</a>
+            <a class="btn btn-ghost" href="tel:5702532660">Call (570) 253-2660</a>
+          </div>
+          <div class="hero-meta">
+            <div>
+              <div class="meta-title">96+</div>
+              <div class="meta-lbl">Years Serving PA</div>
+            </div>
+            <div>
+              <div class="meta-title">Wayne &amp; Pike</div>
+              <div class="meta-lbl">Counties Covered</div>
+            </div>
+            <div>
+              <div class="meta-title">Supply House</div>
+              <div class="meta-lbl">Plumbing &amp; Heating</div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="estimator" id="estimate" data-reveal style="transition-delay:100ms;">
+          <h2>Well &amp; Pump Estimate Request</h2>
+          <p class="est-sub">Typical planning ranges for Northeast PA. Exact proposal confirmed after site review.</p>
+          <form id="fritzForm">
+            <div class="field">
+              <label for="fsvc">Service Needed</label>
+              <select id="fsvc">
+                <option value="drilling" selected>New Well Drilling (Air Rotary)</option>
+                <option value="pump">Well &amp; Pump Repair / Replacement</option>
+                <option value="grout">Well Grouting, Monitoring or Abandonment</option>
+                <option value="supply">Plumbing &amp; Heating Supply Quote</option>
+              </select>
+            </div>
+            <div class="row-2 field">
+              <div>
+                <label for="fprop">Property Type</label>
+                <select id="fprop">
+                  <option value="res" selected>Residential</option>
+                  <option value="com">Commercial</option>
+                </select>
+              </div>
+              <div>
+                <label for="fcounty">County</label>
+                <select id="fcounty">
+                  <option value="wayne" selected>Wayne County</option>
+                  <option value="pike">Pike County</option>
+                  <option value="other">Nearby PA</option>
+                </select>
+              </div>
+            </div>
+            <div class="result-strip">
+              <div class="result-lbl">Planning Range</div>
+              <div class="result-val" id="fRange">$5,500 - $12,000</div>
+            </div>
+            <div class="row-2 field">
+              <input type="text" id="fname" placeholder="Your Name" required />
+              <input type="tel" id="fphone" placeholder="Phone Number" required />
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;">Request Free Estimate</button>
+            <div class="confirm-msg" id="fConfirm"></div>
+          </form>
+        </aside>
+      </div>
+    </section>
+
+    <section id="services" class="topo-bg">
+      <div class="container">
+        <div class="sec-head" data-reveal>
+          <div class="eyebrow">Services &amp; Supply</div>
+          <h2>From Bedrock Drilling to Counter Supply.</h2>
+          <p>Nearly a century of hands-on water system expertise across Wayne and Pike Counties.</p>
+        </div>
+        <div class="services-grid" data-reveal>
+          <article class="svc-card">
+            <div class="svc-num">01</div>
+            <h3>Well Drilling Services</h3>
+            <p>Residential and commercial air rotary drilling, well grouting, well abandonment, and environmental well monitoring.</p>
+          </article>
+          <article class="svc-card">
+            <div class="svc-num">02</div>
+            <h3>Well &amp; Pump Repair</h3>
+            <p>Diagnostics, submersible pump servicing, pressure systems, and reliable water restoration when your property loses flow.</p>
+          </article>
+          <article class="svc-card">
+            <div class="svc-num">03</div>
+            <h3>Plumbing &amp; Heating Supplies</h3>
+            <p>Stocked with water heaters, pumps, pipes, valves, fittings, and essentials for homeowners and local tradespeople.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="heritage">
+      <div class="container heritage-grid">
+        <div data-reveal>
+          <div class="heritage-year">1930</div>
+          <div class="eyebrow">Cliff Street · Honesdale</div>
+          <p style="color:var(--muted);font-size:15.5px;max-width:360px;">One of Northeastern Pennsylvania's longest-running family well drilling and supply companies.</p>
+        </div>
+        <div class="heritage-list" data-reveal style="transition-delay:90ms;">
+          <div class="heritage-item">
+            <h3>Local Bedrock Knowledge</h3>
+            <p>Decades of drilling across Wayne and Pike County geology mean accurate planning, dependable depth estimates, and clean installations.</p>
+          </div>
+          <div class="heritage-item">
+            <h3>Complete Water System Support</h3>
+            <p>From drilling and grouting through pump repairs and replacement parts, everything stays under one experienced roof.</p>
+          </div>
+          <div class="heritage-item">
+            <h3>Residential &amp; Commercial Ready</h3>
+            <p>Free estimates tailored for new homes, farms, cabins, and commercial properties throughout the region.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Fritz Bros., Inc.</h4>
+          <p style="max-width:340px;">Family-owned and operated since 1930, providing well drilling, pump repair, and plumbing &amp; heating supplies.</p>
+        </div>
+        <div>
+          <h4>Location</h4>
+          <p>100 Cliff Street<br />Honesdale, PA 18431</p>
+        </div>
+        <div>
+          <h4>Direct Contact</h4>
+          <p><a href="tel:5702532660" style="color:var(--brass-soft);font-weight:600;">(570) 253-2660</a><br /><a href="mailto:fritzbro@ptd.net">fritzbro@ptd.net</a></p>
+        </div>
+      </div>
+      <div class="footer-copy">
+        <span>&copy; 2026 Fritz Bros., Inc. All rights reserved.</span>
+        <span>Interactive redesign concept · demo inquiry only</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-bar">
+    <a href="tel:5702532660" style="border:1px solid var(--line);color:var(--text);">Call Office</a>
+    <a href="#estimate" style="background:var(--brass);color:#09110e;">Free Estimate</a>
+  </div>
+
+  <script>
+    (function () {
+      const base = {
+        drilling: [5500, 12000],
+        pump: [650, 2200],
+        grout: [1200, 3800],
+        supply: [150, 1800]
+      };
+      const sEl = document.getElementById("fsvc");
+      const pEl = document.getElementById("fprop");
+      const rEl = document.getElementById("fRange");
+      const fmt = (n) => "$" + (Math.round(n / 50) * 50).toLocaleString();
+
+      function update() {
+        const [lo, hi] = base[sEl.value] || base.drilling;
+        const m = pEl.value === "com" ? 1.4 : 1;
+        rEl.textContent = sEl.value === "supply" ? "Counter Quote" : fmt(lo * m) + " - " + fmt(hi * m);
+      }
+      sEl.addEventListener("change", update);
+      pEl.addEventListener("change", update);
+      update();
+
+      document.getElementById("fritzForm").addEventListener("submit", (e) => {
+        e.preventDefault();
+        const name = document.getElementById("fname").value.trim();
+        const box = document.getElementById("fConfirm");
+        box.style.display = "block";
+        box.textContent = "Preview confirmed for " + name + " (" + rEl.textContent + "). On the live site, this routes straight to fritzbro@ptd.net.";
+      });
+
+      const scrollLine = document.getElementById("scrollLine");
+      window.addEventListener("scroll", () => {
+        const h = document.documentElement.scrollHeight - window.innerHeight;
+        scrollLine.style.width = h > 0 ? ((window.scrollY / h) * 100).toFixed(1) + "%" : "0%";
+      }, { passive: true });
+
+      const reveals = document.querySelectorAll("[data-reveal]");
+      if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        const io = new IntersectionObserver((entries) => {
+          entries.forEach((en) => { if (en.isIntersecting) { en.target.classList.add("is-visible"); io.unobserve(en.target); } });
+        }, { threshold: 0.12 });
+        reveals.forEach((el) => io.observe(el));
+      } else {
+        reveals.forEach((el) => el.classList.add("is-visible"));
+      }
+    })();
+  </script>
+</body>
+</html>

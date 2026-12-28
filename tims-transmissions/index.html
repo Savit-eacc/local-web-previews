@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tim's Transmission Service | Pittsburgh, PA Rebuilds &amp; Clutch Repair</title>
+  <meta name="description" content="Trusted transmission rebuilds, remanufactured installations, and clutch replacement in Pittsburgh, PA (3379 Universal Rd). Passenger and fleet vehicles. Call 412-793-7599." />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoRepair",
+    "name": "Tim's Transmission Service",
+    "telephone": "+1-412-793-7599",
+    "faxNumber": "+1-412-793-1654",
+    "email": "timstrans724@verizon.net",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "3379 Universal Rd",
+      "addressLocality": "Pittsburgh",
+      "addressRegion": "PA",
+      "postalCode": "15235",
+      "addressCountry": "US"
+    },
+    "areaServed": "Greater Pittsburgh Area"
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #090b10;
+      --bg-soft: #0e1118;
+      --surface: #131720;
+      --bronze: #d4af37;
+      --bronze-soft: #edd689;
+      --text: #f5f3ef;
+      --muted: #9aa2b0;
+      --line: rgba(212, 175, 55, 0.18);
+      --line-subtle: rgba(245, 243, 239, 0.08);
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg); color: var(--text);
+      line-height: 1.65; overflow-x: hidden; -webkit-font-smoothing: antialiased;
+    }
+    .machined-bg {
+      background-image: url("data:image/svg+xml,%3Csvg width='96' height='96' viewBox='0 0 96 96' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 96L96 0M-24 24L24 -24M72 120L120 72' stroke='%23d4af37' stroke-width='0.5' opacity='0.035'/%3E%3C/svg%3E");
+    }
+    a { color: inherit; text-decoration: none; }
+    h1, h2, h3 { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 500; letter-spacing: -0.01em; }
+    .container { width: 100%; max-width: 1180px; margin: 0 auto; padding: 0 28px; }
+    .scroll-line { position: fixed; top: 0; left: 0; height: 2px; width: 0%; z-index: 90; background: linear-gradient(90deg, var(--bronze), var(--bronze-soft)); }
+    .preview-note { background: #06080b; border-bottom: 1px solid var(--line-subtle); color: var(--muted); font-size: 11.5px; letter-spacing: 0.04em; text-align: center; padding: 8px 16px; }
+    .preview-note strong { color: var(--bronze-soft); font-weight: 600; }
+    header { position: sticky; top: 0; z-index: 60; background: rgba(9, 11, 16, 0.86); backdrop-filter: blur(18px); border-bottom: 1px solid var(--line-subtle); }
+    .nav { display: flex; align-items: center; justify-content: space-between; padding: 16px 0; gap: 20px; }
+    .brand { display: flex; align-items: center; gap: 14px; }
+    .monogram { width: 38px; height: 38px; border: 1px solid rgba(212, 175, 55, 0.55); display: grid; place-items: center; font-family: "Cormorant Garamond", serif; font-size: 20px; color: var(--bronze-soft); }
+    .brand-title { font-family: "Cormorant Garamond", serif; font-size: 20px; font-weight: 600; letter-spacing: 0.03em; line-height: 1.05; }
+    .brand-sub { font-size: 11px; color: var(--muted); letter-spacing: 0.06em; text-transform: uppercase; margin-top: 2px; }
+    .nav-links { display: flex; gap: 30px; font-size: 12.5px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+    .nav-links a:hover { color: var(--bronze-soft); }
+    .nav-cta { border: 1px solid rgba(212, 175, 55, 0.55); color: var(--bronze-soft); padding: 10px 20px; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; white-space: nowrap; transition: all 0.25s var(--ease); }
+    .nav-cta:hover { background: var(--bronze); color: #090b10; }
+
+    .hero { position: relative; min-height: 750px; display: flex; align-items: center; padding: 84px 0 80px; overflow: hidden; border-bottom: 1px solid var(--line-subtle); }
+    .hero-bg { position: absolute; inset: 0; background: url("./assets/hero.jpg") right center / cover no-repeat; transform: scale(1.01); animation: slowDrift 28s ease-in-out infinite alternate; }
+    .hero-veil {
+      position: absolute; inset: 0;
+      background: linear-gradient(95deg, rgba(9, 11, 16, 0.96) 0%, rgba(9, 11, 16, 0.80) 48%, rgba(9, 11, 16, 0.25) 100%);
+    }
+    .hero-grid { position: relative; z-index: 2; display: grid; grid-template-columns: 1.12fr 0.88fr; gap: 58px; align-items: center; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 12px; font-size: 11px; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; color: var(--bronze-soft); margin-bottom: 24px; }
+    .eyebrow::before { content: ""; width: 32px; height: 1px; background: var(--bronze); }
+    h1 { font-size: clamp(48px, 6.1vw, 76px); line-height: 0.98; margin-bottom: 22px; }
+    h1 em { font-style: italic; color: var(--bronze-soft); }
+    .lead { font-size: 16.5px; color: #cfd4dd; max-width: 490px; margin-bottom: 34px; line-height: 1.7; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 44px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; padding: 15px 28px; font-size: 12.5px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; border: 1px solid transparent; cursor: pointer; font-family: inherit; transition: all 0.25s var(--ease); }
+    .btn-primary { background: var(--bronze); color: #090b10; }
+    .btn-primary:hover { background: var(--bronze-soft); transform: translateY(-1px); }
+    .btn-ghost { border-color: rgba(245, 243, 239, 0.26); color: var(--text); background: rgba(9, 11, 16, 0.45); }
+    .btn-ghost:hover { border-color: var(--bronze); color: var(--bronze-soft); }
+    .hero-meta { display: flex; gap: 36px; flex-wrap: wrap; border-top: 1px solid var(--line-subtle); padding-top: 22px; max-width: 480px; }
+    .meta-title { font-family: "Cormorant Garamond", serif; font-size: 28px; color: var(--bronze-soft); line-height: 1; }
+    .meta-lbl { font-size: 11px; color: var(--muted); letter-spacing: 0.08em; text-transform: uppercase; margin-top: 6px; }
+
+    .estimator { background: rgba(14, 17, 24, 0.92); backdrop-filter: blur(22px); border: 1px solid var(--line); padding: 36px 34px; box-shadow: 0 36px 90px rgba(0, 0, 0, 0.52); }
+    .estimator h2 { font-size: 32px; line-height: 1.05; margin-bottom: 6px; }
+    .est-sub { font-size: 13px; color: var(--muted); margin-bottom: 22px; }
+    .field { margin-bottom: 16px; }
+    label { display: block; font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #c7cdd8; margin-bottom: 7px; }
+    select, input { width: 100%; background: rgba(7, 9, 13, 0.88); border: 1px solid rgba(245, 243, 239, 0.14); color: var(--text); padding: 12px 14px; font-size: 14px; font-family: inherit; outline: none; transition: border-color 0.2s; }
+    select:focus, input:focus { border-color: var(--bronze); }
+    .row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .result-strip { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 16px 0; margin: 20px 0; display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+    .result-lbl { font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+    .result-val { font-family: "Cormorant Garamond", serif; font-size: 36px; font-weight: 600; color: var(--bronze-soft); line-height: 1; }
+    .confirm-msg { display: none; margin-top: 14px; border: 1px solid rgba(212, 175, 55, 0.45); background: rgba(212, 175, 55, 0.08); color: var(--bronze-soft); padding: 12px 14px; font-size: 13px; }
+
+    section { padding: 104px 0; border-bottom: 1px solid var(--line-subtle); }
+    .sec-head { max-width: 600px; margin-bottom: 54px; }
+    .sec-head h2 { font-size: clamp(38px, 4.6vw, 54px); line-height: 1.04; margin-bottom: 14px; }
+    .sec-head p { color: var(--muted); font-size: 15.5px; }
+    .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line-subtle); border: 1px solid var(--line-subtle); }
+    .svc-card { background: var(--bg-soft); padding: 42px 32px; transition: background 0.3s var(--ease); }
+    .svc-card:hover { background: var(--surface); }
+    .svc-num { font-family: "Cormorant Garamond", serif; font-size: 15px; color: var(--bronze); letter-spacing: 0.16em; margin-bottom: 18px; }
+    .svc-card h3 { font-size: 29px; margin-bottom: 12px; }
+    .svc-card p { font-size: 14.5px; color: var(--muted); }
+
+    .owner-band { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+    .quote-mark { font-family: "Cormorant Garamond", serif; font-size: 32px; font-style: italic; line-height: 1.35; color: var(--text); border-left: 1px solid var(--bronze); padding-left: 28px; }
+    .owner-attr { margin-top: 16px; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--bronze-soft); }
+
+    footer { padding: 72px 0 96px; background: #06080b; color: var(--muted); font-size: 14px; }
+    .footer-grid { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 40px; }
+    .footer-grid h4 { font-family: "Cormorant Garamond", serif; font-size: 20px; color: var(--bronze-soft); margin-bottom: 14px; letter-spacing: 0.04em; }
+    .footer-copy { border-top: 1px solid var(--line-subtle); margin-top: 48px; padding-top: 24px; font-size: 12px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+    .mobile-bar { display: none; position: fixed; bottom: 0; left: 0; right: 0; z-index: 70; background: rgba(9, 11, 16, 0.96); border-top: 1px solid var(--line); padding: 10px 14px; gap: 10px; }
+    .mobile-bar a { flex: 1; text-align: center; padding: 12px; font-size: 12.5px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; }
+    [data-reveal] { opacity: 0; transform: translateY(18px); transition: opacity 0.7s var(--ease), transform 0.7s var(--ease); }
+    [data-reveal].is-visible { opacity: 1; transform: translateY(0); }
+    @keyframes slowDrift { from { transform: scale(1.0); } to { transform: scale(1.05); } }
+    @media (max-width: 960px) {
+      .hero-grid, .services-grid, .owner-band, .footer-grid { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+      .mobile-bar { display: flex; }
+      .hero { min-height: auto; padding: 54px 0 58px; }
+      section { padding: 72px 0; }
+      .hero-grid { gap: 40px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+      [data-reveal] { opacity: 1; transform: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="scroll-line" id="scrollLine"></div>
+  <div class="preview-note"><strong>Studio Preview</strong> prepared for Tim's Transmission Service (Pittsburgh, PA) · instant drivetrain estimator</div>
+
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#top">
+        <div class="monogram">T</div>
+        <div>
+          <div class="brand-title">Tim's Transmission Service</div>
+          <div class="brand-sub">3379 Universal Rd · Pittsburgh, PA</div>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#shop">Our Shop</a>
+        <a href="#contact">Location</a>
+      </nav>
+      <a class="nav-cta" href="tel:4127937599">412-793-7599</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" style="padding:84px 0 80px;">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-veil" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div data-reveal>
+          <div class="eyebrow">Pittsburgh Drivetrain Specialists</div>
+          <h1>Precision Rebuilds. <em>Honest</em> Diagnostics.</h1>
+          <p class="lead">Dedicated transmission rebuilds, used and remanufactured installations, and clutch replacement for both passenger cars and commercial fleet vehicles across the Greater Pittsburgh area.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#estimate">Instant Estimate</a>
+            <a class="btn btn-ghost" href="tel:4127937599">Call 412-793-7599</a>
+          </div>
+          <div class="hero-meta">
+            <div>
+              <div class="meta-title">Fleet &amp; Auto</div>
+              <div class="meta-lbl">All vehicle classes</div>
+            </div>
+            <div>
+              <div class="meta-title">Direct</div>
+              <div class="meta-lbl">Owner-operated shop</div>
+            </div>
+            <div>
+              <div class="meta-title">15235</div>
+              <div class="meta-lbl">Penn Hills / Pittsburgh</div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="estimator" id="estimate" data-reveal style="transition-delay:100ms;">
+          <h2>Instant Drivetrain Estimate</h2>
+          <p class="est-sub">Transparent ballpark range before you drop off. Exact quote confirmed after inspection.</p>
+          <form id="timsForm">
+            <div class="field">
+              <label for="vclass">Vehicle Class</label>
+              <select id="vclass">
+                <option value="passenger" selected>Passenger Car / Sedan</option>
+                <option value="suv">SUV, Truck or AWD</option>
+                <option value="fleet">Commercial / Fleet Vehicle</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="tsvc">Service Needed</label>
+              <select id="tsvc">
+                <option value="rebuild" selected>Transmission Rebuild</option>
+                <option value="reman">Remanufactured / Used Install</option>
+                <option value="clutch">Clutch Replacement</option>
+                <option value="diag">Transmission Diagnostic Check</option>
+              </select>
+            </div>
+            <div class="result-strip">
+              <div class="result-lbl">Estimated Range</div>
+              <div class="result-val" id="tRange">$2,400 - $3,600</div>
+            </div>
+            <div class="row-2 field">
+              <input type="text" id="tname" placeholder="Your Name" required />
+              <input type="tel" id="tphone" placeholder="Phone Number" required />
+            </div>
+            <div class="field">
+              <input type="text" id="tveh" placeholder="Year / Make / Model (e.g. 2018 Honda CR-V)" />
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;">Request Drop-Off Quote</button>
+            <div class="confirm-msg" id="tConfirm"></div>
+          </form>
+        </aside>
+      </div>
+    </section>
+
+    <section id="services" class="machined-bg">
+      <div class="container">
+        <div class="sec-head" data-reveal>
+          <div class="eyebrow">Core Capabilities</div>
+          <h2>Three Focused Disciplines. Built to Last.</h2>
+          <p>No upsells, no vague guesswork. We specialize strictly in drivetrain craftsmanship so your vehicle leaves shifting cleanly.</p>
+        </div>
+        <div class="services-grid" data-reveal>
+          <article class="svc-card">
+            <div class="svc-num">01</div>
+            <h3>Transmission Rebuilds</h3>
+            <p>Full tear-down, precision inspection, and rebuilds for both passenger vehicles and hard-working fleet trucks across Pittsburgh.</p>
+          </article>
+          <article class="svc-card">
+            <div class="svc-num">02</div>
+            <h3>Reman &amp; Used Installation</h3>
+            <p>Quality installation of tested used or remanufactured transmission assemblies matched to your budget and timeline.</p>
+          </article>
+          <article class="svc-card">
+            <div class="svc-num">03</div>
+            <h3>Clutch Replacement</h3>
+            <p>Complete clutch diagnostics and replacement to restore smooth engagement and reliable power transfer.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="shop">
+      <div class="container owner-band">
+        <div data-reveal>
+          <div class="eyebrow">Direct Accountability</div>
+          <h2 style="font-size:clamp(36px,4.5vw,52px);line-height:1.05;margin-bottom:18px;">When you call the shop, you work with people who turn the wrench.</h2>
+          <p style="color:var(--muted);font-size:15.5px;">Located right off Universal Road in Pittsburgh, Tim's Transmission Service delivers straightforward diagnoses, dependable turnaround, and workmanship backed by real accountability.</p>
+        </div>
+        <div class="quote-mark" data-reveal style="transition-delay:100ms;">
+          Trusted by Pittsburgh drivers and fleet operators for transmission rebuilds, installations, and clutch work done right the first time.
+          <div class="owner-attr">Tim McIntyre Jr. · Owner</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Tim's Transmission Service</h4>
+          <p style="max-width:340px;">Specialized transmission rebuilds, installations, and clutch replacement serving the Greater Pittsburgh Area.</p>
+        </div>
+        <div>
+          <h4>Shop Address</h4>
+          <p>3379 Universal Rd<br />Pittsburgh, PA 15235</p>
+        </div>
+        <div>
+          <h4>Direct Contact</h4>
+          <p><a href="tel:4127937599" style="color:var(--bronze-soft);font-weight:600;">412-793-7599</a><br />Fax: 412-793-1654<br /><a href="mailto:timstrans724@verizon.net">timstrans724@verizon.net</a></p>
+        </div>
+      </div>
+      <div class="footer-copy">
+        <span>&copy; 2026 Tim's Transmission Service. All rights reserved.</span>
+        <span>Interactive redesign concept · demo inquiry only</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-bar">
+    <a href="tel:4127937599" style="border:1px solid var(--line);color:var(--text);">Call Shop</a>
+    <a href="#estimate" style="background:var(--bronze);color:#090b10;">Get Estimate</a>
+  </div>
+
+  <script>
+    (function () {
+      const base = {
+        rebuild: [2400, 3600],
+        reman: [2800, 4200],
+        clutch: [950, 1550],
+        diag: [95, 165]
+      };
+      const mult = { passenger: 1, suv: 1.2, fleet: 1.38 };
+      const vEl = document.getElementById("vclass");
+      const sEl = document.getElementById("tsvc");
+      const rEl = document.getElementById("tRange");
+      const fmt = (n) => "$" + (Math.round(n / 25) * 25).toLocaleString();
+
+      function update() {
+        const [lo, hi] = base[sEl.value] || base.rebuild;
+        const m = sEl.value === "diag" ? 1 : (mult[vEl.value] || 1);
+        rEl.textContent = fmt(lo * m) + " - " + fmt(hi * m);
+      }
+      vEl.addEventListener("change", update);
+      sEl.addEventListener("change", update);
+      update();
+
+      document.getElementById("timsForm").addEventListener("submit", (e) => {
+        e.preventDefault();
+        const name = document.getElementById("tname").value.trim();
+        const box = document.getElementById("tConfirm");
+        box.style.display = "block";
+        box.textContent = "Preview confirmed for " + name + " (" + rEl.textContent + "). On the live site, this goes straight to timstrans724@verizon.net.";
+      });
+
+      const scrollLine = document.getElementById("scrollLine");
+      window.addEventListener("scroll", () => {
+        const h = document.documentElement.scrollHeight - window.innerHeight;
+        scrollLine.style.width = h > 0 ? ((window.scrollY / h) * 100).toFixed(1) + "%" : "0%";
+      }, { passive: true });
+
+      const reveals = document.querySelectorAll("[data-reveal]");
+      if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        const io = new IntersectionObserver((entries) => {
+          entries.forEach((en) => { if (en.isIntersecting) { en.target.classList.add("is-visible"); io.unobserve(en.target); } });
+        }, { threshold: 0.12 });
+        reveals.forEach((el) => io.observe(el));
+      } else {
+        reveals.forEach((el) => el.classList.add("is-visible"));
+      }
+    })();
+  </script>
+</body>
+</html>

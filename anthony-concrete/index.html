@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A. Anthony &amp; Son's Concrete LLC | Erie, PA Concrete Specialists Since 1939</title>
+  <meta name="description" content="Fourth-generation family-owned concrete placement specialists serving Erie, PA since 1939. Residential patios, decorative stamped concrete, commercial flatwork, and ready-mix delivery." />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "A. Anthony & Son's Concrete LLC",
+    "foundingDate": "1939",
+    "telephone": "+1-814-454-2883",
+    "email": "info@anthonyconcrete.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1450 West 21st Street",
+      "addressLocality": "Erie",
+      "addressRegion": "PA",
+      "postalCode": "16502",
+      "addressCountry": "US"
+    },
+    "areaServed": "Erie, PA and surrounding areas"
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0c0d0f;
+      --bg-soft: #111316;
+      --surface: #15181c;
+      --gold: #c9a962;
+      --gold-soft: #e0c98d;
+      --text: #f3efe6;
+      --muted: #a19c91;
+      --line: rgba(201, 169, 98, 0.16);
+      --line-subtle: rgba(243, 239, 230, 0.08);
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+    .blueprint-layer {
+      background-image: url("data:image/svg+xml,%3Csvg width='120' height='120' viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 60h120M60 0v120' stroke='%23c9a962' stroke-width='0.6' opacity='0.035'/%3E%3Crect x='30' y='30' width='60' height='60' fill='none' stroke='%23f3efe6' stroke-width='0.4' opacity='0.025'/%3E%3C/svg%3E");
+    }
+    a { color: inherit; text-decoration: none; }
+    h1, h2, h3, .serif { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 500; letter-spacing: -0.01em; }
+    .container { width: 100%; max-width: 1180px; margin: 0 auto; padding: 0 28px; }
+    .scroll-line { position: fixed; top: 0; left: 0; height: 2px; width: 0%; z-index: 90; background: linear-gradient(90deg, var(--gold), var(--gold-soft)); }
+    .preview-note {
+      background: #08090b;
+      border-bottom: 1px solid var(--line-subtle);
+      color: var(--muted);
+      font-size: 11.5px;
+      letter-spacing: 0.04em;
+      text-align: center;
+      padding: 8px 16px;
+    }
+    .preview-note strong { color: var(--gold-soft); font-weight: 600; }
+    header {
+      position: sticky; top: 0; z-index: 60;
+      background: rgba(12, 13, 15, 0.84);
+      backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--line-subtle);
+    }
+    .nav { display: flex; align-items: center; justify-content: space-between; padding: 16px 0; gap: 20px; }
+    .brand { display: flex; align-items: center; gap: 14px; }
+    .monogram {
+      width: 38px; height: 38px;
+      border: 1px solid rgba(201, 169, 98, 0.55);
+      display: grid; place-items: center;
+      font-family: "Cormorant Garamond", serif;
+      font-size: 19px; color: var(--gold-soft);
+      letter-spacing: 0.04em;
+    }
+    .brand-title { font-family: "Cormorant Garamond", serif; font-size: 19px; font-weight: 600; letter-spacing: 0.04em; line-height: 1.05; }
+    .brand-sub { font-size: 11px; color: var(--muted); letter-spacing: 0.06em; text-transform: uppercase; margin-top: 2px; }
+    .nav-links { display: flex; gap: 30px; font-size: 12.5px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+    .nav-links a { transition: color 0.25s var(--ease); }
+    .nav-links a:hover { color: var(--gold-soft); }
+    .nav-cta {
+      border: 1px solid rgba(201, 169, 98, 0.55);
+      color: var(--gold-soft);
+      padding: 10px 20px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      white-space: nowrap;
+      transition: background 0.25s var(--ease), color 0.25s var(--ease);
+    }
+    .nav-cta:hover { background: var(--gold); color: #0c0d0f; }
+
+    /* Quiet Luxury Editorial Hero */
+    .hero {
+      position: relative;
+      min-height: 760px;
+      display: flex;
+      align-items: center;
+      padding: 88px 0 84px;
+      overflow: hidden;
+      border-bottom: 1px solid var(--line-subtle);
+    }
+    .hero-bg {
+      position: absolute; inset: 0;
+      background: url("./assets/hero.jpg") center center / cover no-repeat;
+      transform: scale(1.02);
+      animation: slowDrift 28s ease-in-out infinite alternate;
+    }
+    .hero-veil {
+      position: absolute; inset: 0;
+      background:
+        linear-gradient(95deg, rgba(12, 13, 15, 0.90) 0%, rgba(12, 13, 15, 0.72) 48%, rgba(12, 13, 15, 0.42) 100%),
+        linear-gradient(180deg, rgba(12, 13, 15, 0.45) 0%, transparent 32%, rgba(12, 13, 15, 0.88) 100%);
+    }
+    .hero-grid {
+      position: relative; z-index: 2;
+      display: grid; grid-template-columns: 1.15fr 0.85fr;
+      gap: 60px; align-items: center;
+    }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 12px;
+      font-size: 11px; font-weight: 600; letter-spacing: 0.2em;
+      text-transform: uppercase; color: var(--gold-soft);
+      margin-bottom: 24px;
+    }
+    .eyebrow::before { content: ""; width: 32px; height: 1px; background: var(--gold); }
+    h1 {
+      font-size: clamp(48px, 6.2vw, 76px);
+      line-height: 0.98;
+      color: var(--text);
+      margin-bottom: 24px;
+    }
+    h1 em { font-style: italic; color: var(--gold-soft); }
+    .lead {
+      font-size: 16.5px; color: #d5d0c6;
+      max-width: 500px; margin-bottom: 36px; line-height: 1.7;
+    }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; margin-bottom: 48px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 15px 28px;
+      font-size: 12.5px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase;
+      border: 1px solid transparent; cursor: pointer; font-family: inherit;
+      transition: all 0.25s var(--ease);
+    }
+    .btn-primary { background: var(--gold); color: #0c0d0f; }
+    .btn-primary:hover { background: var(--gold-soft); transform: translateY(-1px); }
+    .btn-ghost { border-color: rgba(243, 239, 230, 0.28); color: var(--text); background: rgba(12, 13, 15, 0.35); }
+    .btn-ghost:hover { border-color: var(--gold); color: var(--gold-soft); }
+    .hero-stats {
+      display: flex; gap: 36px; flex-wrap: wrap;
+      border-top: 1px solid var(--line-subtle);
+      padding-top: 24px; max-width: 480px;
+    }
+    .stat-num { font-family: "Cormorant Garamond", serif; font-size: 32px; color: var(--gold-soft); line-height: 1; }
+    .stat-lbl { font-size: 11px; color: var(--muted); letter-spacing: 0.08em; text-transform: uppercase; margin-top: 6px; }
+
+    /* Minimal Studio Estimate Card */
+    .estimator {
+      background: rgba(16, 18, 22, 0.90);
+      backdrop-filter: blur(20px);
+      border: 1px solid var(--line);
+      padding: 36px 34px;
+      box-shadow: 0 36px 90px rgba(0, 0, 0, 0.45);
+    }
+    .estimator h2 { font-size: 32px; line-height: 1.05; margin-bottom: 6px; }
+    .est-sub { font-size: 13px; color: var(--muted); margin-bottom: 24px; }
+    .field { margin-bottom: 18px; }
+    label { display: flex; justify-content: space-between; font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #cbc5b9; margin-bottom: 7px; }
+    select, input[type="text"], input[type="tel"], input[type="email"] {
+      width: 100%; background: rgba(9, 10, 12, 0.85);
+      border: 1px solid rgba(243, 239, 230, 0.14);
+      color: var(--text); padding: 12px 14px;
+      font-size: 14px; font-family: inherit; outline: none;
+      transition: border-color 0.2s;
+    }
+    select:focus, input:focus { border-color: var(--gold); }
+    input[type="range"] { width: 100%; accent-color: var(--gold); cursor: pointer; margin-top: 4px; }
+    .toggle-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .seg-btn {
+      background: transparent; border: 1px solid rgba(243, 239, 230, 0.14);
+      color: var(--muted); padding: 10px 12px; font-size: 12px; font-weight: 600;
+      letter-spacing: 0.04em; cursor: pointer; font-family: inherit;
+      transition: all 0.2s;
+    }
+    .seg-btn.active { border-color: var(--gold); color: var(--gold-soft); background: rgba(201, 169, 98, 0.09); }
+    .result-strip {
+      border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+      padding: 16px 0; margin: 20px 0;
+      display: flex; justify-content: space-between; align-items: baseline; gap: 12px;
+    }
+    .result-lbl { font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+    .result-val { font-family: "Cormorant Garamond", serif; font-size: 36px; font-weight: 600; color: var(--gold-soft); line-height: 1; }
+    .row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .confirm-msg {
+      display: none; margin-top: 14px;
+      border: 1px solid rgba(201, 169, 98, 0.45);
+      background: rgba(201, 169, 98, 0.08);
+      color: var(--gold-soft); padding: 12px 14px; font-size: 13px;
+    }
+
+    /* Airy Sections */
+    section { padding: 104px 0; border-bottom: 1px solid var(--line-subtle); }
+    .sec-head { max-width: 620px; margin-bottom: 56px; }
+    .sec-head h2 { font-size: clamp(38px, 4.6vw, 56px); line-height: 1.04; margin-bottom: 16px; }
+    .sec-head p { color: var(--muted); font-size: 15.5px; }
+    .divisions { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line-subtle); border: 1px solid var(--line-subtle); }
+    .div-card {
+      background: var(--bg-soft); padding: 40px 32px;
+      transition: background 0.3s var(--ease);
+    }
+    .div-card:hover { background: var(--surface); }
+    .div-num { font-family: "Cormorant Garamond", serif; font-size: 15px; color: var(--gold); letter-spacing: 0.16em; margin-bottom: 20px; }
+    .div-card h3 { font-size: 29px; margin-bottom: 12px; color: var(--text); }
+    .div-card p { font-size: 14.5px; color: var(--muted); line-height: 1.65; }
+
+    .heritage-grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 72px; align-items: start; }
+    .heritage-year { font-family: "Cormorant Garamond", serif; font-size: clamp(72px, 10vw, 128px); line-height: 0.85; color: var(--gold); opacity: 0.88; margin-bottom: 18px; }
+    .heritage-list { display: grid; gap: 28px; border-left: 1px solid var(--line); padding-left: 36px; }
+    .heritage-item h3 { font-size: 26px; color: var(--gold-soft); margin-bottom: 6px; }
+    .heritage-item p { font-size: 14.5px; color: var(--muted); }
+
+    footer { padding: 72px 0 96px; background: #08090b; color: var(--muted); font-size: 14px; }
+    .footer-grid { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 40px; }
+    .footer-grid h4 { font-family: "Cormorant Garamond", serif; font-size: 20px; color: var(--gold-soft); margin-bottom: 14px; letter-spacing: 0.04em; }
+    .footer-copy { border-top: 1px solid var(--line-subtle); margin-top: 48px; padding-top: 24px; font-size: 12px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+
+    .mobile-bar { display: none; position: fixed; bottom: 0; left: 0; right: 0; z-index: 70; background: rgba(12, 13, 15, 0.96); border-top: 1px solid var(--line); padding: 10px 14px; gap: 10px; }
+    .mobile-bar a { flex: 1; text-align: center; padding: 12px; font-size: 12.5px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; }
+    [data-reveal] { opacity: 0; transform: translateY(18px); transition: opacity 0.7s var(--ease), transform 0.7s var(--ease); }
+    [data-reveal].is-visible { opacity: 1; transform: translateY(0); }
+    @keyframes slowDrift { from { transform: scale(1.01); } to { transform: scale(1.06); } }
+    @media (max-width: 960px) {
+      .hero-grid, .divisions, .heritage-grid, .footer-grid { grid-template-columns: 1fr; }
+      .heritage-list { border-left: none; border-top: 1px solid var(--line); padding-left: 0; padding-top: 28px; }
+      .nav-links { display: none; }
+      .mobile-bar { display: flex; }
+      .hero { min-height: auto; padding: 56px 0 60px; }
+      section { padding: 72px 0; }
+      .hero-grid { gap: 40px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+      [data-reveal] { opacity: 1; transform: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="scroll-line" id="scrollLine"></div>
+  <div class="preview-note"><strong>Studio Preview</strong> prepared for A. Anthony &amp; Son's Concrete LLC (Erie, PA) · clean architecture &amp; instant concrete estimator</div>
+
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#top">
+        <div class="monogram">AA</div>
+        <div>
+          <div class="brand-title">A. Anthony &amp; Son's Concrete</div>
+          <div class="brand-sub">Erie, Pennsylvania · Est. 1939</div>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="#divisions">Divisions</a>
+        <a href="#heritage">Heritage</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="nav-cta" href="tel:8144542883">(814) 454-2883</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" style="padding:88px 0 84px;">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-veil" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div data-reveal>
+          <div class="eyebrow">Fourth-Generation Concrete Specialists</div>
+          <h1>Crafted in Stone &amp; Concrete Since <em>1939.</em></h1>
+          <p class="lead">Serving Erie and Northwestern Pennsylvania across residential patios, architectural driveways, commercial flatwork, restoration, and dedicated ready-mix delivery.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#estimate">Instant Quote Estimate</a>
+            <a class="btn btn-ghost" href="tel:8144542883">Call (814) 454-2883</a>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <div class="stat-num" data-count="87" data-suffix="+">87+</div>
+              <div class="stat-lbl">Years in Erie</div>
+            </div>
+            <div>
+              <div class="stat-num">4th</div>
+              <div class="stat-lbl">Generation Family</div>
+            </div>
+            <div>
+              <div class="stat-num">3</div>
+              <div class="stat-lbl">Dedicated Divisions</div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="estimator" id="estimate" data-reveal style="transition-delay:100ms;">
+          <h2>Instant Concrete Estimate</h2>
+          <p class="est-sub">Ballpark planning range for Erie County projects. Final quote confirmed after site visit.</p>
+          <form id="concreteForm">
+            <div class="field">
+              <label for="projectType">Project Division</label>
+              <select id="projectType">
+                <option value="patio" selected>Residential Patio or Walkway</option>
+                <option value="driveway">Residential Driveway</option>
+                <option value="commercial">Commercial Flatwork &amp; Slab</option>
+                <option value="restore">Restore Faded Concrete</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="sqft">Approximate Area <span id="sqftLabel" style="color:var(--gold-soft);">650 sq ft</span></label>
+              <input id="sqft" type="range" min="200" max="3000" step="50" value="650" />
+            </div>
+            <div class="field">
+              <label>Finish Style</label>
+              <div class="toggle-pair">
+                <button type="button" class="seg-btn active" data-finish="standard">Broom / Standard</button>
+                <button type="button" class="seg-btn" data-finish="stamped">Stamped &amp; Colored</button>
+              </div>
+            </div>
+            <div class="result-strip">
+              <div class="result-lbl">Estimated Range</div>
+              <div class="result-val" id="estRange">$5,850 - $7,800</div>
+            </div>
+            <div class="row-2 field">
+              <input type="text" id="cname" placeholder="Your Name" required />
+              <input type="tel" id="cphone" placeholder="Phone Number" required />
+            </div>
+            <div class="field">
+              <input type="email" id="cemail" placeholder="Email Address (optional)" />
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;">Request Free Site Quote</button>
+            <div class="confirm-msg" id="confirmMsg"></div>
+          </form>
+        </aside>
+      </div>
+    </section>
+
+    <section id="divisions" class="blueprint-layer">
+      <div class="container">
+        <div class="sec-head" data-reveal>
+          <div class="eyebrow">Full-Scope Capabilities</div>
+          <h2>Three Divisions. One Standard of Craft.</h2>
+          <p>From intimate residential courtyards to large-scale commercial pours, our certified technicians manage placement, finishing, and ready-mix supply under one roof.</p>
+        </div>
+        <div class="divisions" data-reveal>
+          <article class="div-card">
+            <div class="div-num">01</div>
+            <h3>Residential Placement</h3>
+            <p>Custom patios, driveways, sidewalks, and decorative stamped layouts tailored with endless patterns and architectural color schemes built for Erie winters.</p>
+          </article>
+          <article class="div-card">
+            <div class="div-num">02</div>
+            <h3>Commercial &amp; Industrial</h3>
+            <p>Structural flatwork, slabs, aprons, and site concrete executed with the personnel, equipment, and precision scheduling commercial builds demand.</p>
+          </article>
+          <article class="div-card">
+            <div class="div-num">03</div>
+            <h3>Ready-Mix &amp; Restoration</h3>
+            <p>Dedicated ready-mix supply paired with professional surface restoration to revive and protect faded existing concrete without full replacement.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="heritage">
+      <div class="container heritage-grid">
+        <div data-reveal>
+          <div class="heritage-year">1939</div>
+          <div class="eyebrow">Erie Heritage</div>
+          <p style="color:var(--muted);font-size:15.5px;max-width:360px;">Four generations of family leadership focused on getting every pour, slope, and finish right the first time.</p>
+        </div>
+        <div class="heritage-list" data-reveal style="transition-delay:90ms;">
+          <div class="heritage-item">
+            <h3>Certified Technicians</h3>
+            <p>An experienced, award-winning crew trained in modern structural placement and fine decorative finishing.</p>
+          </div>
+          <div class="heritage-item">
+            <h3>Personalized Layout Design</h3>
+            <p>Every project starts with a direct consultation to match concrete patterns, textures, and colors to your architecture and budget.</p>
+          </div>
+          <div class="heritage-item">
+            <h3>Built for Lake Erie Freeze-Thaw</h3>
+            <p>Proven base preparation, premium materials, and air-entrained mixes engineered to endure Northwestern Pennsylvania seasons.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>A. Anthony &amp; Son's Concrete LLC</h4>
+          <p style="max-width:340px;">Fourth-generation family-owned concrete placement specialists serving Erie, PA and surrounding communities since 1939.</p>
+        </div>
+        <div>
+          <h4>Yard &amp; Office</h4>
+          <p>1450 West 21st Street<br />Erie, PA 16502</p>
+        </div>
+        <div>
+          <h4>Direct Contact</h4>
+          <p><a href="tel:8144542883" style="color:var(--gold-soft);font-weight:600;">(814) 454-2883</a><br /><a href="mailto:info@anthonyconcrete.com">info@anthonyconcrete.com</a></p>
+        </div>
+      </div>
+      <div class="footer-copy">
+        <span>&copy; 2026 A. Anthony &amp; Son's Concrete LLC. All rights reserved.</span>
+        <span>Interactive redesign concept · demo inquiry only</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-bar">
+    <a href="tel:8144542883" style="border:1px solid var(--line);color:var(--text);">Call Shop</a>
+    <a href="#estimate" style="background:var(--gold);color:#0c0d0f;">Free Estimate</a>
+  </div>
+
+  <script>
+    (function () {
+      const rates = {
+        patio: [9, 12],
+        driveway: [8, 11.5],
+        commercial: [7, 10.5],
+        restore: [3.25, 5.25]
+      };
+      let finish = "standard";
+      const projectEl = document.getElementById("projectType");
+      const sqftEl = document.getElementById("sqft");
+      const sqftLbl = document.getElementById("sqftLabel");
+      const estEl = document.getElementById("estRange");
+      const fmt = (n) => "$" + (Math.round(n / 50) * 50).toLocaleString();
+
+      function updateEstimate() {
+        const sqft = Number(sqftEl.value);
+        sqftLbl.textContent = sqft.toLocaleString() + " sq ft";
+        const [lowRate, highRate] = rates[projectEl.value] || rates.patio;
+        const mult = finish === "stamped" && projectEl.value !== "restore" ? 1.45 : 1;
+        estEl.textContent = fmt(sqft * lowRate * mult) + " - " + fmt(sqft * highRate * mult);
+      }
+
+      document.querySelectorAll(".seg-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll(".seg-btn").forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          finish = btn.dataset.finish;
+          updateEstimate();
+        });
+      });
+      projectEl.addEventListener("change", updateEstimate);
+      sqftEl.addEventListener("input", updateEstimate);
+      updateEstimate();
+
+      document.getElementById("concreteForm").addEventListener("submit", (e) => {
+        e.preventDefault();
+        const name = document.getElementById("cname").value.trim();
+        const box = document.getElementById("confirmMsg");
+        box.style.display = "block";
+        box.textContent = "Preview confirmed for " + name + " (" + estEl.textContent + "). On the live site, this request routes straight to info@anthonyconcrete.com.";
+      });
+
+      const scrollLine = document.getElementById("scrollLine");
+      window.addEventListener("scroll", () => {
+        const h = document.documentElement.scrollHeight - window.innerHeight;
+        scrollLine.style.width = h > 0 ? ((window.scrollY / h) * 100).toFixed(1) + "%" : "0%";
+      }, { passive: true });
+
+      const reveals = document.querySelectorAll("[data-reveal]");
+      if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        const io = new IntersectionObserver((entries) => {
+          entries.forEach((en) => { if (en.isIntersecting) { en.target.classList.add("is-visible"); io.unobserve(en.target); } });
+        }, { threshold: 0.12 });
+        reveals.forEach((el) => io.observe(el));
+      } else {
+        reveals.forEach((el) => el.classList.add("is-visible"));
+      }
+    })();
+  </script>
+</body>
+</html>
