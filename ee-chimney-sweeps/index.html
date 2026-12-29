@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E &amp; E Chimney Sweeps | Bucks County Chimney &amp; Hearth Specialists Since 1981</title>
+  <meta name="description" content="Family-owned chimney cleaning, repair, fireplace service, and hearth showroom serving Bucks County, Greater Philadelphia, and Central NJ since 1981. Call (215) 945-2200." />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "E & E Chimney Sweeps",
+    "foundingDate": "1981",
+    "telephone": "+1-215-945-2200",
+    "email": "info@eesweeps.com",
+    "areaServed": ["Bucks County, PA", "Greater Philadelphia, PA", "Central New Jersey"]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0d0b0a; --bg-soft: #13100e; --surface: #1a1512;
+      --accent: #d4a259; --accent-soft: #eed09b;
+      --text: #f5f0e8; --muted: #a89d92;
+      --line: rgba(212, 162, 89, 0.20); --line-subtle: rgba(245, 240, 232, 0.08);
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+    .motif-bg { background-image: url("data:image/svg+xml,%3Csvg width='120' height='60' viewBox='0 0 120 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 30h120M60 0v30M0 30v30M120 30v30' stroke='%23d4a259' stroke-width='0.5' opacity='0.035'/%3E%3C/svg%3E"); }
+    a { color: inherit; text-decoration: none; }
+    h1, h2, h3 { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 500; letter-spacing: -0.01em; }
+    .container { width: 100%; max-width: 1180px; margin: 0 auto; padding: 0 28px; }
+    .scroll-line { position: fixed; top: 0; left: 0; height: 2px; width: 0%; z-index: 90; background: linear-gradient(90deg, var(--accent), var(--accent-soft)); }
+    .preview-note { background: #090706; border-bottom: 1px solid var(--line-subtle); color: var(--muted); font-size: 11.5px; letter-spacing: 0.04em; text-align: center; padding: 8px 16px; }
+    .preview-note strong { color: var(--accent-soft); font-weight: 600; }
+    header { position: sticky; top: 0; z-index: 60; background: rgba(13, 11, 10, 0.86); backdrop-filter: blur(18px); border-bottom: 1px solid var(--line-subtle); }
+    .nav { display: flex; align-items: center; justify-content: space-between; padding: 16px 0; gap: 20px; }
+    .brand { display: flex; align-items: center; gap: 14px; }
+    .monogram { width: 38px; height: 38px; border: 1px solid rgba(212, 162, 89, 0.55); display: grid; place-items: center; font-family: "Cormorant Garamond", serif; font-size: 17px; color: var(--accent-soft); }
+    .brand-title { font-family: "Cormorant Garamond", serif; font-size: 20px; font-weight: 600; letter-spacing: 0.03em; line-height: 1.05; }
+    .brand-sub { font-size: 11px; color: var(--muted); letter-spacing: 0.06em; text-transform: uppercase; margin-top: 2px; }
+    .nav-links { display: flex; gap: 30px; font-size: 12.5px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+    .nav-links a:hover { color: var(--accent-soft); }
+    .nav-cta { border: 1px solid rgba(212, 162, 89, 0.55); color: var(--accent-soft); padding: 10px 20px; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; white-space: nowrap; transition: all 0.25s var(--ease); }
+    .nav-cta:hover { background: var(--accent); color: #0d0b0a; }
+    .hero { position: relative; min-height: 750px; display: flex; align-items: center; padding: 86px 0 82px; overflow: hidden; border-bottom: 1px solid var(--line-subtle); background: radial-gradient(ellipse 64% 58% at 78% 36%, rgba(212, 162, 89, 0.10), transparent 68%), radial-gradient(ellipse 50% 45% at 18% 85%, rgba(62, 39, 26, 0.25), transparent 72%), linear-gradient(180deg, #0f0c0b 0%, #090706 100%); }
+    .arch-svg { position: absolute; right: -2%; bottom: 0; width: 58%; max-width: 720px; height: auto; opacity: 0.20; pointer-events: none; }
+    .hero-grid { position: relative; z-index: 2; display: grid; grid-template-columns: 1.12fr 0.88fr; gap: 58px; align-items: center; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 12px; font-size: 11px; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent-soft); margin-bottom: 24px; }
+    .eyebrow::before { content: ""; width: 32px; height: 1px; background: var(--accent); }
+    h1 { font-size: clamp(48px, 6.1vw, 74px); line-height: 0.98; margin-bottom: 22px; }
+    h1 em { font-style: italic; color: var(--accent-soft); }
+    .lead { font-size: 16.5px; color: #d8d0c6; max-width: 495px; margin-bottom: 34px; line-height: 1.7; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 44px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; padding: 15px 28px; font-size: 12.5px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; border: 1px solid transparent; cursor: pointer; font-family: inherit; transition: all 0.25s var(--ease); }
+    .btn-primary { background: var(--accent); color: #0d0b0a; }
+    .btn-primary:hover { background: var(--accent-soft); transform: translateY(-1px); }
+    .btn-ghost { border-color: rgba(245, 240, 232, 0.24); color: var(--text); background: rgba(13, 11, 10, 0.45); }
+    .btn-ghost:hover { border-color: var(--accent); color: var(--accent-soft); }
+    .hero-meta { display: flex; gap: 36px; flex-wrap: wrap; border-top: 1px solid var(--line-subtle); padding-top: 22px; max-width: 480px; }
+    .meta-title { font-family: "Cormorant Garamond", serif; font-size: 32px; color: var(--accent-soft); line-height: 1; }
+    .meta-lbl { font-size: 11px; color: var(--muted); letter-spacing: 0.08em; text-transform: uppercase; margin-top: 6px; }
+    .estimator { background: rgba(19, 16, 14, 0.92); backdrop-filter: blur(22px); border: 1px solid var(--line); padding: 36px 34px; box-shadow: 0 36px 90px rgba(0, 0, 0, 0.50); }
+    .estimator h2 { font-size: 32px; line-height: 1.05; margin-bottom: 6px; }
+    .est-sub { font-size: 13px; color: var(--muted); margin-bottom: 22px; }
+    .field { margin-bottom: 16px; }
+    label { display: block; font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #cfc5b9; margin-bottom: 7px; }
+    select, input { width: 100%; background: rgba(9, 7, 6, 0.88); border: 1px solid rgba(245, 240, 232, 0.14); color: var(--text); padding: 12px 14px; font-size: 14px; font-family: inherit; outline: none; transition: border-color 0.2s; }
+    select:focus, input:focus { border-color: var(--accent); }
+    .row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .result-strip { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 16px 0; margin: 18px 0; display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+    .result-lbl { font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+    .result-val { font-family: "Cormorant Garamond", serif; font-size: 35px; font-weight: 600; color: var(--accent-soft); line-height: 1; }
+    .confirm-msg { display: none; margin-top: 14px; border: 1px solid rgba(212, 162, 89, 0.45); background: rgba(212, 162, 89, 0.08); color: var(--accent-soft); padding: 12px 14px; font-size: 13px; }
+    section { padding: 104px 0; border-bottom: 1px solid var(--line-subtle); }
+    .sec-head { max-width: 610px; margin-bottom: 54px; }
+    .sec-head h2 { font-size: clamp(38px, 4.6vw, 54px); line-height: 1.04; margin-bottom: 14px; }
+    .sec-head p { color: var(--muted); font-size: 15.5px; }
+    .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line-subtle); border: 1px solid var(--line-subtle); }
+    .svc-card { background: var(--bg-soft); padding: 40px 30px; transition: background 0.3s var(--ease); }
+    .svc-card:hover { background: var(--surface); }
+    .svc-num { font-family: "Cormorant Garamond", serif; font-size: 15px; color: var(--accent); letter-spacing: 0.16em; margin-bottom: 18px; }
+    .svc-card h3 { font-size: 28px; margin-bottom: 10px; }
+    .svc-card p { font-size: 14.5px; color: var(--muted); }
+    footer { padding: 72px 0 96px; background: #090706; color: var(--muted); font-size: 14px; }
+    .footer-grid { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 40px; }
+    .footer-grid h4 { font-family: "Cormorant Garamond", serif; font-size: 20px; color: var(--accent-soft); margin-bottom: 14px; }
+    .footer-copy { border-top: 1px solid var(--line-subtle); margin-top: 48px; padding-top: 24px; font-size: 12px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+    .mobile-bar { display: none; position: fixed; bottom: 0; left: 0; right: 0; z-index: 70; background: rgba(13, 11, 10, 0.96); border-top: 1px solid var(--line); padding: 10px 14px; gap: 10px; }
+    .mobile-bar a { flex: 1; text-align: center; padding: 12px; font-size: 12.5px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; }
+    [data-reveal] { opacity: 0; transform: translateY(18px); transition: opacity 0.7s var(--ease), transform 0.7s var(--ease); }
+    [data-reveal].is-visible { opacity: 1; transform: translateY(0); }
+    @media (max-width: 960px) { .hero-grid, .services-grid, .footer-grid { grid-template-columns: 1fr; } .nav-links { display: none; } .mobile-bar { display: flex; } .hero { min-height: auto; padding: 54px 0 58px; } section { padding: 72px 0; } .arch-svg { width: 110%; opacity: 0.11; } }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; } [data-reveal] { opacity: 1; transform: none; } }
+  </style>
+</head>
+<body>
+  <div class="scroll-line" id="scrollLine"></div>
+  <div class="preview-note"><strong>Studio Preview</strong> prepared for E &amp; E Chimney Sweeps (Bucks County, PA) · instant chimney &amp; hearth estimate</div>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#top">
+        <div class="monogram">EE</div>
+        <div>
+          <div class="brand-title">E &amp; E Chimney Sweeps</div>
+          <div class="brand-sub">Bucks County, PA · Since 1981</div>
+        </div>
+      </a>
+      <nav class="nav-links"><a href="#services">Services</a><a href="#showroom">Hearth Showroom</a><a href="#contact">Contact</a></nav>
+      <a class="nav-cta" href="tel:2159452200">(215) 945-2200</a>
+    </div>
+  </header>
+  <main id="top">
+    <section class="hero" style="padding:86px 0 82px;">
+      <svg class="arch-svg" viewBox="0 0 740 560" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <line x1="40" y1="530" x2="700" y2="530" stroke="#d4a259" stroke-width="1" />
+        <rect x="140" y="180" width="460" height="350" stroke="#d4a259" stroke-width="1" />
+        <rect x="115" y="152" width="510" height="28" stroke="#f5f0e8" stroke-width="0.7" />
+        <path d="M240 530V310C240 245 500 245 500 310V530" stroke="#d4a259" stroke-width="1.1" />
+        <path d="M270 530V322C270 272 470 272 470 322V530" stroke="#f5f0e8" stroke-width="0.6" stroke-dasharray="4 6" />
+        <rect x="295" y="40" width="150" height="112" stroke="#d4a259" stroke-width="0.7" />
+        <line x1="295" y1="78" x2="445" y2="78" stroke="#f5f0e8" stroke-width="0.5" />
+        <line x1="295" y1="115" x2="445" y2="115" stroke="#f5f0e8" stroke-width="0.5" />
+      </svg>
+      <div class="container hero-grid">
+        <div data-reveal>
+          <div class="eyebrow">More Than 40 Years · Since 1981</div>
+          <h1>Warmth, Safety &amp; <em>Hearth</em> Craftsmanship.</h1>
+          <p class="lead">Certified, insured chimney cleaning, repair, and full fireplace and stove services for Bucks County, Greater Philadelphia, and Central New Jersey. Visit our hearth showroom or request service in under a minute.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#estimate">Instant Service Estimate</a>
+            <a class="btn btn-ghost" href="tel:2159452200">Call (215) 945-2200</a>
+          </div>
+          <div class="hero-meta">
+            <div><div class="meta-title">45+</div><div class="meta-lbl">Years Serving PA &amp; NJ</div></div>
+            <div><div class="meta-title">Certified</div><div class="meta-lbl">Insured Technicians</div></div>
+            <div><div class="meta-title">Showroom</div><div class="meta-lbl">Wood, Gas &amp; Electric</div></div>
+          </div>
+        </div>
+        <aside class="estimator" id="estimate" data-reveal style="transition-delay:100ms;">
+          <h2>Instant Chimney &amp; Hearth Estimate</h2>
+          <p class="est-sub">Ballpark planning range. Final quote confirmed after inspection.</p>
+          <form id="eeForm">
+            <div class="field">
+              <label for="esvc">Service Needed</label>
+              <select id="esvc">
+                <option value="sweep" selected>Chimney Cleaning &amp; Inspection</option>
+                <option value="repair">Chimney Repair, Crown or Masonry</option>
+                <option value="fireplace">Fireplace or Stove Service</option>
+                <option value="showroom">Showroom Hearth Consultation</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="efuel">Fireplace Fuel Type</label>
+              <select id="efuel">
+                <option value="wood" selected>Wood-Burning</option>
+                <option value="gas">Gas Fireplace</option>
+                <option value="electric">Electric Hearth</option>
+              </select>
+            </div>
+            <div class="result-strip">
+              <div class="result-lbl">Estimated Range</div>
+              <div class="result-val" id="eRange">$195 - $345</div>
+            </div>
+            <div class="row-2 field">
+              <input type="text" id="ename" placeholder="Your Name" required />
+              <input type="tel" id="ephone" placeholder="Phone Number" required />
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;">Request Service</button>
+            <div class="confirm-msg" id="eConfirm"></div>
+          </form>
+        </aside>
+      </div>
+    </section>
+    <section id="services" class="motif-bg">
+      <div class="container">
+        <div class="sec-head" data-reveal>
+          <div class="eyebrow">Chimney &amp; Hearth</div>
+          <h2>From Annual Sweeps to Custom Hearths.</h2>
+          <p>Protecting your home's value, safety, and comfort across every season since 1981.</p>
+        </div>
+        <div class="services-grid" data-reveal>
+          <article class="svc-card"><div class="svc-num">01</div><h3>Chimney Cleaning &amp; Care</h3><p>Thorough sweeping, flue inspections, and preventative maintenance by fully certified, insured technicians.</p></article>
+          <article class="svc-card"><div class="svc-num">02</div><h3>Chimney Repair</h3><p>Masonry repairs, crowns, caps, and lining work built to keep moisture out and draft flowing safely.</p></article>
+          <article class="svc-card" id="showroom"><div class="svc-num">03</div><h3>Fireplaces &amp; Showroom</h3><p>Wood, gas, and electric fireplace servicing, stoves, and curated hearth accessories in our showroom.</p></article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div><h4>E &amp; E Chimney Sweeps</h4><p style="max-width:340px;">Award-winning chimney service and hearth specialists serving Philadelphia and Central NJ since 1981.</p></div>
+        <div><h4>Service Region</h4><p>Bucks County &amp; Greater Philadelphia, PA<br />Central New Jersey</p></div>
+        <div><h4>Direct Contact</h4><p><a href="tel:2159452200" style="color:var(--accent-soft);font-weight:600;">(215) 945-2200</a><br /><a href="mailto:info@eesweeps.com">info@eesweeps.com</a></p></div>
+      </div>
+      <div class="footer-copy"><span>&copy; 2026 E &amp; E Chimney Sweeps. All rights reserved.</span><span>Interactive redesign concept · demo inquiry only</span></div>
+    </div>
+  </footer>
+  <div class="mobile-bar">
+    <a href="tel:2159452200" style="border:1px solid var(--line);color:var(--text);">Call Now</a>
+    <a href="#estimate" style="background:var(--accent);color:#0d0b0a;">Request Service</a>
+  </div>
+  <script>
+    (function () {
+      const base = { sweep: [195, 345], repair: [650, 2600], fireplace: [225, 580], showroom: [0, 0] };
+      const sEl = document.getElementById("esvc"), fEl = document.getElementById("efuel"), rEl = document.getElementById("eRange");
+      const fmt = (n) => "$" + (Math.round(n / 5) * 5).toLocaleString();
+      function update() {
+        const s = sEl.value;
+        if (s === "showroom") { rEl.textContent = "Free Consult"; return; }
+        const [lo, hi] = base[s]; const m = fEl.value === "wood" ? 1 : (fEl.value === "gas" ? 0.92 : 0.75);
+        rEl.textContent = fmt(lo * m) + " - " + fmt(hi * m);
+      }
+      sEl.addEventListener("change", update); fEl.addEventListener("change", update); update();
+      document.getElementById("eeForm").addEventListener("submit", (e) => {
+        e.preventDefault();
+        const b = document.getElementById("eConfirm");
+        b.style.display = "block";
+        b.textContent = "Preview confirmed for " + document.getElementById("ename").value.trim() + " (" + rEl.textContent + "). On the live site, this routes straight to info@eesweeps.com.";
+      });
+      const sl = document.getElementById("scrollLine");
+      window.addEventListener("scroll", () => { const h = document.documentElement.scrollHeight - window.innerHeight; sl.style.width = h > 0 ? ((window.scrollY / h) * 100).toFixed(1) + "%" : "0%"; }, { passive: true });
+      const rev = document.querySelectorAll("[data-reveal]");
+      if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        const io = new IntersectionObserver((es) => es.forEach((en) => { if (en.isIntersecting) { en.target.classList.add("is-visible"); io.unobserve(en.target); } }), { threshold: 0.12 });
+        rev.forEach((el) => io.observe(el));
+      } else { rev.forEach((el) => el.classList.add("is-visible")); }
+    })();
+  </script>
+</body>
+</html>
