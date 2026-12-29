@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Don's Plumbing and Drain | Akron &amp; Portage Lakes, OH (30+ Years)</title>
+  <meta name="description" content="Over 30 years of family-rooted plumbing experience in Akron and Portage Lakes, OH. Speak directly with Don. Senior and military veteran discounts available." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Plumber",
+    "name": "Don's Plumbing and Drain",
+    "telephone": "+1-330-431-7367",
+    "email": "donsplumbing45@gmail.com",
+    "areaServed": "Akron, Portage Lakes & Northeast Ohio"
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #f4f6f8;
+      --surface: #ffffff;
+      --ink: #141c24;
+      --muted: #50606f;
+      --line: #d3dbe3;
+      --primary: #1a334a;
+      --primary-deep: #102334;
+      --brass: #8c6a38;
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      padding-bottom: 72px;
+    }
+    h1, h2, h3 { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 500; letter-spacing: -0.015em; }
+    a { color: inherit; text-decoration: none; }
+    .container { width: 100%; max-width: 1140px; margin: 0 auto; padding: 0 28px; }
+
+    header {
+      position: sticky; top: 0; z-index: 30;
+      background: rgba(244, 246, 248, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav { display: flex; justify-content: space-between; align-items: center; padding: 16px 0; gap: 16px; }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .monogram {
+      width: 38px; height: 38px; border: 1px solid var(--primary);
+      display: grid; place-items: center; font-family: "Cormorant Garamond", serif;
+      font-size: 18px; color: var(--primary); letter-spacing: 0.06em;
+    }
+    .brand-title { font-family: "Cormorant Garamond", serif; font-size: 21px; font-weight: 600; line-height: 1.05; }
+    .brand-sub { font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.14em; color: var(--brass); }
+    .nav-links { display: flex; gap: 22px; align-items: center; font-size: 13px; color: var(--muted); }
+    .nav-links a:hover { color: var(--primary); }
+    .nav-tel {
+      border: 1px solid var(--primary); color: var(--primary);
+      padding: 9px 18px; font-size: 12px; font-weight: 600; letter-spacing: 0.08em;
+      transition: all 0.25s var(--ease); white-space: nowrap;
+    }
+    .nav-tel:hover { background: var(--primary); color: #ffffff; }
+
+    .hero {
+      padding: 84px 0 72px;
+      display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 56px; align-items: center;
+      border-bottom: 1px solid var(--line);
+    }
+    .eyebrow {
+      font-size: 11px; font-weight: 600; letter-spacing: 0.18em;
+      text-transform: uppercase; color: var(--brass); margin-bottom: 18px;
+      display: flex; align-items: center; gap: 12px;
+    }
+    .eyebrow::before { content: ""; width: 28px; height: 1px; background: var(--brass); }
+    h1 { font-size: clamp(44px, 5.4vw, 68px); line-height: 1.02; margin-bottom: 20px; }
+    h1 em { font-style: italic; color: var(--primary); }
+    .lead { font-size: 16px; color: var(--muted); max-width: 56ch; margin-bottom: 30px; }
+    .cta-row { display: flex; gap: 14px; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 13px 26px; font-size: 12px; font-weight: 600; letter-spacing: 0.11em;
+      text-transform: uppercase; border: 1px solid transparent; cursor: pointer;
+      transition: all 0.25s var(--ease); font-family: inherit;
+    }
+    .btn-primary { background: var(--primary); color: #ffffff; }
+    .btn-primary:hover { background: var(--primary-deep); transform: translateY(-1px); }
+    .btn-outline { border-color: var(--primary); color: var(--primary); background: transparent; }
+    .btn-outline:hover { background: rgba(26, 51, 74, 0.06); }
+
+    .elevation { background: var(--surface); border: 1px solid var(--line); padding: 28px; }
+    .elevation svg { width: 100%; height: auto; display: block; }
+    .elevation-cap {
+      margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--line);
+      display: flex; justify-content: space-between; font-size: 11px; letter-spacing: 0.1em;
+      text-transform: uppercase; color: var(--muted);
+    }
+
+    section.band { padding: 72px 0; border-bottom: 1px solid var(--line); }
+    .section-head { max-width: 640px; margin-bottom: 40px; }
+    .section-head h2 { font-size: clamp(34px, 4vw, 48px); line-height: 1.06; margin-bottom: 10px; }
+    .section-head p { color: var(--muted); font-size: 15px; }
+
+    .services-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px;
+      background: var(--line); border: 1px solid var(--line);
+    }
+    .svc { background: var(--surface); padding: 28px 26px; }
+    .svc-num { font-family: "Cormorant Garamond", serif; font-size: 16px; color: var(--brass); margin-bottom: 10px; }
+    .svc h3 { font-size: 26px; line-height: 1.1; margin-bottom: 8px; }
+    .svc p { font-size: 13.5px; color: var(--muted); }
+
+    .reviews-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .review {
+      background: var(--surface); border: 1px solid var(--line); padding: 28px 24px;
+      display: flex; flex-direction: column; justify-content: space-between;
+    }
+    .review p { font-family: "Cormorant Garamond", serif; font-size: 21px; line-height: 1.35; color: var(--ink); margin-bottom: 16px; }
+    .review cite { font-style: normal; font-size: 11.5px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--brass); font-weight: 600; }
+
+    .calc-wrap {
+      display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 40px;
+      background: var(--surface); border: 1px solid var(--line); padding: 40px;
+    }
+    .form-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    label { display: flex; flex-direction: column; gap: 6px; font-size: 12.5px; font-weight: 600; letter-spacing: 0.04em; color: var(--ink); }
+    label.full { grid-column: 1 / -1; }
+    select, input, textarea {
+      width: 100%; padding: 11px 12px; border: 1px solid var(--line); background: #fafbfc;
+      font: inherit; font-weight: 400; color: var(--ink);
+    }
+    textarea { min-height: 80px; resize: vertical; }
+    .check-row { flex-direction: row; align-items: center; gap: 10px; font-weight: 400; }
+    .check-row input { width: auto; }
+    .estimate-card {
+      border-left: 1px solid var(--line); padding-left: 36px;
+      display: flex; flex-direction: column; justify-content: center;
+    }
+    .est-range { font-family: "Cormorant Garamond", serif; font-size: 52px; color: var(--primary); line-height: 1; margin: 10px 0 8px; }
+    .est-note { font-size: 13px; color: var(--muted); margin-bottom: 18px; }
+    .est-confirm {
+      margin-top: 14px; padding: 12px 14px; background: #edf3f8; border: 1px solid #b5c9dc;
+      font-size: 13px; color: var(--primary);
+    }
+
+    footer { padding: 40px 0 36px; font-size: 13px; color: var(--muted); }
+    .footer-inner { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 16px; }
+
+    .mobile-bar {
+      display: none; position: fixed; bottom: 0; left: 0; right: 0; z-index: 40;
+      background: var(--primary); color: #ffffff; padding: 12px 16px;
+      justify-content: space-between; align-items: center; font-size: 13px; font-weight: 600;
+    }
+    .mobile-bar a { padding: 8px 14px; border: 1px solid rgba(255,255,255,0.45); font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.08em; }
+
+    .reveal { opacity: 0; transform: translateY(16px); transition: opacity 0.6s var(--ease), transform 0.6s var(--ease); }
+    .reveal.in { opacity: 1; transform: none; }
+    @media (prefers-reduced-motion: reduce) {
+      .reveal { opacity: 1; transform: none; transition: none; }
+      html { scroll-behavior: auto; }
+    }
+    @media (max-width: 900px) {
+      .hero, .calc-wrap { grid-template-columns: 1fr; }
+      .services-grid, .reviews-grid { grid-template-columns: repeat(2, 1fr); }
+      .estimate-card { border-left: none; border-top: 1px solid var(--line); padding-left: 0; padding-top: 24px; }
+      .nav-links { display: none; }
+      .mobile-bar { display: flex; }
+    }
+    @media (max-width: 580px) {
+      .services-grid, .reviews-grid, .form-grid { grid-template-columns: 1fr; }
+      .calc-wrap { padding: 26px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="#top" class="brand">
+        <div class="monogram">DP</div>
+        <div>
+          <div class="brand-title">Don's Plumbing &amp; Drain</div>
+          <div class="brand-sub">Akron &amp; Portage Lakes</div>
+        </div>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#services">Services</a>
+        <a href="#reviews">Testimonials</a>
+        <a href="#estimate">Free Consultation</a>
+      </nav>
+      <a class="nav-tel" href="tel:+13304317367">Call (330) 431-7367</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="container hero">
+      <div class="reveal">
+        <div class="eyebrow">30+ Years Experience · Family-Rooted</div>
+        <h1>Speak directly with <em>Don</em> for honest plumbing work.</h1>
+        <p class="lead">Serving Akron, Portage Lakes, and Northeast Ohio with over 30 years of hands-on experience passed down from a family-owned business. Senior citizen and military veteran discounts available on every service.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#estimate">Estimate &amp; Consultation</a>
+          <a class="btn btn-outline" href="tel:+13304317367">Tap to Call (330) 431-7367</a>
+        </div>
+      </div>
+      <div class="elevation reveal" aria-hidden="true">
+        <svg viewBox="0 0 360 250" role="img" focusable="false">
+          <rect x="20" y="20" width="320" height="210" fill="#f9fbfd" stroke="#d3dbe3" stroke-width="1"/>
+          <text x="42" y="48" font-family="Georgia, serif" font-size="14" fill="#141c24">Drain &amp; Water Line Profile</text>
+          <line x1="42" y1="64" x2="318" y2="64" stroke="#d3dbe3" stroke-width="1"/>
+          <path d="M58 92 H152 V158 H258 V116 H302" fill="none" stroke="#1a334a" stroke-width="2"/>
+          <path d="M58 144 H126 V186 H288" fill="none" stroke="#8c6a38" stroke-width="1.4" stroke-dasharray="5 3"/>
+          <rect x="138" y="80" width="28" height="24" fill="#f4f6f8" stroke="#1a334a" stroke-width="1.3"/>
+          <circle cx="258" cy="158" r="10" fill="#f4f6f8" stroke="#8c6a38" stroke-width="1.5"/>
+          <text x="42" y="212" font-family="-apple-system, sans-serif" font-size="9.5" letter-spacing="1.4" fill="#50606f">SENIOR &amp; VETERAN DISCOUNTS · DIRECT OWNER SERVICE</text>
+        </svg>
+        <div class="elevation-cap">
+          <span>Akron &amp; Portage Lakes</span>
+          <span>Northeast Ohio</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="band">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow">Services</div>
+          <h2>Pipes, Leaks, Drains &amp; Installations</h2>
+          <p>Practical plumbing solutions done right the first time, with owner accountability from call to completion.</p>
+        </div>
+        <div class="services-grid reveal">
+          <article class="svc"><div class="svc-num">01</div><h3>Drain Cleaning</h3><p>Main lines, downspouts, sinks, and tubs cleared thoroughly so recurring backups stop for good.</p></article>
+          <article class="svc"><div class="svc-num">02</div><h3>Water Line Repair</h3><p>Diagnosis, spot repair, and full water line installation for leaks, pressure drops, and aging pipework.</p></article>
+          <article class="svc"><div class="svc-num">03</div><h3>Hot Water Heaters</h3><p>Reliable installation and replacement sized to your household demand and existing hookups.</p></article>
+          <article class="svc"><div class="svc-num">04</div><h3>Well &amp; Pump Repair</h3><p>Troubleshooting and replacement for residential well pumps and connected water delivery lines.</p></article>
+          <article class="svc"><div class="svc-num">05</div><h3>Faucets, Valves &amp; Appliances</h3><p>Clean installation for faucets, shutoff valves, garbage disposals, and dishwashers.</p></article>
+          <article class="svc"><div class="svc-num">06</div><h3>Bathroom Remodeling</h3><p>Plumbing prep and new fixture installations for updated bathrooms and additions.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews" class="band">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow">Customer Notes</div>
+          <h2>Trusted by Northeast Ohio Neighbors</h2>
+        </div>
+        <div class="reviews-grid reveal">
+          <blockquote class="review">
+            <p>"I've been using Don's Plumbing and Drain for over 10 years. I've never had a problem and Don is very friendly and professional!"</p>
+            <cite>Andy Martin</cite>
+          </blockquote>
+          <blockquote class="review">
+            <p>"I hired 3 plumbers because my drains kept clogging up. I finally heard about Don through an acquaintance. I'll never use anyone else."</p>
+            <cite>Cecile Johns</cite>
+          </blockquote>
+          <blockquote class="review">
+            <p>"Don is a great guy and does great work! You won't need another plumber!"</p>
+            <cite>Timothy Jackson</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section id="estimate" class="band">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow">Free Consultation</div>
+          <h2>Quick Estimate &amp; Callback Request</h2>
+          <p>Toggle your senior or military veteran discount below for a rough planning range, then send your note straight to Don.</p>
+        </div>
+        <div class="calc-wrap reveal">
+          <form id="donsForm" class="form-grid">
+            <label class="full">
+              Service Needed
+              <select id="donsService">
+                <option value="drain">Drain Cleaning (Main, Sink, Tub or Downspout)</option>
+                <option value="faucet">Faucet, Valve, Disposal or Dishwasher</option>
+                <option value="waterline">Water Line Repair / Installation</option>
+                <option value="heater">Hot Water Heater Installation</option>
+                <option value="well">Well &amp; Pump Repair</option>
+                <option value="bath">Bathroom Remodel / New Installation</option>
+              </select>
+            </label>
+            <label class="full check-row">
+              <input type="checkbox" id="discountCheck" />
+              Apply senior citizen or military veteran discount preview (10% illustrative)
+            </label>
+            <label>
+              Your Name
+              <input type="text" id="donsName" required placeholder="Full name" />
+            </label>
+            <label>
+              Phone or Email
+              <input type="text" id="donsContact" required placeholder="(330) 555-0100" />
+            </label>
+            <label class="full">
+              Message for Don
+              <textarea id="donsMsg" placeholder="Describe the leak, drain issue, or project"></textarea>
+            </label>
+            <div class="full">
+              <button type="submit" class="btn btn-primary">Request Consultation</button>
+            </div>
+          </form>
+          <div class="estimate-card">
+            <div class="eyebrow">Illustrative Range</div>
+            <div class="est-range" id="donsRange">$150 - $300</div>
+            <p class="est-note" id="donsNote">Speak directly with Don to confirm the exact scope and discount on site before work starts.</p>
+            <a class="btn btn-outline" href="tel:+13304317367">Call (330) 431-7367</a>
+            <div class="est-confirm" id="donsConfirm" hidden></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>Don's Plumbing and Drain · Akron &amp; Portage Lakes, Ohio</span>
+      <span><a href="tel:+13304317367">(330) 431-7367</a> · <a href="mailto:donsplumbing45@gmail.com">donsplumbing45@gmail.com</a></span>
+    </div>
+  </footer>
+
+  <div class="mobile-bar">
+    <span>Don's Plumbing &amp; Drain</span>
+    <a href="tel:+13304317367">Call Now</a>
+  </div>
+
+  <script>
+    (function () {
+      const RATES = {
+        drain: [150, 300],
+        faucet: [165, 360],
+        waterline: [280, 950],
+        heater: [1150, 2100],
+        well: [320, 980],
+        bath: [900, 3400]
+      };
+      const svcEl = document.getElementById("donsService");
+      const discEl = document.getElementById("discountCheck");
+      const rangeEl = document.getElementById("donsRange");
+      const noteEl = document.getElementById("donsNote");
+      const formEl = document.getElementById("donsForm");
+      const confirmEl = document.getElementById("donsConfirm");
+
+      function update() {
+        const pair = RATES[svcEl.value] || [150, 300];
+        const factor = discEl.checked ? 0.9 : 1;
+        const low = Math.round(pair[0] * factor);
+        const high = Math.round(pair[1] * factor);
+        rangeEl.textContent = "$" + low.toLocaleString("en-US") + " - $" + high.toLocaleString("en-US");
+        noteEl.textContent = discEl.checked
+          ? "Includes illustrative 10% senior/veteran savings. Exact discount and quote confirmed directly with Don."
+          : "Speak directly with Don to confirm the exact scope and discount on site before work starts.";
+      }
+
+      svcEl.addEventListener("change", update);
+      discEl.addEventListener("change", update);
+      update();
+
+      formEl.addEventListener("submit", function (e) {
+        e.preventDefault();
+        const name = document.getElementById("donsName").value.trim();
+        confirmEl.hidden = false;
+        confirmEl.textContent = "Thanks, " + (name || "there") + ". Preview note prepared (" + rangeEl.textContent + "). Once live, this routes straight to donsplumbing45@gmail.com.";
+      });
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("in");
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+      document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
+    })();
+  </script>
+</body>
+</html>
