@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rassey Industries | Precision CNC Machining Since 1970</title>
+  <meta name="description" content="IATF 16949 certified precision CNC machining in Shelby Township, MI since 1970. Castings, forgings, bar stock, and light assemblies for truck, bus, and automotive programs. Call 586-803-9500." />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Rassey Industries",
+    "foundingDate": "1970",
+    "telephone": "+1-586-803-9500",
+    "email": "rassey_sales@rassey.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Shelby Township",
+      "addressRegion": "MI",
+      "addressCountry": "US"
+    }
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #080a0e; --bg-soft: #0e1117; --surface: #131822;
+      --accent: #cfb064; --accent-soft: #ecd69b;
+      --text: #f3f1eb; --muted: #98a2b2;
+      --line: rgba(207, 176, 100, 0.20); --line-subtle: rgba(243, 241, 235, 0.08);
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+    .motif-bg { background-image: url("data:image/svg+xml,%3Csvg width='96' height='96' viewBox='0 0 96 96' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 48h96M48 0v96' stroke='%23cfb064' stroke-width='0.5' opacity='0.035'/%3E%3Ccircle cx='48' cy='48' r='22' fill='none' stroke='%23f3f1eb' stroke-width='0.4' opacity='0.025'/%3E%3C/svg%3E"); }
+    a { color: inherit; text-decoration: none; }
+    h1, h2, h3 { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 500; letter-spacing: -0.01em; }
+    .container { width: 100%; max-width: 1180px; margin: 0 auto; padding: 0 28px; }
+    .scroll-line { position: fixed; top: 0; left: 0; height: 2px; width: 0%; z-index: 90; background: linear-gradient(90deg, var(--accent), var(--accent-soft)); }
+    .preview-note { background: #05070a; border-bottom: 1px solid var(--line-subtle); color: var(--muted); font-size: 11.5px; letter-spacing: 0.04em; text-align: center; padding: 8px 16px; }
+    .preview-note strong { color: var(--accent-soft); font-weight: 600; }
+    header { position: sticky; top: 0; z-index: 60; background: rgba(8, 10, 14, 0.86); backdrop-filter: blur(18px); border-bottom: 1px solid var(--line-subtle); }
+    .nav { display: flex; align-items: center; justify-content: space-between; padding: 16px 0; gap: 20px; }
+    .brand { display: flex; align-items: center; gap: 14px; }
+    .monogram { width: 38px; height: 38px; border: 1px solid rgba(207, 176, 100, 0.55); display: grid; place-items: center; font-family: "Cormorant Garamond", serif; font-size: 18px; color: var(--accent-soft); }
+    .brand-title { font-family: "Cormorant Garamond", serif; font-size: 20px; font-weight: 600; letter-spacing: 0.03em; line-height: 1.05; }
+    .brand-sub { font-size: 11px; color: var(--muted); letter-spacing: 0.06em; text-transform: uppercase; margin-top: 2px; }
+    .nav-links { display: flex; gap: 30px; font-size: 12.5px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+    .nav-links a:hover { color: var(--accent-soft); }
+    .nav-cta { border: 1px solid rgba(207, 176, 100, 0.55); color: var(--accent-soft); padding: 10px 20px; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; white-space: nowrap; transition: all 0.25s var(--ease); }
+    .nav-cta:hover { background: var(--accent); color: #080a0e; }
+    .hero { position: relative; min-height: 750px; display: flex; align-items: center; padding: 86px 0 82px; overflow: hidden; border-bottom: 1px solid var(--line-subtle); background: radial-gradient(ellipse 64% 58% at 78% 30%, rgba(207, 176, 100, 0.09), transparent 68%), radial-gradient(ellipse 52% 45% at 15% 85%, rgba(36, 48, 72, 0.26), transparent 72%), linear-gradient(180deg, #0b0e14 0%, #06080b 100%); }
+    .arch-svg { position: absolute; right: -2%; bottom: 4%; width: 58%; max-width: 720px; height: auto; opacity: 0.20; pointer-events: none; }
+    .hero-grid { position: relative; z-index: 2; display: grid; grid-template-columns: 1.12fr 0.88fr; gap: 58px; align-items: center; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 12px; font-size: 11px; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent-soft); margin-bottom: 24px; }
+    .eyebrow::before { content: ""; width: 32px; height: 1px; background: var(--accent); }
+    h1 { font-size: clamp(48px, 6.1vw, 74px); line-height: 0.98; margin-bottom: 22px; }
+    h1 em { font-style: italic; color: var(--accent-soft); }
+    .lead { font-size: 16.5px; color: #cfd5df; max-width: 495px; margin-bottom: 34px; line-height: 1.7; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 44px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; padding: 15px 28px; font-size: 12.5px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; border: 1px solid transparent; cursor: pointer; font-family: inherit; transition: all 0.25s var(--ease); }
+    .btn-primary { background: var(--accent); color: #080a0e; }
+    .btn-primary:hover { background: var(--accent-soft); transform: translateY(-1px); }
+    .btn-ghost { border-color: rgba(243, 241, 235, 0.24); color: var(--text); background: rgba(8, 10, 14, 0.45); }
+    .btn-ghost:hover { border-color: var(--accent); color: var(--accent-soft); }
+    .hero-meta { display: flex; gap: 36px; flex-wrap: wrap; border-top: 1px solid var(--line-subtle); padding-top: 22px; max-width: 480px; }
+    .meta-title { font-family: "Cormorant Garamond", serif; font-size: 32px; color: var(--accent-soft); line-height: 1; }
+    .meta-lbl { font-size: 11px; color: var(--muted); letter-spacing: 0.08em; text-transform: uppercase; margin-top: 6px; }
+    .estimator { background: rgba(14, 17, 23, 0.92); backdrop-filter: blur(22px); border: 1px solid var(--line); padding: 36px 34px; box-shadow: 0 36px 90px rgba(0, 0, 0, 0.50); }
+    .estimator h2 { font-size: 31px; line-height: 1.05; margin-bottom: 6px; }
+    .est-sub { font-size: 13px; color: var(--muted); margin-bottom: 22px; }
+    .field { margin-bottom: 16px; }
+    label { display: block; font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #c7ceda; margin-bottom: 7px; }
+    select, input { width: 100%; background: rgba(6, 8, 11, 0.88); border: 1px solid rgba(243, 241, 235, 0.14); color: var(--text); padding: 12px 14px; font-size: 14px; font-family: inherit; outline: none; transition: border-color 0.2s; }
+    select:focus, input:focus { border-color: var(--accent); }
+    .row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .confirm-msg { display: none; margin-top: 14px; border: 1px solid rgba(207, 176, 100, 0.45); background: rgba(207, 176, 100, 0.08); color: var(--accent-soft); padding: 12px 14px; font-size: 13px; }
+    section { padding: 104px 0; border-bottom: 1px solid var(--line-subtle); }
+    .sec-head { max-width: 610px; margin-bottom: 54px; }
+    .sec-head h2 { font-size: clamp(38px, 4.6vw, 54px); line-height: 1.04; margin-bottom: 14px; }
+    .sec-head p { color: var(--muted); font-size: 15.5px; }
+    .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line-subtle); border: 1px solid var(--line-subtle); }
+    .svc-card { background: var(--bg-soft); padding: 40px 30px; transition: background 0.3s var(--ease); }
+    .svc-card:hover { background: var(--surface); }
+    .svc-num { font-family: "Cormorant Garamond", serif; font-size: 15px; color: var(--accent); letter-spacing: 0.16em; margin-bottom: 18px; }
+    .svc-card h3 { font-size: 28px; margin-bottom: 10px; }
+    .svc-card p { font-size: 14.5px; color: var(--muted); }
+    footer { padding: 72px 0 96px; background: #05070a; color: var(--muted); font-size: 14px; }
+    .footer-grid { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 40px; }
+    .footer-grid h4 { font-family: "Cormorant Garamond", serif; font-size: 20px; color: var(--accent-soft); margin-bottom: 14px; }
+    .footer-copy { border-top: 1px solid var(--line-subtle); margin-top: 48px; padding-top: 24px; font-size: 12px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+    .mobile-bar { display: none; position: fixed; bottom: 0; left: 0; right: 0; z-index: 70; background: rgba(8, 10, 14, 0.96); border-top: 1px solid var(--line); padding: 10px 14px; gap: 10px; }
+    .mobile-bar a { flex: 1; text-align: center; padding: 12px; font-size: 12.5px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; }
+    [data-reveal] { opacity: 0; transform: translateY(18px); transition: opacity 0.7s var(--ease), transform 0.7s var(--ease); }
+    [data-reveal].is-visible { opacity: 1; transform: translateY(0); }
+    @media (max-width: 960px) { .hero-grid, .services-grid, .footer-grid { grid-template-columns: 1fr; } .nav-links { display: none; } .mobile-bar { display: flex; } .hero { min-height: auto; padding: 54px 0 58px; } section { padding: 72px 0; } .arch-svg { width: 110%; opacity: 0.11; } }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; } [data-reveal] { opacity: 1; transform: none; } }
+  </style>
+</head>
+<body>
+  <div class="scroll-line" id="scrollLine"></div>
+  <div class="preview-note"><strong>Studio Preview</strong> prepared for Rassey Industries (Shelby Township, MI) · fast front-page RFQ intake</div>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#top">
+        <div class="monogram">RI</div>
+        <div>
+          <div class="brand-title">Rassey Industries</div>
+          <div class="brand-sub">Shelby Township, MI · Since 1970</div>
+        </div>
+      </a>
+      <nav class="nav-links"><a href="#capabilities">Capabilities</a><a href="#contact">Contact</a></nav>
+      <a class="nav-cta" href="tel:5868039500">586-803-9500</a>
+    </div>
+  </header>
+  <main id="top">
+    <section class="hero" style="padding:86px 0 82px;">
+      <svg class="arch-svg" viewBox="0 0 680 540" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <circle cx="340" cy="270" r="185" stroke="#cfb064" stroke-width="1" />
+        <circle cx="340" cy="270" r="126" stroke="#f3f1eb" stroke-width="0.6" stroke-dasharray="6 6" />
+        <circle cx="340" cy="270" r="64" stroke="#cfb064" stroke-width="1.1" />
+        <line x1="115" y1="270" x2="565" y2="270" stroke="#cfb064" stroke-width="0.6" />
+        <line x1="340" y1="45" x2="340" y2="495" stroke="#cfb064" stroke-width="0.6" />
+        <circle cx="340" cy="144" r="12" stroke="#f3f1eb" stroke-width="0.7" />
+        <circle cx="466" cy="270" r="12" stroke="#f3f1eb" stroke-width="0.7" />
+        <circle cx="340" cy="396" r="12" stroke="#f3f1eb" stroke-width="0.7" />
+        <circle cx="214" cy="270" r="12" stroke="#f3f1eb" stroke-width="0.7" />
+      </svg>
+      <div class="container hero-grid">
+        <div data-reveal>
+          <div class="eyebrow">IATF 16949 Certified · Since 1970</div>
+          <h1>Precision <em>Drives</em> Performance.</h1>
+          <p class="lead">Machining castings, forgings, bar stock, and fabrications into finished components and light assemblies for truck, bus, and automotive programs across low and high volumes.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#rfq">Request a Part Quote</a>
+            <a class="btn btn-ghost" href="tel:5868039500">Call 586-803-9500</a>
+          </div>
+          <div class="hero-meta">
+            <div><div class="meta-title">1970</div><div class="meta-lbl">Family Founded</div></div>
+            <div><div class="meta-title">IATF</div><div class="meta-lbl">16949 Certified</div></div>
+            <div><div class="meta-title">Tier 1 &amp; 2</div><div class="meta-lbl">Automotive Programs</div></div>
+          </div>
+        </div>
+        <aside class="estimator" id="rfq" data-reveal style="transition-delay:100ms;">
+          <h2>Quick Part RFQ Intake</h2>
+          <p class="est-sub">Check if we can make your part. Engineering responds directly to your spec.</p>
+          <form id="riForm">
+            <div class="field">
+              <label for="rstock">Starting Material</label>
+              <select id="rstock">
+                <option value="cast" selected>Casting or Forging</option>
+                <option value="bar">Bar Stock (Turned / Milled)</option>
+                <option value="fab">Fabrication / Welded Blank</option>
+                <option value="assy">Light Assembly (Multi-Component)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="rvol">Estimated Annual Volume</label>
+              <select id="rvol">
+                <option value="low" selected>Low Volume / Prototype (&lt; 1,000 pcs)</option>
+                <option value="mid">Mid Volume (1,000 to 25,000 pcs)</option>
+                <option value="high">High Volume (25,000+ pcs)</option>
+              </select>
+            </div>
+            <div class="row-2 field">
+              <input type="text" id="rname" placeholder="Your Name" required />
+              <input type="text" id="rcomp" placeholder="Company" required />
+            </div>
+            <div class="field">
+              <input type="email" id="remail" placeholder="Work Email" required />
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;">Submit RFQ Check</button>
+            <div class="confirm-msg" id="riConfirm"></div>
+          </form>
+        </aside>
+      </div>
+    </section>
+    <section id="capabilities" class="motif-bg">
+      <div class="container">
+        <div class="sec-head" data-reveal>
+          <div class="eyebrow">Single-Source Machining</div>
+          <h2>Complex Parts. Complete Assemblies.</h2>
+          <p>Trusted by Tier 1 and Tier 2 suppliers for tight tolerances and reliable delivery.</p>
+        </div>
+        <div class="services-grid" data-reveal>
+          <article class="svc-card"><div class="svc-num">01</div><h3>Turned, Milled &amp; Threaded</h3><p>Splined flanges, heavy truck pins, cross-drilled blocks, spacers, and slotted stepped sleeves.</p></article>
+          <article class="svc-card"><div class="svc-num">02</div><h3>Powertrain Components</h3><p>Ring carriers, internal splines, drilled bolt circles, and precision automotive drivetrain parts.</p></article>
+          <article class="svc-card"><div class="svc-num">03</div><h3>In-House Assemblies</h3><p>Complete hydraulic slave cylinders and multi-component assemblies built and inspected under one roof.</p></article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div><h4>Rassey Industries</h4><p style="max-width:340px;">Precision CNC machining for truck, bus, and automotive programs since 1970.</p></div>
+        <div><h4>Facility</h4><p>Shelby Township, Michigan<br />IATF 16949 Certified Plant</p></div>
+        <div><h4>Sales &amp; Quotes</h4><p><a href="tel:5868039500" style="color:var(--accent-soft);font-weight:600;">586-803-9500</a><br /><a href="mailto:rassey_sales@rassey.com">rassey_sales@rassey.com</a></p></div>
+      </div>
+      <div class="footer-copy"><span>&copy; 2026 Rassey Industries. All rights reserved.</span><span>Interactive redesign concept · demo inquiry only</span></div>
+    </div>
+  </footer>
+  <div class="mobile-bar">
+    <a href="tel:5868039500" style="border:1px solid var(--line);color:var(--text);">Call Plant</a>
+    <a href="#rfq" style="background:var(--accent);color:#080a0e;">Quick RFQ</a>
+  </div>
+  <script>
+    (function () {
+      document.getElementById("riForm").addEventListener("submit", (e) => {
+        e.preventDefault();
+        const b = document.getElementById("riConfirm");
+        b.style.display = "block";
+        b.textContent = "Preview confirmed for " + document.getElementById("rname").value.trim() + " (" + document.getElementById("rcomp").value.trim() + "). On the live site, this routes straight to rassey_sales@rassey.com.";
+      });
+      const sl = document.getElementById("scrollLine");
+      window.addEventListener("scroll", () => { const h = document.documentElement.scrollHeight - window.innerHeight; sl.style.width = h > 0 ? ((window.scrollY / h) * 100).toFixed(1) + "%" : "0%"; }, { passive: true });
+      const rev = document.querySelectorAll("[data-reveal]");
+      if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        const io = new IntersectionObserver((es) => es.forEach((en) => { if (en.isIntersecting) { en.target.classList.add("is-visible"); io.unobserve(en.target); } }), { threshold: 0.12 });
+        rev.forEach((el) => io.observe(el));
+      } else { rev.forEach((el) => el.classList.add("is-visible")); }
+    })();
+  </script>
+</body>
+</html>
