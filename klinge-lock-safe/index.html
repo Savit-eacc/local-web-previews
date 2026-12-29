@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Klinge Lock and Safe, LLC | Cincinnati Locksmith &amp; Safe Experts Since 1872</title>
+  <meta name="description" content="Trusted residential, commercial, auto locksmith, access control, and safe services in Cincinnati, OH (2417 Gilbert Ave). Established in 1872. Call (513) 961-2154." />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Locksmith",
+    "name": "Klinge Lock and Safe, LLC",
+    "foundingDate": "1872",
+    "telephone": "+1-513-961-2154",
+    "email": "klingelock@yahoo.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2417 Gilbert Ave",
+      "addressLocality": "Cincinnati",
+      "addressRegion": "OH",
+      "postalCode": "45206",
+      "addressCountry": "US"
+    },
+    "areaServed": "Greater Cincinnati, OH"
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0a0d14; --bg-soft: #0f131d; --surface: #151a27;
+      --accent: #cfa755; --accent-soft: #ecd08b;
+      --text: #f4f1ea; --muted: #98a2b4;
+      --line: rgba(207, 167, 85, 0.20); --line-subtle: rgba(244, 241, 234, 0.08);
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+    .motif-bg { background-image: url("data:image/svg+xml,%3Csvg width='120' height='120' viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M60 15v90M15 60h90' stroke='%23cfa755' stroke-width='0.5' opacity='0.035'/%3E%3Crect x='45' y='45' width='30' height='30' fill='none' stroke='%23f4f1ea' stroke-width='0.4' opacity='0.025'/%3E%3C/svg%3E"); }
+    a { color: inherit; text-decoration: none; }
+    h1, h2, h3 { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 500; letter-spacing: -0.01em; }
+    .container { width: 100%; max-width: 1180px; margin: 0 auto; padding: 0 28px; }
+    .scroll-line { position: fixed; top: 0; left: 0; height: 2px; width: 0%; z-index: 90; background: linear-gradient(90deg, var(--accent), var(--accent-soft)); }
+    .preview-note { background: #07090e; border-bottom: 1px solid var(--line-subtle); color: var(--muted); font-size: 11.5px; letter-spacing: 0.04em; text-align: center; padding: 8px 16px; }
+    .preview-note strong { color: var(--accent-soft); font-weight: 600; }
+    header { position: sticky; top: 0; z-index: 60; background: rgba(10, 13, 20, 0.86); backdrop-filter: blur(18px); border-bottom: 1px solid var(--line-subtle); }
+    .nav { display: flex; align-items: center; justify-content: space-between; padding: 16px 0; gap: 20px; }
+    .brand { display: flex; align-items: center; gap: 14px; }
+    .monogram { width: 38px; height: 38px; border: 1px solid rgba(207, 167, 85, 0.55); display: grid; place-items: center; font-family: "Cormorant Garamond", serif; font-size: 18px; color: var(--accent-soft); }
+    .brand-title { font-family: "Cormorant Garamond", serif; font-size: 20px; font-weight: 600; letter-spacing: 0.03em; line-height: 1.05; }
+    .brand-sub { font-size: 11px; color: var(--muted); letter-spacing: 0.06em; text-transform: uppercase; margin-top: 2px; }
+    .nav-links { display: flex; gap: 30px; font-size: 12.5px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+    .nav-links a:hover { color: var(--accent-soft); }
+    .nav-cta { border: 1px solid rgba(207, 167, 85, 0.55); color: var(--accent-soft); padding: 10px 20px; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; white-space: nowrap; transition: all 0.25s var(--ease); }
+    .nav-cta:hover { background: var(--accent); color: #0a0d14; }
+    .hero { position: relative; min-height: 750px; display: flex; align-items: center; padding: 86px 0 82px; overflow: hidden; border-bottom: 1px solid var(--line-subtle); background: radial-gradient(ellipse 64% 58% at 78% 30%, rgba(207, 167, 85, 0.095), transparent 68%), radial-gradient(ellipse 52% 45% at 15% 85%, rgba(30, 44, 78, 0.28), transparent 72%), linear-gradient(180deg, #0c1018 0%, #070a10 100%); }
+    .arch-svg { position: absolute; right: 2%; bottom: 6%; width: 52%; max-width: 620px; height: auto; opacity: 0.19; pointer-events: none; }
+    .hero-grid { position: relative; z-index: 2; display: grid; grid-template-columns: 1.12fr 0.88fr; gap: 58px; align-items: center; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 12px; font-size: 11px; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent-soft); margin-bottom: 24px; }
+    .eyebrow::before { content: ""; width: 32px; height: 1px; background: var(--accent); }
+    h1 { font-size: clamp(48px, 6.1vw, 74px); line-height: 0.98; margin-bottom: 22px; }
+    h1 em { font-style: italic; color: var(--accent-soft); }
+    .lead { font-size: 16.5px; color: #cfd5e2; max-width: 495px; margin-bottom: 34px; line-height: 1.7; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 44px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; padding: 15px 28px; font-size: 12.5px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; border: 1px solid transparent; cursor: pointer; font-family: inherit; transition: all 0.25s var(--ease); }
+    .btn-primary { background: var(--accent); color: #0a0d14; }
+    .btn-primary:hover { background: var(--accent-soft); transform: translateY(-1px); }
+    .btn-ghost { border-color: rgba(244, 241, 234, 0.24); color: var(--text); background: rgba(10, 13, 20, 0.45); }
+    .btn-ghost:hover { border-color: var(--accent); color: var(--accent-soft); }
+    .hero-meta { display: flex; gap: 36px; flex-wrap: wrap; border-top: 1px solid var(--line-subtle); padding-top: 22px; max-width: 480px; }
+    .meta-title { font-family: "Cormorant Garamond", serif; font-size: 32px; color: var(--accent-soft); line-height: 1; }
+    .meta-lbl { font-size: 11px; color: var(--muted); letter-spacing: 0.08em; text-transform: uppercase; margin-top: 6px; }
+    .estimator { background: rgba(15, 19, 29, 0.92); backdrop-filter: blur(22px); border: 1px solid var(--line); padding: 36px 34px; box-shadow: 0 36px 90px rgba(0, 0, 0, 0.50); }
+    .estimator h2 { font-size: 31px; line-height: 1.05; margin-bottom: 6px; }
+    .est-sub { font-size: 13px; color: var(--muted); margin-bottom: 22px; }
+    .field { margin-bottom: 16px; }
+    label { display: block; font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #c7d0e0; margin-bottom: 7px; }
+    select, input { width: 100%; background: rgba(7, 10, 16, 0.88); border: 1px solid rgba(244, 241, 234, 0.14); color: var(--text); padding: 12px 14px; font-size: 14px; font-family: inherit; outline: none; transition: border-color 0.2s; }
+    select:focus, input:focus { border-color: var(--accent); }
+    .row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .result-strip { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 16px 0; margin: 18px 0; display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+    .result-lbl { font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+    .result-val { font-family: "Cormorant Garamond", serif; font-size: 35px; font-weight: 600; color: var(--accent-soft); line-height: 1; }
+    .confirm-msg { display: none; margin-top: 14px; border: 1px solid rgba(207, 167, 85, 0.45); background: rgba(207, 167, 85, 0.08); color: var(--accent-soft); padding: 12px 14px; font-size: 13px; }
+    section { padding: 104px 0; border-bottom: 1px solid var(--line-subtle); }
+    .sec-head { max-width: 610px; margin-bottom: 54px; }
+    .sec-head h2 { font-size: clamp(38px, 4.6vw, 54px); line-height: 1.04; margin-bottom: 14px; }
+    .sec-head p { color: var(--muted); font-size: 15.5px; }
+    .services-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--line-subtle); border: 1px solid var(--line-subtle); }
+    .svc-card { background: var(--bg-soft); padding: 36px 26px; transition: background 0.3s var(--ease); }
+    .svc-card:hover { background: var(--surface); }
+    .svc-num { font-family: "Cormorant Garamond", serif; font-size: 15px; color: var(--accent); letter-spacing: 0.16em; margin-bottom: 16px; }
+    .svc-card h3 { font-size: 26px; margin-bottom: 10px; line-height: 1.1; }
+    .svc-card p { font-size: 14px; color: var(--muted); }
+    footer { padding: 72px 0 96px; background: #07090e; color: var(--muted); font-size: 14px; }
+    .footer-grid { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 40px; }
+    .footer-grid h4 { font-family: "Cormorant Garamond", serif; font-size: 20px; color: var(--accent-soft); margin-bottom: 14px; }
+    .footer-copy { border-top: 1px solid var(--line-subtle); margin-top: 48px; padding-top: 24px; font-size: 12px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+    .mobile-bar { display: none; position: fixed; bottom: 0; left: 0; right: 0; z-index: 70; background: rgba(10, 13, 20, 0.96); border-top: 1px solid var(--line); padding: 10px 14px; gap: 10px; }
+    .mobile-bar a { flex: 1; text-align: center; padding: 12px; font-size: 12.5px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; }
+    [data-reveal] { opacity: 0; transform: translateY(18px); transition: opacity 0.7s var(--ease), transform 0.7s var(--ease); }
+    [data-reveal].is-visible { opacity: 1; transform: translateY(0); }
+    @media (max-width: 1020px) { .services-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 960px) { .hero-grid, .footer-grid { grid-template-columns: 1fr; } .nav-links { display: none; } .mobile-bar { display: flex; } .hero { min-height: auto; padding: 54px 0 58px; } section { padding: 72px 0; } .arch-svg { width: 105%; opacity: 0.11; } }
+    @media (max-width: 560px) { .services-grid { grid-template-columns: 1fr; } }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; } [data-reveal] { opacity: 1; transform: none; } }
+  </style>
+</head>
+<body>
+  <div class="scroll-line" id="scrollLine"></div>
+  <div class="preview-note"><strong>Studio Preview</strong> prepared for Klinge Lock and Safe, LLC (Cincinnati, OH) · est. 1872 heritage layout &amp; free quote form</div>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#top">
+        <div class="monogram">KL</div>
+        <div>
+          <div class="brand-title">Klinge Lock and Safe</div>
+          <div class="brand-sub">Cincinnati, OH · Est. 1872</div>
+        </div>
+      </a>
+      <nav class="nav-links"><a href="#services">Services</a><a href="#contact">Visit Shop</a></nav>
+      <a class="nav-cta" href="tel:5139612154">(513) 961-2154</a>
+    </div>
+  </header>
+  <main id="top">
+    <section class="hero" style="padding:86px 0 82px;">
+      <svg class="arch-svg" viewBox="0 0 620 480" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <circle cx="240" cy="240" r="106" stroke="#cfa755" stroke-width="1.1" />
+        <circle cx="240" cy="240" r="64" stroke="#f4f1ea" stroke-width="0.6" stroke-dasharray="4 6" />
+        <line x1="346" y1="240" x2="560" y2="240" stroke="#cfa755" stroke-width="1.2" />
+        <path d="M475 240v60h24v-28h22v28h24v-60" stroke="#cfa755" stroke-width="1" />
+        <rect x="80" y="60" width="460" height="360" stroke="#f4f1ea" stroke-width="0.5" opacity="0.5" />
+      </svg>
+      <div class="container hero-grid">
+        <div data-reveal>
+          <div class="eyebrow">Established in 1872 · Cincinnati Heritage</div>
+          <h1>Trusted Locksmith &amp; <em>Safe</em> Craft for 154 Years.</h1>
+          <p class="lead">One of Greater Cincinnati's oldest names in security. Comprehensive residential, commercial, automotive, access control, and safe services from our Gilbert Avenue storefront and mobile fleet.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#estimate">Instant Quote Estimate</a>
+            <a class="btn btn-ghost" href="tel:5139612154">Call (513) 961-2154</a>
+          </div>
+          <div class="hero-meta">
+            <div><div class="meta-title">1872</div><div class="meta-lbl">Year Established</div></div>
+            <div><div class="meta-title">4 Lines</div><div class="meta-lbl">Res, Com, Auto &amp; Safe</div></div>
+            <div><div class="meta-title">Gilbert Ave</div><div class="meta-lbl">Cincinnati Storefront</div></div>
+          </div>
+        </div>
+        <aside class="estimator" id="estimate" data-reveal style="transition-delay:100ms;">
+          <h2>Instant Locksmith Estimate</h2>
+          <p class="est-sub">Planning range for Greater Cincinnati. Exact quote confirmed before work begins.</p>
+          <form id="klForm">
+            <div class="field">
+              <label for="ksvc">Service Needed</label>
+              <select id="ksvc">
+                <option value="res" selected>Residential Rekey or Lock Install</option>
+                <option value="com">Commercial Lock &amp; Master Key</option>
+                <option value="access">Access Control Setup</option>
+                <option value="auto">Automotive Locksmith Service</option>
+                <option value="safe">Safe Opening or Service</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="kurg">Timing</label>
+              <select id="kurg">
+                <option value="std" selected>Standard Appointment</option>
+                <option value="same">Urgent Same-Day Dispatch</option>
+              </select>
+            </div>
+            <div class="result-strip">
+              <div class="result-lbl">Estimated Range</div>
+              <div class="result-val" id="klRange">$125 - $295</div>
+            </div>
+            <div class="row-2 field">
+              <input type="text" id="klname" placeholder="Your Name" required />
+              <input type="tel" id="klphone" placeholder="Phone Number" required />
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;">Request Free Quote</button>
+            <div class="confirm-msg" id="klConfirm"></div>
+          </form>
+        </aside>
+      </div>
+    </section>
+    <section id="services" class="motif-bg">
+      <div class="container">
+        <div class="sec-head" data-reveal>
+          <div class="eyebrow">Comprehensive Security</div>
+          <h2>Four Core Divisions. Storefront &amp; Mobile.</h2>
+          <p>Residential precision, commercial durability, automotive speed, and heritage safe craftsmanship.</p>
+        </div>
+        <div class="services-grid" data-reveal>
+          <article class="svc-card"><div class="svc-num">01</div><h3>Residential</h3><p>Lock installation, repair, deadbolts, and rekeying to keep your Cincinnati home protected.</p></article>
+          <article class="svc-card"><div class="svc-num">02</div><h3>Commercial</h3><p>High-security hardware, master key systems, and storefront lock servicing for local businesses.</p></article>
+          <article class="svc-card"><div class="svc-num">03</div><h3>Access Control</h3><p>Modern keypad, card, and electronic entry solutions tailored to commercial properties.</p></article>
+          <article class="svc-card"><div class="svc-num">04</div><h3>Auto &amp; Safes</h3><p>Automotive locksmith support plus expert safe sales, opening, and combination servicing.</p></article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div><h4>Klinge Lock and Safe, LLC</h4><p style="max-width:340px;">Established in 1872. Residential, commercial, automotive, access control, and safe specialists.</p></div>
+        <div><h4>Storefront</h4><p>2417 Gilbert Ave<br />Cincinnati, OH 45206</p></div>
+        <div><h4>Direct Contact</h4><p><a href="tel:5139612154" style="color:var(--accent-soft);font-weight:600;">(513) 961-2154</a><br /><a href="mailto:klingelock@yahoo.com">klingelock@yahoo.com</a></p></div>
+      </div>
+      <div class="footer-copy"><span>&copy; 2026 Klinge Lock and Safe, LLC. All rights reserved.</span><span>Interactive redesign concept · demo inquiry only</span></div>
+    </div>
+  </footer>
+  <div class="mobile-bar">
+    <a href="tel:5139612154" style="border:1px solid var(--line);color:var(--text);">Call Shop</a>
+    <a href="#estimate" style="background:var(--accent);color:#0a0d14;">Free Quote</a>
+  </div>
+  <script>
+    (function () {
+      const base = { res: [125, 295], com: [240, 680], access: [850, 2900], auto: [150, 380], safe: [260, 750] };
+      const sEl = document.getElementById("ksvc"), uEl = document.getElementById("kurg"), rEl = document.getElementById("klRange");
+      const fmt = (n) => "$" + (Math.round(n / 10) * 10).toLocaleString();
+      function update() { const [lo, hi] = base[sEl.value] || base.res; const m = uEl.value === "same" ? 1.25 : 1; rEl.textContent = fmt(lo * m) + " - " + fmt(hi * m); }
+      sEl.addEventListener("change", update); uEl.addEventListener("change", update); update();
+      document.getElementById("klForm").addEventListener("submit", (e) => {
+        e.preventDefault();
+        const b = document.getElementById("klConfirm");
+        b.style.display = "block";
+        b.textContent = "Preview confirmed for " + document.getElementById("klname").value.trim() + " (" + rEl.textContent + "). On the live site, this routes straight to klingelock@yahoo.com.";
+      });
+      const sl = document.getElementById("scrollLine");
+      window.addEventListener("scroll", () => { const h = document.documentElement.scrollHeight - window.innerHeight; sl.style.width = h > 0 ? ((window.scrollY / h) * 100).toFixed(1) + "%" : "0%"; }, { passive: true });
+      const rev = document.querySelectorAll("[data-reveal]");
+      if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        const io = new IntersectionObserver((es) => es.forEach((en) => { if (en.isIntersecting) { en.target.classList.add("is-visible"); io.unobserve(en.target); } }), { threshold: 0.12 });
+        rev.forEach((el) => io.observe(el));
+      } else { rev.forEach((el) => el.classList.add("is-visible")); }
+    })();
+  </script>
+</body>
+</html>
