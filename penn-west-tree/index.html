@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Penn West Tree Service, Inc. | Hermitage &amp; Mercer County Tree Care (Since 1997)</title>
+  <meta name="description" content="Family-owned, fully insured tree removal, trimming, stump grinding, land clearing, and 24/7 storm response across Hermitage, Mercer County, and the Shenango Valley since 1997." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Penn West Tree Service, Inc.",
+    "telephone": "+1-724-962-3637",
+    "email": "pennwesttree1@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "5665 Miller Rd",
+      "addressLocality": "Hermitage",
+      "addressRegion": "PA",
+      "postalCode": "16148",
+      "addressCountry": "US"
+    },
+    "openingHours": "Mo-Su 07:00-20:00",
+    "areaServed": "Hermitage, Mercer County, Lawrence, Butler & Crawford Counties, PA"
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #f5f4ef;
+      --surface: #ffffff;
+      --ink: #16231c;
+      --muted: #4f5e56;
+      --line: #d4d1c7;
+      --primary: #182921;
+      --primary-deep: #0f1b15;
+      --accent: #8a6d3b;
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      padding-bottom: 72px;
+    }
+    h1, h2, h3 { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 500; letter-spacing: -0.015em; }
+    a { color: inherit; text-decoration: none; }
+    .container { width: 100%; max-width: 1140px; margin: 0 auto; padding: 0 28px; }
+
+    header {
+      position: sticky; top: 0; z-index: 30;
+      background: rgba(245, 244, 239, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav { display: flex; justify-content: space-between; align-items: center; padding: 16px 0; gap: 16px; }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .monogram {
+      width: 38px; height: 38px; border: 1px solid var(--primary);
+      display: grid; place-items: center; font-family: "Cormorant Garamond", serif;
+      font-size: 17px; color: var(--primary); letter-spacing: 0.06em;
+    }
+    .brand-title { font-family: "Cormorant Garamond", serif; font-size: 21px; font-weight: 600; line-height: 1.05; }
+    .brand-sub { font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.14em; color: var(--accent); }
+    .nav-links { display: flex; gap: 22px; align-items: center; font-size: 13px; color: var(--muted); }
+    .nav-links a:hover { color: var(--primary); }
+    .nav-tel {
+      border: 1px solid var(--primary); color: var(--primary);
+      padding: 9px 18px; font-size: 12px; font-weight: 600; letter-spacing: 0.08em;
+      transition: all 0.25s var(--ease); white-space: nowrap;
+    }
+    .nav-tel:hover { background: var(--primary); color: #ffffff; }
+
+    .hero {
+      padding: 84px 0 72px;
+      display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 56px; align-items: center;
+      border-bottom: 1px solid var(--line);
+    }
+    .eyebrow {
+      font-size: 11px; font-weight: 600; letter-spacing: 0.18em;
+      text-transform: uppercase; color: var(--accent); margin-bottom: 18px;
+      display: flex; align-items: center; gap: 12px;
+    }
+    .eyebrow::before { content: ""; width: 28px; height: 1px; background: var(--accent); }
+    h1 { font-size: clamp(44px, 5.4vw, 68px); line-height: 1.02; margin-bottom: 20px; }
+    h1 em { font-style: italic; color: var(--primary); }
+    .lead { font-size: 16px; color: var(--muted); max-width: 56ch; margin-bottom: 30px; }
+    .cta-row { display: flex; gap: 14px; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 13px 26px; font-size: 12px; font-weight: 600; letter-spacing: 0.11em;
+      text-transform: uppercase; border: 1px solid transparent; cursor: pointer;
+      transition: all 0.25s var(--ease); font-family: inherit;
+    }
+    .btn-primary { background: var(--primary); color: #ffffff; }
+    .btn-primary:hover { background: var(--primary-deep); transform: translateY(-1px); }
+    .btn-outline { border-color: var(--primary); color: var(--primary); background: transparent; }
+    .btn-outline:hover { background: rgba(24, 41, 33, 0.06); }
+
+    .elevation { background: var(--surface); border: 1px solid var(--line); padding: 28px; }
+    .elevation svg { width: 100%; height: auto; display: block; }
+    .elevation-cap {
+      margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--line);
+      display: flex; justify-content: space-between; font-size: 11px; letter-spacing: 0.1em;
+      text-transform: uppercase; color: var(--muted);
+    }
+
+    section.band { padding: 72px 0; border-bottom: 1px solid var(--line); }
+    .section-head { max-width: 640px; margin-bottom: 40px; }
+    .section-head h2 { font-size: clamp(34px, 4vw, 48px); line-height: 1.06; margin-bottom: 10px; }
+    .section-head p { color: var(--muted); font-size: 15px; }
+
+    .stats-strip {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px;
+      padding: 36px 0; border-bottom: 1px solid var(--line);
+    }
+    .stat-num { font-family: "Cormorant Garamond", serif; font-size: 36px; color: var(--primary); line-height: 1; }
+    .stat-lbl { font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin-top: 6px; }
+
+    .services-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px;
+      background: var(--line); border: 1px solid var(--line);
+    }
+    .svc { background: var(--surface); padding: 28px 26px; }
+    .svc-num { font-family: "Cormorant Garamond", serif; font-size: 16px; color: var(--accent); margin-bottom: 10px; }
+    .svc h3 { font-size: 26px; line-height: 1.1; margin-bottom: 8px; }
+    .svc p { font-size: 13.5px; color: var(--muted); }
+
+    .calc-wrap {
+      display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 40px;
+      background: var(--surface); border: 1px solid var(--line); padding: 40px;
+    }
+    .form-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    label { display: flex; flex-direction: column; gap: 6px; font-size: 12.5px; font-weight: 600; letter-spacing: 0.04em; color: var(--ink); }
+    label.full { grid-column: 1 / -1; }
+    select, input, textarea {
+      width: 100%; padding: 11px 12px; border: 1px solid var(--line); background: #fcfbf8;
+      font: inherit; font-weight: 400; color: var(--ink);
+    }
+    textarea { min-height: 82px; resize: vertical; }
+    .check-row { flex-direction: row; align-items: center; gap: 10px; font-weight: 400; }
+    .check-row input { width: auto; }
+    .estimate-card {
+      border-left: 1px solid var(--line); padding-left: 36px;
+      display: flex; flex-direction: column; justify-content: center;
+    }
+    .est-range { font-family: "Cormorant Garamond", serif; font-size: 52px; color: var(--primary); line-height: 1; margin: 10px 0 8px; }
+    .est-note { font-size: 13px; color: var(--muted); margin-bottom: 18px; }
+    .est-confirm {
+      margin-top: 14px; padding: 12px 14px; background: #edf2ee; border: 1px solid #b4c8ba;
+      font-size: 13px; color: var(--primary);
+    }
+
+    .area-note { margin-top: 18px; font-size: 13.5px; color: var(--muted); }
+    footer { padding: 40px 0 36px; font-size: 13px; color: var(--muted); }
+    .footer-inner { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 16px; }
+
+    .mobile-bar {
+      display: none; position: fixed; bottom: 0; left: 0; right: 0; z-index: 40;
+      background: var(--primary); color: #ffffff; padding: 12px 16px;
+      justify-content: space-between; align-items: center; font-size: 13px; font-weight: 600;
+    }
+    .mobile-bar a { padding: 8px 14px; border: 1px solid rgba(255,255,255,0.45); font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.08em; }
+
+    .reveal { opacity: 0; transform: translateY(16px); transition: opacity 0.6s var(--ease), transform 0.6s var(--ease); }
+    .reveal.in { opacity: 1; transform: none; }
+    @media (prefers-reduced-motion: reduce) {
+      .reveal { opacity: 1; transform: none; transition: none; }
+      html { scroll-behavior: auto; }
+    }
+    @media (max-width: 900px) {
+      .hero, .calc-wrap { grid-template-columns: 1fr; }
+      .services-grid, .stats-strip { grid-template-columns: repeat(2, 1fr); }
+      .estimate-card { border-left: none; border-top: 1px solid var(--line); padding-left: 0; padding-top: 24px; }
+      .nav-links { display: none; }
+      .mobile-bar { display: flex; }
+    }
+    @media (max-width: 580px) {
+      .services-grid, .form-grid, .stats-strip { grid-template-columns: 1fr; }
+      .calc-wrap { padding: 26px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="#top" class="brand">
+        <div class="monogram">PW</div>
+        <div>
+          <div class="brand-title">Penn West Tree Service</div>
+          <div class="brand-sub">Hermitage, PA · Since 1997</div>
+        </div>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#services">Services</a>
+        <a href="#area">Service Area</a>
+        <a href="#estimate">Free Estimate</a>
+      </nav>
+      <a class="nav-tel" href="tel:+17249623637">Call (724) 962-3637</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="container hero">
+      <div class="reveal">
+        <div class="eyebrow">Fully Insured · 24/7 Emergency Storm Response</div>
+        <h1>Heavy tree work, handled <em>safely</em> since 1997.</h1>
+        <p class="lead">Expert tree removal, trimming, stump grinding, and fast storm cleanup across Hermitage, Mercer County, and the Shenango Valley. Cranes, bucket trucks, proper rigging, and thorough yard cleanup from one insured local crew.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#estimate">Instant Estimate &amp; Request</a>
+          <a class="btn btn-outline" href="tel:+17249623637">24/7 Line: (724) 962-3637</a>
+        </div>
+      </div>
+      <div class="elevation reveal" aria-hidden="true">
+        <svg viewBox="0 0 360 250" role="img" focusable="false">
+          <rect x="20" y="20" width="320" height="210" fill="#fbfaf6" stroke="#d4d1c7" stroke-width="1"/>
+          <text x="42" y="46" font-family="Georgia, serif" font-size="14" fill="#16231c">Canopy &amp; Crane Clearance Elevation</text>
+          <line x1="42" y1="62" x2="318" y2="62" stroke="#e2dfd6" stroke-width="1"/>
+          <line x1="48" y1="186" x2="312" y2="186" stroke="#182921" stroke-width="1.3"/>
+          <path d="M118 186 V120 M118 148 L96 128 M118 138 L142 118" stroke="#182921" stroke-width="2" fill="none"/>
+          <ellipse cx="118" cy="112" rx="46" ry="30" fill="#182921" fill-opacity="0.08" stroke="#182921" stroke-width="1.1"/>
+          <line x1="256" y1="186" x2="256" y2="146" stroke="#8a6d3b" stroke-width="1.5"/>
+          <line x1="256" y1="146" x2="152" y2="86" stroke="#8a6d3b" stroke-width="1.4" stroke-dasharray="5 3"/>
+          <circle cx="152" cy="86" r="3" fill="#8a6d3b"/>
+          <rect x="234" y="168" width="44" height="18" fill="#f5f4ef" stroke="#182921" stroke-width="1.2"/>
+          <text x="42" y="212" font-family="-apple-system, sans-serif" font-size="9.5" letter-spacing="1.4" fill="#4f5e56">RIGGING · BUCKET TRUCK · STUMP GRINDING · STORM</text>
+        </svg>
+        <div class="elevation-cap">
+          <span>5665 Miller Rd</span>
+          <span>Hermitage, PA 16148</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="container stats-strip reveal">
+      <div><div class="stat-num">1997</div><div class="stat-lbl">Established in Hermitage</div></div>
+      <div><div class="stat-num">50+ Yrs</div><div class="stat-lbl">Combined Experience</div></div>
+      <div><div class="stat-num">7 Days</div><div class="stat-lbl">7 AM to 8 PM + 24/7 Storm</div></div>
+      <div><div class="stat-num">~25 Mi</div><div class="stat-lbl">Mercer &amp; Shenango Radius</div></div>
+    </section>
+
+    <section id="services" class="band">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow">Capabilities</div>
+          <h2>Full-Service Tree Care for Homes &amp; Businesses</h2>
+          <p>From a single hazardous limb to full lot clearing, one insured local team handles the whole job and cleans up afterward.</p>
+        </div>
+        <div class="services-grid reveal">
+          <article class="svc"><div class="svc-num">01</div><h3>Tree Removal</h3><p>Safe removal of hazardous, dead, and fallen trees using cranes, bucket trucks, and controlled rigging.</p></article>
+          <article class="svc"><div class="svc-num">02</div><h3>Trimming &amp; Pruning</h3><p>Shaping, deadwooding, and clearance pruning that protects roofs, driveways, and long-term tree health.</p></article>
+          <article class="svc"><div class="svc-num">03</div><h3>Emergency &amp; Storm</h3><p>Fast 7-day and 24/7 response for storm damage, fallen trees, and blocked driveways across Mercer County.</p></article>
+          <article class="svc"><div class="svc-num">04</div><h3>Stump Grinding</h3><p>Below-grade stump grinding so you regain a flat, usable, mowable lawn quickly.</p></article>
+          <article class="svc"><div class="svc-num">05</div><h3>Tree Health Care</h3><p>Cabling, bracing, and preventative maintenance to keep mature trees standing strong.</p></article>
+          <article class="svc"><div class="svc-num">06</div><h3>Land &amp; Lot Clearing</h3><p>Clearing brush, overgrowth, and trees to open up build sites, fence lines, and fields.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="estimate" class="band">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow">Free No-Obligation Estimate</div>
+          <h2>Instant Tree Service Estimator &amp; Request Form</h2>
+          <p>Get a quick ballpark right on the homepage, then send your project details straight to Penn West Tree Service.</p>
+        </div>
+        <div class="calc-wrap reveal">
+          <form id="treeForm" class="form-grid">
+            <label>
+              Service Needed
+              <select id="treeService">
+                <option value="removal">Tree Removal</option>
+                <option value="trimming">Tree Trimming &amp; Pruning</option>
+                <option value="stump">Stump Grinding &amp; Removal</option>
+                <option value="storm">Emergency &amp; Storm Cleanup</option>
+                <option value="health">Tree Health Care (Cabling / Bracing)</option>
+                <option value="clearing">Land &amp; Lot Clearing</option>
+              </select>
+            </label>
+            <label>
+              Tree Size / Scope
+              <select id="treeScale">
+                <option value="small">Small (under 30 ft / single area)</option>
+                <option value="medium" selected>Medium (30 to 60 ft)</option>
+                <option value="large">Large (60+ ft or tight access / crane)</option>
+              </select>
+            </label>
+            <label class="full check-row">
+              <input type="checkbox" id="stormFlag" />
+              Urgent storm hazard or blocked driveway (24/7 priority dispatch)
+            </label>
+            <label>
+              Your Name
+              <input type="text" id="custName" required placeholder="Full name" />
+            </label>
+            <label>
+              Phone or Email
+              <input type="text" id="custContact" required placeholder="(724) 555-0100" />
+            </label>
+            <label class="full">
+              Town &amp; Brief Details
+              <textarea id="custNotes" placeholder="Tell us your town, number of trees, and proximity to structures or wires"></textarea>
+            </label>
+            <div class="full">
+              <button type="submit" class="btn btn-primary">Request Free Estimate</button>
+            </div>
+          </form>
+          <div class="estimate-card">
+            <div class="eyebrow">Illustrative Range</div>
+            <div class="est-range" id="treeRange">$650 - $1,350</div>
+            <p class="est-note" id="treeNote">Rough planning range only. Final free quote is confirmed after an on-site look at access, size, and cleanup scope.</p>
+            <a class="btn btn-outline" href="tel:+17249623637">Emergency? Call (724) 962-3637</a>
+            <div class="est-confirm" id="treeConfirm" hidden></div>
+          </div>
+        </div>
+        <p id="area" class="area-note"><strong>Service Area (~25 miles of Hermitage):</strong> Hermitage, Sharon, New Castle, Greenville, Sandy Lake, Brookfield, Farrell, Mercer, Grove City, Sharpsville, West Middlesex, Transfer, and surrounding Mercer, Lawrence, Butler, and Crawford County communities.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>Penn West Tree Service, Inc. · 5665 Miller Rd, Hermitage, PA 16148 · Mon-Sun 7 AM to 8 PM</span>
+      <span><a href="tel:+17249623637">(724) 962-3637</a> · <a href="mailto:pennwesttree1@gmail.com">pennwesttree1@gmail.com</a></span>
+    </div>
+  </footer>
+
+  <div class="mobile-bar">
+    <span>Penn West Tree · 24/7</span>
+    <a href="tel:+17249623637">Call Now</a>
+  </div>
+
+  <script>
+    (function () {
+      const BASE = {
+        removal: [650, 1350],
+        trimming: [350, 820],
+        stump: [175, 420],
+        storm: [550, 1500],
+        health: [300, 750],
+        clearing: [1400, 3800]
+      };
+      const SCALE = { small: 0.7, medium: 1.0, large: 1.75 };
+
+      const svcEl = document.getElementById("treeService");
+      const scaleEl = document.getElementById("treeScale");
+      const stormEl = document.getElementById("stormFlag");
+      const rangeEl = document.getElementById("treeRange");
+      const noteEl = document.getElementById("treeNote");
+      const formEl = document.getElementById("treeForm");
+      const confirmEl = document.getElementById("treeConfirm");
+
+      function update() {
+        const pair = BASE[svcEl.value] || [600, 1200];
+        const m = SCALE[scaleEl.value] || 1;
+        const rush = stormEl.checked ? 200 : 0;
+        const low = Math.round((pair[0] * m + rush) / 25) * 25;
+        const high = Math.round((pair[1] * m + rush) / 25) * 25;
+        rangeEl.textContent = "$" + low.toLocaleString("en-US") + " - $" + high.toLocaleString("en-US");
+        noteEl.textContent = stormEl.checked
+          ? "Includes priority emergency dispatch allowance. For downed trees on homes or power lines, call (724) 962-3637 right away."
+          : "Rough planning range only. Final free quote is confirmed after an on-site look at access, size, and cleanup scope.";
+      }
+
+      [svcEl, scaleEl, stormEl].forEach((el) => el.addEventListener("change", update));
+      update();
+
+      formEl.addEventListener("submit", function (e) {
+        e.preventDefault();
+        const name = document.getElementById("custName").value.trim();
+        confirmEl.hidden = false;
+        confirmEl.textContent = "Thanks, " + (name || "there") + ". Estimate note drafted (" + rangeEl.textContent + "). On the live launch, this sends straight to pennwesttree1@gmail.com.";
+      });
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("in");
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+      document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
+    })();
+  </script>
+</body>
+</html>
