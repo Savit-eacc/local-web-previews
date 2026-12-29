@@ -3,38 +3,254 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Royal Studio Interactive Previews</title>
+  <title>Savit Studio | 48-Hour Contractor &amp; Local Business Websites ($500 Flat)</title>
+  <meta name="description" content="17 live studio-grade website previews built for US home-service, automotive, concrete, fencing, and security businesses. White-label and direct 48-hour launches at $500 flat." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #07090d; color: #f4f6f9; display: grid; place-items: center; min-height: 100vh; margin: 0; padding: 24px; }
-    .box { max-width: 560px; width: 100%; background: #121720; border: 1px solid rgba(212, 175, 55, 0.35); border-radius: 18px; padding: 30px; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5); }
-    h1 { font-size: 21px; margin: 0 0 8px; color: #f4df90; }
-    p { font-size: 14px; color: #9da8b8; margin: 0 0 20px; }
-    a { display: flex; justify-content: space-between; align-items: center; color: #f8fafc; text-decoration: none; padding: 13px 16px; border-radius: 11px; border: 1px solid rgba(212, 175, 55, 0.22); margin-bottom: 10px; font-weight: 600; transition: border-color 0.2s, background 0.2s; }
-    a:hover { border-color: #d4af37; background: rgba(212, 175, 55, 0.08); }
-    span { font-size: 12px; color: #9da8b8; }
+    :root {
+      --bg: #090b0f;
+      --bg-soft: #0e1118;
+      --surface: #131822;
+      --gold: #d4af50;
+      --gold-soft: #eed188;
+      --text: #f4f1ea;
+      --muted: #98a2b3;
+      --line: rgba(212, 175, 80, 0.22);
+      --line-subtle: rgba(244, 241, 234, 0.08);
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background:
+        radial-gradient(ellipse 68% 42% at 50% 0%, rgba(212, 175, 80, 0.085), transparent 68%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    h1, h2, h3 { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 500; letter-spacing: -0.01em; }
+    .container { width: 100%; max-width: 1180px; margin: 0 auto; padding: 0 28px; }
+    header {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(9, 11, 15, 0.88);
+      backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--line-subtle);
+    }
+    .nav { display: flex; align-items: center; justify-content: space-between; padding: 16px 0; gap: 18px; }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .mark {
+      width: 34px; height: 34px;
+      border: 1px solid rgba(212, 175, 80, 0.55);
+      display: grid; place-items: center;
+      font-family: "Cormorant Garamond", serif;
+      font-size: 18px; color: var(--gold-soft);
+    }
+    .brand-name { font-family: "Cormorant Garamond", serif; font-size: 20px; font-weight: 600; letter-spacing: 0.04em; }
+    .nav-actions { display: flex; gap: 12px; align-items: center; }
+    .nav-link { font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); padding: 8px 10px; transition: color 0.2s; }
+    .nav-link:hover { color: var(--gold-soft); }
+    .nav-cta {
+      border: 1px solid rgba(212, 175, 80, 0.6);
+      color: var(--gold-soft); padding: 9px 18px;
+      font-size: 11.5px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase;
+      transition: all 0.25s var(--ease); white-space: nowrap;
+    }
+    .nav-cta:hover { background: var(--gold); color: #090b0f; }
+
+    .hero { padding: 84px 0 60px; border-bottom: 1px solid var(--line-subtle); }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 12px;
+      font-size: 11px; font-weight: 600; letter-spacing: 0.2em;
+      text-transform: uppercase; color: var(--gold-soft); margin-bottom: 20px;
+    }
+    .eyebrow::before { content: ""; width: 28px; height: 1px; background: var(--gold); }
+    h1 { font-size: clamp(44px, 6vw, 72px); line-height: 0.98; max-width: 820px; margin-bottom: 20px; }
+    h1 em { font-style: italic; color: var(--gold-soft); }
+    .lead { font-size: 16.5px; color: #c7cedb; max-width: 620px; margin-bottom: 32px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 40px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 14px 26px; font-size: 12px; font-weight: 600;
+      letter-spacing: 0.12em; text-transform: uppercase;
+      border: 1px solid transparent; transition: all 0.25s var(--ease);
+    }
+    .btn-primary { background: var(--gold); color: #090b0f; }
+    .btn-primary:hover { background: var(--gold-soft); transform: translateY(-1px); }
+    .btn-ghost { border-color: rgba(244, 241, 234, 0.24); color: var(--text); }
+    .btn-ghost:hover { border-color: var(--gold); color: var(--gold-soft); }
+    .stats { display: flex; flex-wrap: wrap; gap: 40px; border-top: 1px solid var(--line-subtle); padding-top: 24px; }
+    .stat-num { font-family: "Cormorant Garamond", serif; font-size: 34px; color: var(--gold-soft); line-height: 1; }
+    .stat-lbl { font-size: 11px; color: var(--muted); letter-spacing: 0.08em; text-transform: uppercase; margin-top: 6px; }
+
+    .catalog { padding: 68px 0 88px; border-bottom: 1px solid var(--line-subtle); }
+    .filters { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 36px; }
+    .filter-btn {
+      background: transparent; border: 1px solid var(--line-subtle); color: var(--muted);
+      padding: 9px 18px; font-size: 11.5px; font-weight: 600; letter-spacing: 0.1em;
+      text-transform: uppercase; cursor: pointer; font-family: inherit;
+      transition: all 0.2s var(--ease);
+    }
+    .filter-btn:hover, .filter-btn.active { border-color: var(--gold); color: var(--gold-soft); background: rgba(212, 175, 80, 0.08); }
+    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line-subtle); border: 1px solid var(--line-subtle); }
+    .card {
+      background: var(--bg-soft); padding: 28px 26px;
+      display: flex; flex-direction: column; justify-content: space-between;
+      min-height: 176px; transition: background 0.25s var(--ease);
+    }
+    .card:hover { background: var(--surface); }
+    .card.hidden { display: none; }
+    .card-cat { font-size: 10.5px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); margin-bottom: 12px; }
+    .card h3 { font-size: 26px; line-height: 1.1; margin-bottom: 8px; }
+    .card-loc { font-size: 13px; color: var(--muted); margin-bottom: 20px; }
+    .card-foot { display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--line-subtle); padding-top: 12px; font-size: 11.5px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold-soft); font-weight: 600; }
+
+    .offer { padding: 80px 0 92px; }
+    .offer-box {
+      border: 1px solid var(--line);
+      background: linear-gradient(180deg, rgba(19, 24, 34, 0.72), rgba(11, 14, 20, 0.92));
+      padding: 48px 44px;
+      display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 48px; align-items: center;
+    }
+    .offer-box h2 { font-size: clamp(36px, 4.4vw, 52px); line-height: 1.04; margin-bottom: 14px; }
+    .offer-list { list-style: none; display: grid; gap: 10px; margin-top: 20px; color: #d1d6e0; font-size: 14.5px; }
+    .offer-list li::before { content: "+ "; color: var(--gold-soft); font-weight: 700; margin-right: 6px; }
+    .offer-price-card { border-left: 1px solid var(--line); padding-left: 40px; }
+    .price-num { font-family: "Cormorant Garamond", serif; font-size: 68px; color: var(--gold-soft); line-height: 0.95; }
+    .price-sub { font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); margin: 8px 0 24px; }
+    footer { padding: 36px 0 56px; border-top: 1px solid var(--line-subtle); font-size: 12.5px; color: var(--muted); }
+    .footer-row { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+    @media (max-width: 960px) {
+      .grid { grid-template-columns: repeat(2, 1fr); }
+      .offer-box { grid-template-columns: 1fr; padding: 34px 26px; }
+      .offer-price-card { border-left: none; border-top: 1px solid var(--line); padding-left: 0; padding-top: 28px; }
+      .nav-link { display: none; }
+    }
+    @media (max-width: 600px) { .grid { grid-template-columns: 1fr; } }
   </style>
 </head>
 <body>
-  <main class="box">
-    <h1>Royal Studio Interactive Previews</h1>
-    <p>Custom redesign concepts shared directly with each local business.</p>
-    <a href="./armys-transmissions/">Army's Transmissions Inc. <span>Pittsburgh, PA</span></a>
-    <a href="./suburban-septic/">Suburban Septic Service <span>Medina, OH</span></a>
-    <a href="./morelli-plumbing/">Morelli Plumbing LLC <span>Rochester, NY</span></a>
-    <a href="./all-weather-roofing/">All-Weather Roofing &amp; Siding <span>Erie, PA</span></a>
-    <a href="./northway-transmissions/">Northway Transmissions Inc. <span>North Hills, PA</span></a>
-    <a href="./anthony-concrete/">A. Anthony &amp; Son's Concrete <span>Erie, PA</span></a>
-    <a href="./tims-transmissions/">Tim's Transmission Service <span>Pittsburgh, PA</span></a>
-    <a href="./a1-garage-door/">A1 Garage Door Repair Service <span>Cleveland, OH</span></a>
-    <a href="./fritz-bros-drilling/">Fritz Bros., Inc. Well Drilling <span>Honesdale, PA</span></a>
-    <a href="./mccarthy-electric/">McCarthy &amp; Sons Inc. Electric <span>Hudson Valley, NY</span></a>
-    <a href="./ee-chimney-sweeps/">E &amp; E Chimney Sweeps <span>Bucks County, PA</span></a>
-    <a href="./mae-fence/">Mae Fence Company <span>Ohio &amp; Northern KY</span></a>
-    <a href="./gift-septic/">Gift Septic Service <span>Northwest Indiana</span></a>
-    <a href="./grey-locksmiths/">Grey Enterprises Inc. / Grey Locksmiths <span>Akron, OH</span></a>
-    <a href="./klinge-lock-safe/">Klinge Lock and Safe, LLC <span>Cincinnati, OH</span></a>
-    <a href="./ohio-exterminating/">Ohio Exterminating Co. <span>Columbus, OH</span></a>
-    <a href="./bellbrook-fence/">BellBrook Fence Company <span>Dayton, OH</span></a>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#top">
+        <div class="mark">S</div>
+        <div class="brand-name">Savit Studio</div>
+      </a>
+      <div class="nav-actions">
+        <a class="nav-link" href="#showcase">Portfolio (17)</a>
+        <a class="nav-link" href="#pricing">White-Label &amp; Direct</a>
+        <a class="nav-cta" href="https://buy.stripe.com/7sY00kddmfpybkF15D1ck00">Book $500 Launch</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <div class="eyebrow">Direct &amp; White-Label Web Studio</div>
+        <h1>Interactive Local Business Sites, Launched in <em>48 Hours.</em></h1>
+        <p class="lead">Uncluttered, mobile-first conversion sites with built-in instant quote calculators, clean SEO metadata, and zero monthly hosting fees. Built for local trade contractors and white-label marketing agencies.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#showcase">Browse 17 Live Previews</a>
+          <a class="btn btn-ghost" href="mailto:savit.1729@gmail.com?subject=48-Hour%20Website%20or%20White-Label%20Inquiry">Email savit.1729@gmail.com</a>
+        </div>
+        <div class="stats">
+          <div><div class="stat-num">17</div><div class="stat-lbl">Live Interactive Demos</div></div>
+          <div><div class="stat-num">48 hrs</div><div class="stat-lbl">Typical Launch Window</div></div>
+          <div><div class="stat-num">$500</div><div class="stat-lbl">Flat Portfolio Rate</div></div>
+          <div><div class="stat-num">$0/mo</div><div class="stat-lbl">Static Hosting Ready</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="catalog" id="showcase">
+      <div class="container">
+        <div class="filters" role="tablist" aria-label="Filter previews by industry">
+          <button type="button" class="filter-btn active" data-filter="all">All (17)</button>
+          <button type="button" class="filter-btn" data-filter="auto">Automotive &amp; Drivetrain</button>
+          <button type="button" class="filter-btn" data-filter="home">Home Services &amp; Utilities</button>
+          <button type="button" class="filter-btn" data-filter="exterior">Concrete, Roof &amp; Fence</button>
+          <button type="button" class="filter-btn" data-filter="security">Security &amp; Locksmith</button>
+        </div>
+
+        <div class="grid" id="previewGrid">
+          <a class="card" data-cat="auto" href="./armys-transmissions/"><div><div class="card-cat">Automotive</div><h3>Army's Transmissions Inc.</h3><div class="card-loc">West Homestead, PA · Since 1986</div></div><div class="card-foot"><span>Open Live Preview</span><span>&rarr;</span></div></a>
+          <a class="card" data-cat="auto" href="./northway-transmissions/"><div><div class="card-cat">Automotive</div><h3>Northway Transmissions Inc.</h3><div class="card-loc">North Hills, Pittsburgh, PA</div></div><div class="card-foot"><span>Open Live Preview</span><span>&rarr;</span></div></a>
+          <a class="card" data-cat="auto" href="./tims-transmissions/"><div><div class="card-cat">Automotive</div><h3>Tim's Transmission Service</h3><div class="card-loc">Pittsburgh, PA · Fleet &amp; Passenger</div></div><div class="card-foot"><span>Open Live Preview</span><span>&rarr;</span></div></a>
+
+          <a class="card" data-cat="home" href="./suburban-septic/"><div><div class="card-cat">Home Services</div><h3>Suburban Septic Service</h3><div class="card-loc">Medina, OH · 4 Counties</div></div><div class="card-foot"><span>Open Live Preview</span><span>&rarr;</span></div></a>
+          <a class="card" data-cat="home" href="./morelli-plumbing/"><div><div class="card-cat">Home Services</div><h3>Morelli Plumbing LLC</h3><div class="card-loc">Webster / Rochester, NY · 1978</div></div><div class="card-foot"><span>Open Live Preview</span><span>&rarr;</span></div></a>
+          <a class="card" data-cat="home" href="./fritz-bros-drilling/"><div><div class="card-cat">Utilities &amp; Well</div><h3>Fritz Bros., Inc.</h3><div class="card-loc">Honesdale, PA · Since 1930</div></div><div class="card-foot"><span>Open Live Preview</span><span>&rarr;</span></div></a>
+          <a class="card" data-cat="home" href="./mccarthy-electric/"><div><div class="card-cat">Electrical</div><h3>McCarthy &amp; Sons Inc.</h3><div class="card-loc">Hudson Valley, NY · Since 1969</div></div><div class="card-foot"><span>Open Live Preview</span><span>&rarr;</span></div></a>
+          <a class="card" data-cat="home" href="./ee-chimney-sweeps/"><div><div class="card-cat">Chimney &amp; Hearth</div><h3>E &amp; E Chimney Sweeps</h3><div class="card-loc">Bucks County, PA · Since 1981</div></div><div class="card-foot"><span>Open Live Preview</span><span>&rarr;</span></div></a>
+          <a class="card" data-cat="home" href="./gift-septic/"><div><div class="card-cat">Home Services</div><h3>Gift Septic Service</h3><div class="card-loc">Northwest Indiana · Since 1968</div></div><div class="card-foot"><span>Open Live Preview</span><span>&rarr;</span></div></a>
+          <a class="card" data-cat="home" href="./ohio-exterminating/"><div><div class="card-cat">Pest &amp; Termite</div><h3>Ohio Exterminating Co.</h3><div class="card-loc">Columbus, OH · Since 1936</div></div><div class="card-foot"><span>Open Live Preview</span><span>&rarr;</span></div></a>
+
+          <a class="card" data-cat="exterior" href="./all-weather-roofing/"><div><div class="card-cat">Roofing &amp; Siding</div><h3>All-Weather Roofing &amp; Siding</h3><div class="card-loc">Erie, PA · 4th Generation</div></div><div class="card-foot"><span>Open Live Preview</span><span>&rarr;</span></div></a>
+          <a class="card" data-cat="exterior" href="./anthony-concrete/"><div><div class="card-cat">Concrete</div><h3>A. Anthony &amp; Son's Concrete</h3><div class="card-loc">Erie, PA · Since 1939</div></div><div class="card-foot"><span>Open Live Preview</span><span>&rarr;</span></div></a>
+          <a class="card" data-cat="exterior" href="./a1-garage-door/"><div><div class="card-cat">Garage Doors</div><h3>A1 Garage Door Repair Service</h3><div class="card-loc">Cleveland, OH · Since 1987</div></div><div class="card-foot"><span>Open Live Preview</span><span>&rarr;</span></div></a>
+          <a class="card" data-cat="exterior" href="./mae-fence/"><div><div class="card-cat">Fencing</div><h3>Mae Fence Company</h3><div class="card-loc">Ohio &amp; Northern KY · Since 1927</div></div><div class="card-foot"><span>Open Live Preview</span><span>&rarr;</span></div></a>
+          <a class="card" data-cat="exterior" href="./bellbrook-fence/"><div><div class="card-cat">Fencing</div><h3>BellBrook Fence Company</h3><div class="card-loc">Dayton, OH · Since 1965</div></div><div class="card-foot"><span>Open Live Preview</span><span>&rarr;</span></div></a>
+
+          <a class="card" data-cat="security" href="./grey-locksmiths/"><div><div class="card-cat">Security &amp; Safes</div><h3>Grey Locksmiths</h3><div class="card-loc">Akron, OH · Since 1945</div></div><div class="card-foot"><span>Open Live Preview</span><span>&rarr;</span></div></a>
+          <a class="card" data-cat="security" href="./klinge-lock-safe/"><div><div class="card-cat">Locksmith &amp; Safes</div><h3>Klinge Lock and Safe, LLC</h3><div class="card-loc">Cincinnati, OH · Since 1872</div></div><div class="card-foot"><span>Open Live Preview</span><span>&rarr;</span></div></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="offer" id="pricing">
+      <div class="container">
+        <div class="offer-box">
+          <div>
+            <div class="eyebrow">48-Hour Launch · Direct or White-Label</div>
+            <h2>One Clean Build. Zero Monthly Retainers.</h2>
+            <p style="color:var(--muted);font-size:15px;">Whether you are a local business owner going live or an SEO/PPC agency needing reliable white-label builds for contractor clients, every launch ships fast and clean.</p>
+            <ul class="offer-list">
+              <li>Custom mobile-first HTML/CSS/JS with zero bloated plugins</li>
+              <li>Interactive instant quote estimator routed directly to your inbox</li>
+              <li>Fixed title, meta description, and LocalBusiness JSON-LD schema</li>
+              <li>Sticky mobile tap-to-call bar and full ownership of source files</li>
+              <li>One round of copy, rate, and branding revisions included</li>
+            </ul>
+          </div>
+          <div class="offer-price-card">
+            <div class="price-num">$500</div>
+            <div class="price-sub">Flat One-Time Portfolio Rate</div>
+            <a class="btn btn-primary" style="width:100%;margin-bottom:12px;" href="https://buy.stripe.com/7sY00kddmfpybkF15D1ck00">Start $500 Launch</a>
+            <a class="btn btn-ghost" style="width:100%;" href="mailto:savit.1729@gmail.com?subject=White-Label%20or%20Custom%20Build%20Question">Ask a Question</a>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <footer>
+    <div class="container footer-row">
+      <span>Savit Studio · Interactive redesign concepts built for real local businesses</span>
+      <span>Contact: <a href="mailto:savit.1729@gmail.com" style="color:var(--gold-soft);">savit.1729@gmail.com</a></span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const buttons = document.querySelectorAll(".filter-btn");
+      const cards = document.querySelectorAll("#previewGrid .card");
+      buttons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          buttons.forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          const filter = btn.dataset.filter;
+          cards.forEach((card) => {
+            const match = filter === "all" || card.dataset.cat === filter;
+            card.classList.toggle("hidden", !match);
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>
