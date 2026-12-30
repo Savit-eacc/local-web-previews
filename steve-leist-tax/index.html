@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Steve Leist Tax &amp; Accounting LLC | Chillicothe, Ohio Small Business Tax &amp; Bookkeeping</title>
+  <meta name="description" content="Straight answers for small business taxes in Chillicothe, Ohio. Interactive 2027 tax prep estimator, document checklist, seasonal office hours, and direct booking with Steve Leist Tax & Accounting LLC." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AccountingService",
+    "name": "Steve Leist Tax & Accounting LLC",
+    "description": "Small business accounting, bookkeeping, payroll, and individual tax preparation specialist in Chillicothe, Ohio.",
+    "telephone": "+1-740-775-2829",
+    "email": "sleist17@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "7414 Blain Highway",
+      "addressLocality": "Chillicothe",
+      "addressRegion": "OH",
+      "postalCode": "45601",
+      "addressCountry": "US"
+    },
+    "areaServed": "Chillicothe, OH",
+    "openingHours": "Mo-Fr 09:00-15:00"
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #f7f5f0;
+      --paper: #fdfcf9;
+      --ink: #171b20;
+      --muted: #5a6069;
+      --line: #dcd7cc;
+      --accent: #18362e;
+      --accent-soft: #e6eeea;
+      --gold: #8e6e3e;
+      --serif: "Cormorant Garamond", Georgia, serif;
+      --sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--sans);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      padding-bottom: 76px;
+    }
+    a { color: inherit; text-decoration: none; }
+    h1, h2, h3 { font-family: var(--serif); font-weight: 500; letter-spacing: -0.01em; }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 0 28px; }
+
+    header {
+      position: sticky; top: 0; z-index: 30;
+      background: rgba(247, 245, 240, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav { display: flex; justify-content: space-between; align-items: center; height: 70px; gap: 16px; }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .monogram {
+      width: 34px; height: 34px;
+      border: 1px solid var(--accent);
+      display: grid; place-items: center;
+      font-family: var(--serif); font-size: 16px; font-weight: 600; color: var(--accent);
+    }
+    .brand-name { font-family: var(--serif); font-size: 22px; font-weight: 600; line-height: 1.1; }
+    .nav-links { display: flex; align-items: center; gap: 22px; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+    .nav-links a:hover { color: var(--accent); }
+    .nav-call {
+      border: 1px solid var(--accent); color: var(--accent);
+      padding: 8px 16px; font-size: 11.5px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;
+      transition: all 0.2s ease;
+    }
+    .nav-call:hover { background: var(--accent); color: #fdfcf9; }
+
+    .hero {
+      padding: 76px 0 60px;
+      display: grid; grid-template-columns: 1.3fr 0.7fr; gap: 48px; align-items: center;
+      border-bottom: 1px solid var(--line);
+    }
+    .eyebrow {
+      font-size: 11px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase;
+      color: var(--gold); margin-bottom: 16px;
+    }
+    h1 { font-size: clamp(42px, 5.5vw, 66px); line-height: 1.02; margin-bottom: 18px; }
+    h1 em { font-style: italic; color: var(--accent); }
+    .lead { font-size: 16px; color: var(--muted); max-width: 560px; margin-bottom: 28px; }
+    .btn-row { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 28px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 13px 24px; font-size: 12px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase;
+      border: 1px solid var(--accent); cursor: pointer; font-family: inherit; transition: all 0.2s ease;
+    }
+    .btn-primary { background: var(--accent); color: #fdfcf9; }
+    .btn-primary:hover { opacity: 0.9; }
+    .btn-ghost { background: transparent; color: var(--accent); }
+    .btn-ghost:hover { background: var(--accent-soft); }
+    .meta-strip {
+      display: flex; flex-wrap: wrap; gap: 28px;
+      padding-top: 22px; border-top: 1px solid var(--line);
+      font-size: 13px; color: var(--muted);
+    }
+    .meta-strip strong { display: block; color: var(--ink); font-size: 14px; font-weight: 600; }
+
+    .hero-emblem {
+      background: var(--paper); border: 1px solid var(--line);
+      padding: 32px; display: flex; flex-direction: column; align-items: center;
+    }
+    .hero-emblem svg { width: 100%; max-width: 240px; height: auto; }
+    .emblem-cap { margin-top: 12px; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); text-align: center; }
+
+    section.band { padding: 68px 0; border-bottom: 1px solid var(--line); }
+    .sec-head { max-width: 640px; margin-bottom: 36px; }
+    .sec-head h2 { font-size: clamp(34px, 4vw, 48px); line-height: 1.06; margin-bottom: 10px; }
+    .sec-head p { color: var(--muted); font-size: 15px; }
+
+    .portal-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 28px; }
+    .panel { background: var(--paper); border: 1px solid var(--line); padding: 30px; }
+    .panel h3 { font-size: 28px; margin-bottom: 6px; }
+    .panel-sub { font-size: 13.5px; color: var(--muted); margin-bottom: 20px; }
+
+    label.field {
+      display: block; font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase;
+      color: var(--muted); margin: 14px 0 6px;
+    }
+    select, input[type="text"], input[type="email"] {
+      width: 100%; padding: 11px 12px; border: 1px solid var(--line); background: #fff;
+      font-family: inherit; font-size: 14px; color: var(--ink);
+    }
+    select:focus, input:focus { outline: none; border-color: var(--accent); }
+    .toggle-list { display: grid; gap: 9px; margin-top: 10px; }
+    .toggle-item {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      padding: 10px 12px; border: 1px solid var(--line); background: #fff; font-size: 13.5px; cursor: pointer;
+    }
+    .toggle-left { display: flex; align-items: center; gap: 10px; }
+    .toggle-item input { width: 16px; height: 16px; accent-color: var(--accent); }
+    .toggle-price { color: var(--muted); font-size: 12.5px; font-weight: 600; white-space: nowrap; }
+
+    .estimate-box {
+      margin-top: 22px; padding: 18px 20px; background: var(--accent-soft);
+      border-left: 3px solid var(--accent); display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px;
+    }
+    .estimate-label { font-size: 11.5px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); font-weight: 700; }
+    .estimate-val { font-family: var(--serif); font-size: 38px; font-weight: 600; color: var(--accent); line-height: 1; }
+    .estimate-note { width: 100%; font-size: 12px; color: var(--muted); margin-top: 4px; }
+
+    .check-progress {
+      display: flex; justify-content: space-between; align-items: center;
+      font-size: 12px; color: var(--muted); margin-bottom: 10px; font-weight: 600;
+    }
+    .bar { height: 4px; background: #e6e2d8; margin-bottom: 18px; overflow: hidden; }
+    .bar-fill { height: 100%; background: var(--accent); width: 0%; transition: width 0.25s ease; }
+
+    .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .svc { background: var(--paper); border: 1px solid var(--line); padding: 26px; }
+    .svc h3 { font-size: 25px; margin-bottom: 8px; }
+    .svc p { font-size: 14px; color: var(--muted); }
+
+    .hours-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+    footer { padding: 36px 0 48px; font-size: 13px; color: var(--muted); }
+    .foot-row { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+
+    .mobile-bar {
+      display: none; position: fixed; bottom: 0; left: 0; right: 0; z-index: 40;
+      background: var(--accent); color: #fdfcf9; padding: 12px 18px;
+      align-items: center; justify-content: space-between; gap: 12px;
+      box-shadow: 0 -6px 20px rgba(0, 0, 0, 0.14);
+    }
+    .mobile-bar a { font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+
+    @media (max-width: 900px) {
+      .hero, .portal-grid, .services-grid, .hours-grid { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+      .mobile-bar { display: flex; }
+      .hero { padding: 48px 0 40px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .bar-fill, .btn, .nav-call { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#top">
+        <div class="monogram">SL</div>
+        <div class="brand-name">Steve Leist Tax &amp; Accounting</div>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#estimator">2027 Estimator</a>
+        <a href="#services">Services</a>
+        <a href="#hours">Office Hours</a>
+      </nav>
+      <a class="nav-call" href="tel:+17407752829">Call 740-775-2829</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="wrap hero">
+      <div>
+        <div class="eyebrow">Chillicothe, Ohio · Small Business Specialist</div>
+        <h1>Straight answers for your <em>small business</em> taxes.</h1>
+        <p class="lead">Practical accounting and plain-language tax guidance for Chillicothe business owners and local taxpayers. Estimate your 2027 preparation scope, gather your documents, and send a clean intake summary directly to Steve.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#estimator">Start 2027 Tax Checkup</a>
+          <a class="btn btn-ghost" href="tel:+17407752829">Call 740-775-2829</a>
+        </div>
+        <div class="meta-strip">
+          <div><strong>7414 Blain Highway</strong>Chillicothe, OH 45601</div>
+          <div><strong>Mon to Fri, 9am to 3pm</strong>Nov through Jan 15 (after hours by appt)</div>
+          <div><strong>Direct Response</strong>Replies within a few hours</div>
+        </div>
+      </div>
+      <div class="hero-emblem" aria-hidden="true">
+        <svg viewBox="0 0 240 200" fill="none">
+          <rect x="20" y="18" width="200" height="164" stroke="#dcd7cc" stroke-width="1" />
+          <line x1="48" y1="54" x2="192" y2="54" stroke="#18362e" stroke-width="1.2" />
+          <line x1="48" y1="84" x2="150" y2="84" stroke="#8e6e3e" stroke-width="1" />
+          <line x1="48" y1="108" x2="176" y2="108" stroke="#dcd7cc" stroke-width="1" />
+          <line x1="48" y1="132" x2="132" y2="132" stroke="#dcd7cc" stroke-width="1" />
+          <rect x="156" y="114" width="36" height="44" stroke="#18362e" stroke-width="1" fill="#e6eeea" />
+          <path d="M166 136 L172 142 L183 129" stroke="#18362e" stroke-width="1.6" />
+          <text x="48" y="42" fill="#8e6e3e" font-family="Plus Jakarta Sans, sans-serif" font-size="8" letter-spacing="1.8">2027 CLIENT LEDGER</text>
+          <text x="48" y="160" fill="#5a6069" font-family="Plus Jakarta Sans, sans-serif" font-size="8" letter-spacing="1.2">ROSS COUNTY · OHIO</text>
+        </svg>
+        <div class="emblem-cap">Plain-Language Tax &amp; Accounting</div>
+      </div>
+    </section>
+
+    <section class="band" id="estimator">
+      <div class="wrap">
+        <div class="sec-head">
+          <div class="eyebrow">Instant Intake &amp; Prep Portal</div>
+          <h2>Estimate your filing scope &amp; check off documents.</h2>
+          <p>Use this ballpark guide to plan for the 2027 filing season. Final fees are always confirmed after Steve reviews your prior-year return and records.</p>
+        </div>
+
+        <div class="portal-grid">
+          <div class="panel">
+            <h3>2027 Tax Prep Fee Estimator</h3>
+            <p class="panel-sub">Select your return type and any optional schedules or bookkeeping.</p>
+
+            <label class="field" for="returnType">Primary Return Type</label>
+            <select id="returnType">
+              <option value="225">Individual 1040 (Standard W-2)</option>
+              <option value="425">Small Business / Sole Prop (Schedule C)</option>
+              <option value="890">S-Corp / Partnership / Multi-Member LLC</option>
+              <option value="175">Prior-Year Tax Checkup &amp; Second Look</option>
+            </select>
+
+            <label class="field">Optional Schedules &amp; Services</label>
+            <div class="toggle-list">
+              <label class="toggle-item"><span class="toggle-left"><input type="checkbox" class="addon" data-label="Rental property (Schedule E)" value="120" /> Rental property (Schedule E)</span><span class="toggle-price">+$120</span></label>
+              <label class="toggle-item"><span class="toggle-left"><input type="checkbox" class="addon" data-label="Sales tax &amp; state/city filings" value="95" /> Sales tax &amp; Ohio local filings</span><span class="toggle-price">+$95</span></label>
+              <label class="toggle-item"><span class="toggle-left"><input type="checkbox" class="addon" data-label="Quarterly payroll &amp; 941 setup" value="180" /> Payroll / 941 coordination</span><span class="toggle-price">+$180</span></label>
+              <label class="toggle-item"><span class="toggle-left"><input type="checkbox" class="addon" data-label="Monthly small-business bookkeeping" value="275" /> Monthly bookkeeping (per month)</span><span class="toggle-price">+$275</span></label>
+            </div>
+
+            <div class="estimate-box">
+              <div>
+                <div class="estimate-label">Estimated Prep Range</div>
+                <div class="estimate-note">Ballpark planning estimate only. No payment collected online.</div>
+              </div>
+              <div class="estimate-val" id="estimateVal">$225</div>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h3>Document Prep Checklist</h3>
+            <p class="panel-sub">Check off what you already have ready before emailing or calling.</p>
+
+            <div class="check-progress">
+              <span id="checkCount">0 of 6 documents ready</span>
+              <span id="checkPct">0%</span>
+            </div>
+            <div class="bar"><div class="bar-fill" id="barFill"></div></div>
+
+            <div class="toggle-list" id="docList">
+              <label class="toggle-item"><span class="toggle-left"><input type="checkbox" class="doc" value="W-2 wage statements" /> W-2 wage statements</span></label>
+              <label class="toggle-item"><span class="toggle-left"><input type="checkbox" class="doc" value="1099-NEC / 1099-K / 1099-INT forms" /> 1099-NEC, 1099-K, or bank interest forms</span></label>
+              <label class="toggle-item"><span class="toggle-left"><input type="checkbox" class="doc" value="1098 mortgage interest &amp; property tax" /> 1098 mortgage interest &amp; property tax</span></label>
+              <label class="toggle-item"><span class="toggle-left"><input type="checkbox" class="doc" value="Last year's federal &amp; state returns" /> Last year's federal &amp; state returns</span></label>
+              <label class="toggle-item"><span class="toggle-left"><input type="checkbox" class="doc" value="Business income &amp; expense summary (P&amp;L)" /> Business income &amp; expense summary (P&amp;L)</span></label>
+              <label class="toggle-item"><span class="toggle-left"><input type="checkbox" class="doc" value="Payroll / 941 &amp; sales tax reports" /> Payroll / 941 &amp; sales tax reports</span></label>
+            </div>
+
+            <label class="field" for="clientName">Your Name (Optional)</label>
+            <input id="clientName" type="text" placeholder="Jane Smith" />
+
+            <div class="btn-row" style="margin-top:18px; margin-bottom:0;">
+              <a class="btn btn-primary" id="mailtoBtn" href="mailto:sleist17@gmail.com">Email Intake to Steve</a>
+              <button type="button" class="btn btn-ghost" id="copyBtn">Copy Summary</button>
+            </div>
+            <div id="copyNote" style="font-size:12px; color:var(--accent); margin-top:8px; min-height:1.2em;"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="services">
+      <div class="wrap">
+        <div class="sec-head">
+          <div class="eyebrow">Core Services</div>
+          <h2>Practical support year-round, not just in April.</h2>
+        </div>
+        <div class="services-grid">
+          <article class="svc"><h3>Small Business Accounting</h3><p>Monthly bookkeeping, clean expense categorization, and plain-language financial statements so you always know where your numbers stand.</p></article>
+          <article class="svc"><h3>Tax Preparation &amp; Checkups</h3><p>Federal, Ohio, and local returns for individuals and small businesses, plus second-look checkups to catch missed deductions and credits.</p></article>
+          <article class="svc"><h3>Sales Tax &amp; Payroll</h3><p>Steady payroll processing, quarterly filings, and Ohio sales tax preparation tailored for local shops and independent contractors.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="hours" style="border-bottom:none;">
+      <div class="wrap">
+        <div class="hours-grid">
+          <div class="panel">
+            <div class="eyebrow">Visit or Call</div>
+            <h3>7414 Blain Highway</h3>
+            <p class="panel-sub" style="margin-bottom:14px;">Permanent office location in Chillicothe, Ohio 45601 (since 2019).</p>
+            <p style="font-size:14.5px; margin-bottom:6px;"><strong>Phone:</strong> <a href="tel:+17407752829" style="color:var(--accent); font-weight:600;">740-775-2829</a></p>
+            <p style="font-size:14.5px;"><strong>Email:</strong> <a href="mailto:sleist17@gmail.com" style="color:var(--accent); font-weight:600;">sleist17@gmail.com</a></p>
+          </div>
+          <div class="panel">
+            <div class="eyebrow">Seasonal Office Hours</div>
+            <h3>November through January 15</h3>
+            <p style="font-size:14.5px; margin-top:10px;"><strong>Monday to Friday:</strong> 9:00 AM to 3:00 PM</p>
+            <p style="font-size:14.5px; color:var(--muted); margin-top:6px;">After-hours meetings available by appointment. Email anytime and Steve will respond within a few hours.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot-row">
+      <span>Steve Leist Tax &amp; Accounting LLC · 7414 Blain Highway, Chillicothe, OH 45601</span>
+      <span>Preview concept by Savit Studio</span>
+    </div>
+  </footer>
+
+  <div class="mobile-bar">
+    <span>Steve Leist Tax · Chillicothe</span>
+    <a href="tel:+17407752829">Call 740-775-2829</a>
+  </div>
+
+  <script>
+    (function () {
+      const returnType = document.getElementById("returnType");
+      const addons = Array.from(document.querySelectorAll(".addon"));
+      const docs = Array.from(document.querySelectorAll(".doc"));
+      const estimateVal = document.getElementById("estimateVal");
+      const checkCount = document.getElementById("checkCount");
+      const checkPct = document.getElementById("checkPct");
+      const barFill = document.getElementById("barFill");
+      const mailtoBtn = document.getElementById("mailtoBtn");
+      const copyBtn = document.getElementById("copyBtn");
+      const copyNote = document.getElementById("copyNote");
+      const clientName = document.getElementById("clientName");
+
+      function buildSummary() {
+        const base = Number(returnType.value);
+        const selectedAddons = addons.filter((c) => c.checked);
+        const addonTotal = selectedAddons.reduce((sum, c) => sum + Number(c.value), 0);
+        const low = base + addonTotal;
+        const high = Math.round(low * 1.25 / 5) * 5;
+        estimateVal.textContent = "$" + low + " - $" + high;
+
+        const readyDocs = docs.filter((d) => d.checked).map((d) => d.value);
+        const pct = Math.round((readyDocs.length / docs.length) * 100);
+        checkCount.textContent = readyDocs.length + " of " + docs.length + " documents ready";
+        checkPct.textContent = pct + "%";
+        barFill.style.width = pct + "%";
+
+        const returnLabel = returnType.options[returnType.selectedIndex].text;
+        const nameLine = clientName.value.trim() ? "Name: " + clientName.value.trim() + "\n" : "";
+        const addonLine = selectedAddons.length ? selectedAddons.map((c) => c.dataset.label).join(", ") : "None selected";
+        const docsLine = readyDocs.length ? readyDocs.join(", ") : "Still gathering";
+
+        const summary = nameLine
+          + "Return Type: " + returnLabel + "\n"
+          + "Add-ons: " + addonLine + "\n"
+          + "Estimated Planning Range: $" + low + " to $" + high + "\n"
+          + "Documents Ready (" + readyDocs.length + "/" + docs.length + "): " + docsLine;
+
+        const subject = encodeURIComponent("2027 Tax Prep Intake: " + returnLabel);
+        const body = encodeURIComponent("Hi Steve,\n\nI used the online prep estimator and would like to schedule a time to review my return.\n\n" + summary + "\n\nBest times to reach me:\n");
+        mailtoBtn.href = "mailto:sleist17@gmail.com?subject=" + subject + "&body=" + body;
+        return summary;
+      }
+
+      [returnType, clientName, ...addons, ...docs].forEach((el) => {
+        el.addEventListener("change", buildSummary);
+        el.addEventListener("input", buildSummary);
+      });
+
+      copyBtn.addEventListener("click", async () => {
+        const text = buildSummary();
+        try {
+          await navigator.clipboard.writeText(text);
+          copyNote.textContent = "Summary copied. Paste it into an email or text message.";
+        } catch (err) {
+          copyNote.textContent = "Press Ctrl+C to copy from the email button.";
+        }
+      });
+
+      buildSummary();
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Goodge Accounting &amp; Tax Services | Pulaski, PA · Established 1995</title>
+  <meta name="description" content="Serving Western Pennsylvania since 1995. Individual and business tax preparation, bookkeeping, payroll, cash-flow consulting, and succession planning in Pulaski, PA." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AccountingService",
+    "name": "Goodge Accounting & Tax Services, Inc.",
+    "foundingDate": "1995",
+    "description": "Tax preparation, small business bookkeeping, payroll, financial consulting, and succession planning serving Western Pennsylvania since 1995.",
+    "telephone": "+1-724-652-1979",
+    "email": "jcgoodge@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1924 State Route 208",
+      "addressLocality": "Pulaski",
+      "addressRegion": "PA",
+      "postalCode": "16143",
+      "addressCountry": "US"
+    },
+    "areaServed": "Western Pennsylvania"
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #f6f7f9;
+      --paper: #ffffff;
+      --ink: #161d29;
+      --muted: #566070;
+      --line: #d8dde6;
+      --navy: #1b2f4d;
+      --navy-soft: #e9eef5;
+      --brass: #8a6d3b;
+      --serif: "Cormorant Garamond", Georgia, serif;
+      --sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--bg); color: var(--ink); font-family: var(--sans); line-height: 1.65;
+      -webkit-font-smoothing: antialiased; padding-bottom: 76px;
+    }
+    a { color: inherit; text-decoration: none; }
+    h1, h2, h3 { font-family: var(--serif); font-weight: 500; letter-spacing: -0.01em; }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 0 28px; }
+
+    header {
+      position: sticky; top: 0; z-index: 30;
+      background: rgba(246, 247, 249, 0.94); backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav { display: flex; justify-content: space-between; align-items: center; height: 70px; gap: 16px; }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .monogram {
+      width: 34px; height: 34px; border: 1px solid var(--navy); display: grid; place-items: center;
+      font-family: var(--serif); font-size: 16px; font-weight: 600; color: var(--navy);
+    }
+    .brand-name { font-family: var(--serif); font-size: 22px; font-weight: 600; }
+    .nav-links { display: flex; align-items: center; gap: 22px; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+    .nav-links a:hover { color: var(--navy); }
+    .nav-call {
+      border: 1px solid var(--navy); color: var(--navy); padding: 8px 16px;
+      font-size: 11.5px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; transition: all 0.2s;
+    }
+    .nav-call:hover { background: var(--navy); color: #fff; }
+
+    .hero {
+      padding: 76px 0 60px; display: grid; grid-template-columns: 1.3fr 0.7fr; gap: 48px; align-items: center;
+      border-bottom: 1px solid var(--line);
+    }
+    .eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--brass); margin-bottom: 16px; }
+    h1 { font-size: clamp(42px, 5.5vw, 66px); line-height: 1.02; margin-bottom: 18px; }
+    h1 em { font-style: italic; color: var(--navy); }
+    .lead { font-size: 16px; color: var(--muted); max-width: 560px; margin-bottom: 28px; }
+    .btn-row { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 28px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; padding: 13px 24px;
+      font-size: 12px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase;
+      border: 1px solid var(--navy); cursor: pointer; font-family: inherit; transition: all 0.2s;
+    }
+    .btn-primary { background: var(--navy); color: #fff; }
+    .btn-primary:hover { opacity: 0.92; }
+    .btn-ghost { background: transparent; color: var(--navy); }
+    .btn-ghost:hover { background: var(--navy-soft); }
+    .meta-strip { display: flex; flex-wrap: wrap; gap: 28px; padding-top: 22px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+    .meta-strip strong { display: block; color: var(--ink); font-size: 14px; font-weight: 600; }
+
+    .hero-emblem { background: var(--paper); border: 1px solid var(--line); padding: 32px; display: flex; flex-direction: column; align-items: center; }
+    .hero-emblem svg { width: 100%; max-width: 240px; height: auto; }
+    .emblem-cap { margin-top: 12px; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--brass); text-align: center; }
+
+    section.band { padding: 68px 0; border-bottom: 1px solid var(--line); }
+    .sec-head { max-width: 640px; margin-bottom: 36px; }
+    .sec-head h2 { font-size: clamp(34px, 4vw, 48px); line-height: 1.06; margin-bottom: 10px; }
+    .sec-head p { color: var(--muted); font-size: 15px; }
+
+    .portal-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 28px; }
+    .panel { background: var(--paper); border: 1px solid var(--line); padding: 30px; }
+    .panel h3 { font-size: 28px; margin-bottom: 6px; }
+    .panel-sub { font-size: 13.5px; color: var(--muted); margin-bottom: 20px; }
+
+    label.field { display: block; font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin: 14px 0 6px; }
+    select, input[type="text"] { width: 100%; padding: 11px 12px; border: 1px solid var(--line); background: #fff; font-family: inherit; font-size: 14px; color: var(--ink); }
+    select:focus, input:focus { outline: none; border-color: var(--navy); }
+    .toggle-list { display: grid; gap: 9px; margin-top: 10px; }
+    .toggle-item { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 12px; border: 1px solid var(--line); background: #fff; font-size: 13.5px; cursor: pointer; }
+    .toggle-left { display: flex; align-items: center; gap: 10px; }
+    .toggle-item input { width: 16px; height: 16px; accent-color: var(--navy); }
+    .toggle-price { color: var(--muted); font-size: 12.5px; font-weight: 600; white-space: nowrap; }
+
+    .estimate-box { margin-top: 22px; padding: 18px 20px; background: var(--navy-soft); border-left: 3px solid var(--navy); display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px; }
+    .estimate-label { font-size: 11.5px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--navy); font-weight: 700; }
+    .estimate-val { font-family: var(--serif); font-size: 38px; font-weight: 600; color: var(--navy); line-height: 1; }
+    .estimate-note { width: 100%; font-size: 12px; color: var(--muted); margin-top: 4px; }
+
+    .check-progress { display: flex; justify-content: space-between; align-items: center; font-size: 12px; color: var(--muted); margin-bottom: 10px; font-weight: 600; }
+    .bar { height: 4px; background: #e3e7ee; margin-bottom: 18px; overflow: hidden; }
+    .bar-fill { height: 100%; background: var(--navy); width: 0%; transition: width 0.25s ease; }
+
+    .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .svc { background: var(--paper); border: 1px solid var(--line); padding: 26px; }
+    .svc h3 { font-size: 25px; margin-bottom: 8px; }
+    .svc p { font-size: 14px; color: var(--muted); }
+
+    footer { padding: 36px 0 48px; font-size: 13px; color: var(--muted); }
+    .foot-row { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+    .mobile-bar {
+      display: none; position: fixed; bottom: 0; left: 0; right: 0; z-index: 40;
+      background: var(--navy); color: #fff; padding: 12px 18px; align-items: center; justify-content: space-between;
+    }
+    .mobile-bar a { font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+
+    @media (max-width: 900px) {
+      .hero, .portal-grid, .services-grid { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+      .mobile-bar { display: flex; }
+      .hero { padding: 48px 0 40px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .bar-fill, .btn, .nav-call { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#top">
+        <div class="monogram">GA</div>
+        <div class="brand-name">Goodge Accounting &amp; Tax</div>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#portal">Scope Estimator</a>
+        <a href="#services">Practice Areas</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="nav-call" href="tel:+17246521979">Call (724) 652-1979</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="wrap hero">
+      <div>
+        <div class="eyebrow">Pulaski, PA · Established 1995</div>
+        <h1>Taxes, accounting, and advisory built on <em>30+ years</em> of trust.</h1>
+        <p class="lead">Serving individuals and businesses across Western Pennsylvania with accurate return preparation, bookkeeping, payroll, cash-flow consulting, and business succession planning.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#portal">Estimate 2027 Scope</a>
+          <a class="btn btn-ghost" href="tel:+17246521979">(724) 652-1979</a>
+        </div>
+        <div class="meta-strip">
+          <div><strong>1924 State Route 208</strong>Pulaski, PA 16143</div>
+          <div><strong>Since 1995</strong>Three decades in Western PA</div>
+          <div><strong>Direct Contact</strong>jcgoodge@gmail.com</div>
+        </div>
+      </div>
+      <div class="hero-emblem" aria-hidden="true">
+        <svg viewBox="0 0 240 200" fill="none">
+          <rect x="20" y="18" width="200" height="164" stroke="#d8dde6" stroke-width="1" />
+          <line x1="48" y1="146" x2="192" y2="146" stroke="#1b2f4d" stroke-width="1.2" />
+          <rect x="58" y="106" width="24" height="40" fill="#e9eef5" stroke="#1b2f4d" stroke-width="1" />
+          <rect x="96" y="82" width="24" height="64" fill="#e9eef5" stroke="#1b2f4d" stroke-width="1" />
+          <rect x="134" y="62" width="24" height="84" fill="#1b2f4d" />
+          <path d="M58 98 L108 72 L146 52 L182 40" stroke="#8a6d3b" stroke-width="1.4" />
+          <circle cx="182" cy="40" r="3.5" fill="#8a6d3b" />
+          <text x="48" y="38" fill="#8a6d3b" font-family="Plus Jakarta Sans, sans-serif" font-size="8" letter-spacing="1.6">EST. 1995 · ADVISORY</text>
+          <text x="48" y="166" fill="#566070" font-family="Plus Jakarta Sans, sans-serif" font-size="8" letter-spacing="1.2">TAX · PAYROLL · SUCCESSION</text>
+        </svg>
+        <div class="emblem-cap">Western Pennsylvania Advisory</div>
+      </div>
+    </section>
+
+    <section class="band" id="portal">
+      <div class="wrap">
+        <div class="sec-head">
+          <div class="eyebrow">2027 Client Onboarding</div>
+          <h2>Tax &amp; advisory scope estimator.</h2>
+          <p>Outline your tax return, bookkeeping, or consulting needs in under a minute and send a clean intake summary directly to our Pulaski office.</p>
+        </div>
+
+        <div class="portal-grid">
+          <div class="panel">
+            <h3>Engagement Scope Estimator</h3>
+            <p class="panel-sub">Select your primary filing or advisory engagement.</p>
+
+            <label class="field" for="scopeType">Primary Engagement</label>
+            <select id="scopeType">
+              <option value="250">Individual Tax Return Preparation</option>
+              <option value="475">Small Business Return + Tax Planning</option>
+              <option value="950">Corporate / Partnership / Multi-Entity</option>
+              <option value="350">Entity Selection &amp; Succession Consult</option>
+            </select>
+
+            <label class="field">Additional Services</label>
+            <div class="toggle-list">
+              <label class="toggle-item"><span class="toggle-left"><input type="checkbox" class="addon" data-label="Monthly bookkeeping &amp; reporting" value="300" /> Monthly bookkeeping &amp; reporting</span><span class="toggle-price">+$300</span></label>
+              <label class="toggle-item"><span class="toggle-left"><input type="checkbox" class="addon" data-label="Payroll processing setup" value="175" /> Payroll processing &amp; filings</span><span class="toggle-price">+$175</span></label>
+              <label class="toggle-item"><span class="toggle-left"><input type="checkbox" class="addon" data-label="Cash-flow &amp; profitability review" value="225" /> Cash-flow &amp; profitability review</span><span class="toggle-price">+$225</span></label>
+              <label class="toggle-item"><span class="toggle-left"><input type="checkbox" class="addon" data-label="Multi-state PA / OH filing" value="140" /> Multi-state (PA / OH) return</span><span class="toggle-price">+$140</span></label>
+            </div>
+
+            <div class="estimate-box">
+              <div>
+                <div class="estimate-label">Estimated Planning Range</div>
+                <div class="estimate-note">Informational estimate only. Final quote confirmed after review.</div>
+              </div>
+              <div class="estimate-val" id="estimateVal">$250</div>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h3>Onboarding Document Checklist</h3>
+            <p class="panel-sub">Track what you have ready before your first appointment.</p>
+
+            <div class="check-progress">
+              <span id="checkCount">0 of 6 items ready</span>
+              <span id="checkPct">0%</span>
+            </div>
+            <div class="bar"><div class="bar-fill" id="barFill"></div></div>
+
+            <div class="toggle-list">
+              <label class="toggle-item"><span class="toggle-left"><input type="checkbox" class="doc" value="Prior 2 years of tax returns" /> Prior 2 years of tax returns</span></label>
+              <label class="toggle-item"><span class="toggle-left"><input type="checkbox" class="doc" value="W-2 / 1099 / K-1 income statements" /> W-2, 1099, and K-1 statements</span></label>
+              <label class="toggle-item"><span class="toggle-left"><input type="checkbox" class="doc" value="Year-end P&amp;L and balance sheet" /> Year-end P&amp;L and balance sheet</span></label>
+              <label class="toggle-item"><span class="toggle-left"><input type="checkbox" class="doc" value="Payroll &amp; contractor 1099 logs" /> Payroll &amp; contractor logs</span></label>
+              <label class="toggle-item"><span class="toggle-left"><input type="checkbox" class="doc" value="Loan / mortgage interest (1098)" /> Mortgage or business loan interest (1098)</span></label>
+              <label class="toggle-item"><span class="toggle-left"><input type="checkbox" class="doc" value="Entity docs / operating agreement" /> Entity docs or succession goals</span></label>
+            </div>
+
+            <label class="field" for="clientName">Your Name or Business (Optional)</label>
+            <input id="clientName" type="text" placeholder="Your name or company" />
+
+            <div class="btn-row" style="margin-top:18px; margin-bottom:0;">
+              <a class="btn btn-primary" id="mailtoBtn" href="mailto:jcgoodge@gmail.com">Send Scope Summary</a>
+              <button type="button" class="btn btn-ghost" id="copyBtn">Copy Summary</button>
+            </div>
+            <div id="copyNote" style="font-size:12px; color:var(--navy); margin-top:8px; min-height:1.2em;"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="services">
+      <div class="wrap">
+        <div class="sec-head">
+          <div class="eyebrow">Areas of Service</div>
+          <h2>Year-round planning that keeps tax season calm.</h2>
+        </div>
+        <div class="services-grid">
+          <article class="svc"><h3>Tax &amp; Return Preparation</h3><p>Proactive individual and business tax preparation built around current tax law to minimize current and future liabilities.</p></article>
+          <article class="svc"><h3>Bookkeeping &amp; Payroll</h3><p>Integrated monthly bookkeeping and payroll so business owners enter tax season with organized books and zero last-minute scrambling.</p></article>
+          <article class="svc"><h3>Advisory &amp; Succession</h3><p>Cash-flow evaluation, profitability analysis, entity structure selection, and long-term business succession planning.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="contact" style="border-bottom:none;">
+      <div class="wrap">
+        <div class="panel" style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:24px; align-items:center;">
+          <div>
+            <div class="eyebrow">Pulaski Office</div>
+            <h3>Goodge Accounting &amp; Tax Services, Inc.</h3>
+            <p style="font-size:14.5px; color:var(--muted); margin-top:6px;">1924 State Route 208, Pulaski, PA 16143 · Serving Western Pennsylvania since 1995</p>
+          </div>
+          <div style="display:flex; gap:12px; flex-wrap:wrap;">
+            <a class="btn btn-primary" href="tel:+17246521979">Call (724) 652-1979</a>
+            <a class="btn btn-ghost" href="mailto:jcgoodge@gmail.com">jcgoodge@gmail.com</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot-row">
+      <span>Goodge Accounting &amp; Tax Services, Inc. · Pulaski, PA</span>
+      <span>Preview concept by Savit Studio</span>
+    </div>
+  </footer>
+
+  <div class="mobile-bar">
+    <span>Goodge Accounting · Est. 1995</span>
+    <a href="tel:+17246521979">Call (724) 652-1979</a>
+  </div>
+
+  <script>
+    (function () {
+      const scopeType = document.getElementById("scopeType");
+      const addons = Array.from(document.querySelectorAll(".addon"));
+      const docs = Array.from(document.querySelectorAll(".doc"));
+      const estimateVal = document.getElementById("estimateVal");
+      const checkCount = document.getElementById("checkCount");
+      const checkPct = document.getElementById("checkPct");
+      const barFill = document.getElementById("barFill");
+      const mailtoBtn = document.getElementById("mailtoBtn");
+      const copyBtn = document.getElementById("copyBtn");
+      const copyNote = document.getElementById("copyNote");
+      const clientName = document.getElementById("clientName");
+
+      function buildSummary() {
+        const base = Number(scopeType.value);
+        const selected = addons.filter((c) => c.checked);
+        const addonTotal = selected.reduce((sum, c) => sum + Number(c.value), 0);
+        const low = base + addonTotal;
+        const high = Math.round(low * 1.25 / 5) * 5;
+        estimateVal.textContent = "$" + low + " - $" + high;
+
+        const ready = docs.filter((d) => d.checked).map((d) => d.value);
+        const pct = Math.round((ready.length / docs.length) * 100);
+        checkCount.textContent = ready.length + " of " + docs.length + " items ready";
+        checkPct.textContent = pct + "%";
+        barFill.style.width = pct + "%";
+
+        const label = scopeType.options[scopeType.selectedIndex].text;
+        const nameLine = clientName.value.trim() ? "Client: " + clientName.value.trim() + "\n" : "";
+        const summary = nameLine
+          + "Primary Engagement: " + label + "\n"
+          + "Additional Services: " + (selected.length ? selected.map((c) => c.dataset.label).join(", ") : "None selected") + "\n"
+          + "Estimated Planning Range: $" + low + " to $" + high + "\n"
+          + "Onboarding Docs Ready (" + ready.length + "/" + docs.length + "): " + (ready.length ? ready.join(", ") : "Still gathering");
+
+        const subject = encodeURIComponent("2027 Tax & Advisory Inquiry: " + label);
+        const body = encodeURIComponent("Hello Goodge Accounting team,\n\nHere is my intake summary for a 2027 consultation:\n\n" + summary + "\n\nBest times to reach me:\n");
+        mailtoBtn.href = "mailto:jcgoodge@gmail.com?subject=" + subject + "&body=" + body;
+        return summary;
+      }
+
+      [scopeType, clientName, ...addons, ...docs].forEach((el) => {
+        el.addEventListener("change", buildSummary);
+        el.addEventListener("input", buildSummary);
+      });
+
+      copyBtn.addEventListener("click", async () => {
+        try {
+          await navigator.clipboard.writeText(buildSummary());
+          copyNote.textContent = "Summary copied to clipboard.";
+        } catch (err) {
+          copyNote.textContent = "Use the Send Scope Summary button to email directly.";
+        }
+      });
+
+      buildSummary();
+    })();
+  </script>
+</body>
+</html>
