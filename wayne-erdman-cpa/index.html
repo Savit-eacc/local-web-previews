@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wayne Erdman CPA Inc. | Columbus, Ohio Tax Preparation, Bookkeeping &amp; Business Planning</title>
+  <meta name="description" content="Independent Columbus, Ohio CPA practice since 1990. Interactive 2027 tax packet estimator, document checklist, small business and individual tax returns, and direct office contact with Wayne Erdman CPA Inc." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AccountingService",
+    "name": "Wayne Erdman CPA Inc.",
+    "description": "Columbus, Ohio CPA practice offering small business tax returns, bookkeeping, financial statements, individual tax preparation, and entity selection planning since 1990.",
+    "telephone": "+1-614-442-0232",
+    "faxNumber": "+1-614-442-0313",
+    "email": "wayne.erdman.cpa@gmail.com",
+    "foundingDate": "1990",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1051 Old Henderson Rd, Suite B",
+      "addressLocality": "Columbus",
+      "addressRegion": "OH",
+      "postalCode": "43220",
+      "addressCountry": "US"
+    },
+    "areaServed": "Columbus, OH"
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #f6f4ef;
+      --paper: #fcfbf8;
+      --ink: #161b22;
+      --muted: #57606c;
+      --line: #dad5ca;
+      --accent: #1b2a41;
+      --accent-soft: #e8ecf1;
+      --brass: #8c6d42;
+      --serif: "Cormorant Garamond", Georgia, serif;
+      --sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--sans);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      padding-bottom: 76px;
+    }
+    a { color: inherit; text-decoration: none; }
+    h1, h2, h3 { font-family: var(--serif); font-weight: 500; letter-spacing: -0.01em; }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 0 28px; }
+
+    header {
+      position: sticky; top: 0; z-index: 30;
+      background: rgba(246, 244, 239, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav { display: flex; justify-content: space-between; align-items: center; height: 70px; gap: 16px; }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .monogram {
+      width: 34px; height: 34px;
+      border: 1px solid var(--accent);
+      display: grid; place-items: center;
+      font-family: var(--serif); font-size: 16px; font-weight: 600; color: var(--accent);
+    }
+    .brand-name { font-family: var(--serif); font-size: 22px; font-weight: 600; line-height: 1.1; }
+    .nav-links { display: flex; align-items: center; gap: 22px; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+    .nav-links a:hover { color: var(--accent); }
+    .nav-call {
+      border: 1px solid var(--accent); color: var(--accent);
+      padding: 8px 16px; font-size: 11.5px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;
+      transition: all 0.2s ease; white-space: nowrap;
+    }
+    .nav-call:hover { background: var(--accent); color: #fcfbf8; }
+
+    .hero {
+      padding: 76px 0 60px;
+      display: grid; grid-template-columns: 1.3fr 0.7fr; gap: 48px; align-items: center;
+      border-bottom: 1px solid var(--line);
+    }
+    .eyebrow {
+      font-size: 11px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase;
+      color: var(--brass); margin-bottom: 16px;
+    }
+    h1 { font-size: clamp(42px, 5.5vw, 66px); line-height: 1.02; margin-bottom: 18px; }
+    h1 em { font-style: italic; color: var(--accent); }
+    .lead { font-size: 16px; color: var(--muted); max-width: 560px; margin-bottom: 28px; }
+    .btn-row { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 28px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 13px 24px; font-size: 12px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase;
+      border: 1px solid var(--accent); cursor: pointer; font-family: inherit; transition: all 0.2s ease;
+    }
+    .btn-primary { background: var(--accent); color: #fcfbf8; }
+    .btn-primary:hover { opacity: 0.9; }
+    .btn-ghost { background: transparent; color: var(--accent); }
+    .btn-ghost:hover { background: var(--accent-soft); }
+    .meta-strip {
+      display: flex; flex-wrap: wrap; gap: 28px;
+      padding-top: 22px; border-top: 1px solid var(--line);
+      font-size: 13px; color: var(--muted);
+    }
+    .meta-strip strong { display: block; color: var(--ink); font-size: 14px; font-weight: 600; }
+
+    .hero-emblem {
+      background: var(--paper); border: 1px solid var(--line);
+      padding: 32px; display: flex; flex-direction: column; align-items: center;
+    }
+    .hero-emblem svg { width: 100%; max-width: 240px; height: auto; }
+    .emblem-cap { margin-top: 12px; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--brass); text-align: center; }
+
+    section.band { padding: 68px 0; border-bottom: 1px solid var(--line); }
+    .sec-head { max-width: 640px; margin-bottom: 36px; }
+    .sec-head h2 { font-size: clamp(34px, 4vw, 48px); line-height: 1.06; margin-bottom: 10px; }
+    .sec-head p { color: var(--muted); font-size: 15px; }
+
+    .portal-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 28px; }
+    .panel { background: var(--paper); border: 1px solid var(--line); padding: 30px; }
+    .panel h3 { font-size: 28px; margin-bottom: 6px; }
+    .panel-sub { font-size: 13.5px; color: var(--muted); margin-bottom: 20px; }
+
+    label.field {
+      display: block; font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase;
+      color: var(--muted); margin: 14px 0 6px;
+    }
+    select, input[type="text"] {
+      width: 100%; padding: 11px 12px; border: 1px solid var(--line); background: #fff;
+      font-family: inherit; font-size: 14px; color: var(--ink);
+    }
+    select:focus, input:focus { outline: none; border-color: var(--accent); }
+    .toggle-list { display: grid; gap: 9px; margin-top: 10px; }
+    .toggle-item {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      padding: 10px 12px; border: 1px solid var(--line); background: #fff; font-size: 13.5px; cursor: pointer;
+    }
+    .toggle-left { display: flex; align-items: center; gap: 10px; }
+    .toggle-item input { width: 16px; height: 16px; accent-color: var(--accent); }
+    .toggle-price { color: var(--muted); font-size: 12.5px; font-weight: 600; white-space: nowrap; }
+
+    .estimate-box {
+      margin-top: 22px; padding: 18px 20px; background: var(--accent-soft);
+      border-left: 3px solid var(--accent); display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px;
+    }
+    .estimate-label { font-size: 11.5px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); font-weight: 700; }
+    .estimate-val { font-family: var(--serif); font-size: 38px; font-weight: 600; color: var(--accent); line-height: 1; }
+    .estimate-note { width: 100%; font-size: 12px; color: var(--muted); margin-top: 4px; }
+
+    .check-progress {
+      display: flex; justify-content: space-between; align-items: center;
+      font-size: 12px; color: var(--muted); margin-bottom: 10px; font-weight: 600;
+    }
+    .bar { height: 4px; background: #e6e2d8; margin-bottom: 18px; overflow: hidden; }
+    .bar-fill { height: 100%; background: var(--accent); width: 0%; transition: width 0.25s ease; }
+
+    .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .svc { background: var(--paper); border: 1px solid var(--line); padding: 26px; }
+    .svc h3 { font-size: 25px; margin-bottom: 8px; }
+    .svc p { font-size: 14px; color: var(--muted); }
+
+    .hours-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+    footer { padding: 36px 0 48px; font-size: 13px; color: var(--muted); }
+    .foot-row { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+
+    .mobile-bar {
+      display: none; position: fixed; bottom: 0; left: 0; right: 0; z-index: 40;
+      background: var(--accent); color: #fcfbf8; padding: 12px 18px;
+      align-items: center; justify-content: space-between; gap: 12px;
+      box-shadow: 0 -6px 20px rgba(0, 0, 0, 0.14);
+    }
+    .mobile-bar a { font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+
+    @media (max-width: 900px) {
+      .hero, .portal-grid, .services-grid, .hours-grid { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+      .mobile-bar { display: flex; }
+      .hero { padding: 48px 0 40px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .bar-fill, .btn, .nav-call { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#top">
+        <div class="monogram">WE</div>
+        <div class="brand-name">Wayne Erdman CPA Inc.</div>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#estimator">2027 Tax Packet</a>
+        <a href="#services">Services</a>
+        <a href="#credentials">Columbus Office</a>
+      </nav>
+      <a class="nav-call" href="tel:+16144420232">Call 614-442-0232</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="wrap hero">
+      <div>
+        <div class="eyebrow">Columbus, Ohio · Independent CPA Since 1990</div>
+        <h1>Clear answers for your <em>business &amp; personal</em> taxes.</h1>
+        <p class="lead">Serving Columbus families and small business owners for over 36 years. Plan your 2027 tax packet scope, gather the right documents, and request a direct callback from Wayne's office.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#estimator">Open 2027 Tax Packet</a>
+          <a class="btn btn-ghost" href="tel:+16144420232">Call 614-442-0232</a>
+        </div>
+        <div class="meta-strip">
+          <div><strong>1051 Old Henderson Rd, Suite B</strong>Columbus, OH 43220</div>
+          <div><strong>CPA Accredited 1983</strong>Ohio State Univ. '78 (Acct. &amp; Finance)</div>
+          <div><strong>OSCPA Member</strong>Free consulting with personal E-file</div>
+        </div>
+      </div>
+      <div class="hero-emblem" aria-hidden="true">
+        <svg viewBox="0 0 240 200" fill="none">
+          <rect x="20" y="18" width="200" height="164" stroke="#dad5ca" stroke-width="1" />
+          <rect x="30" y="28" width="180" height="144" stroke="#1b2a41" stroke-width="0.6" stroke-dasharray="2 3" />
+          <line x1="48" y1="62" x2="192" y2="62" stroke="#1b2a41" stroke-width="1.2" />
+          <line x1="48" y1="90" x2="146" y2="90" stroke="#8c6d42" stroke-width="1" />
+          <line x1="48" y1="114" x2="178" y2="114" stroke="#dad5ca" stroke-width="1" />
+          <line x1="48" y1="138" x2="136" y2="138" stroke="#dad5ca" stroke-width="1" />
+          <circle cx="174" cy="136" r="18" stroke="#1b2a41" stroke-width="1" fill="#e8ecf1" />
+          <path d="M167 136 L172 141 L182 130" stroke="#1b2a41" stroke-width="1.6" />
+          <text x="48" y="49" fill="#8c6d42" font-family="Plus Jakarta Sans, sans-serif" font-size="8" letter-spacing="1.8">2027 TAX PACKET</text>
+          <text x="48" y="162" fill="#57606c" font-family="Plus Jakarta Sans, sans-serif" font-size="8" letter-spacing="1.2">COLUMBUS · EST. 1990</text>
+        </svg>
+        <div class="emblem-cap">Ohio Society of CPAs · Since 1990</div>
+      </div>
+    </section>
+
+    <section class="band" id="estimator">
+      <div class="wrap">
+        <div class="sec-head">
+          <div class="eyebrow">2027 Tax Packet &amp; Intake</div>
+          <h2>Plan your filing scope before sending your records.</h2>
+          <p>Select your entity or personal filing type below for a planning estimate and checklist. Exact fees are always confirmed directly after reviewing your prior-year returns.</p>
+        </div>
+
+        <div class="portal-grid">
+          <div class="panel">
+            <h3>2027 Filing Scope Estimator</h3>
+            <p class="panel-sub">Choose your primary return and any business or advisory complexity.</p>
+
+            <label class="field" for="returnType">Primary Return Type</label>
+            <select id="returnType">
+              <option value="250">Family / Individual E-File (Federal, State &amp; Local)</option>
+              <option value="450">Sole Proprietorship / Single-Member LLC</option>
+              <option value="875">Partnership / S-Corp / C-Corp Return</option>
+              <option value="195">Business Planning &amp; Entity Selection Session</option>
+            </select>
+
+            <label class="field">Additional Complexity &amp; Support</label>
+            <div class="toggle-list">
+              <label class="toggle-item"><span class="toggle-left"><input type="checkbox" class="addon" data-label="Multiple state or city returns" value="95" /> Multiple state or Ohio municipal filings</span><span class="toggle-price">+$95</span></label>
+              <label class="toggle-item"><span class="toggle-left"><input type="checkbox" class="addon" data-label="Annual financial statements" value="240" /> Financial statement compilation</span><span class="toggle-price">+$240</span></label>
+              <label class="toggle-item"><span class="toggle-left"><input type="checkbox" class="addon" data-label="Rental or investment schedules" value="130" /> Rental property / investment schedules</span><span class="toggle-price">+$130</span></label>
+              <label class="toggle-item"><span class="toggle-left"><input type="checkbox" class="addon" data-label="Ongoing small business bookkeeping" value="295" /> Bookkeeping support (monthly est.)</span><span class="toggle-price">+$295</span></label>
+            </div>
+
+            <div class="estimate-box">
+              <div>
+                <div class="estimate-label">Planning Range</div>
+                <div class="estimate-note">Personal E-file includes complimentary year-round tax &amp; accounting consulting.</div>
+              </div>
+              <div class="estimate-val" id="estimateVal">$250</div>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h3>Tax Packet Document Checklist</h3>
+            <p class="panel-sub">Track what you have ready before dropping off, faxing, or emailing.</p>
+
+            <div class="check-progress">
+              <span id="checkCount">0 of 6 items ready</span>
+              <span id="checkPct">0%</span>
+            </div>
+            <div class="bar"><div class="bar-fill" id="barFill"></div></div>
+
+            <div class="toggle-list">
+              <label class="toggle-item"><span class="toggle-left"><input type="checkbox" class="doc" value="W-2 wage statements" /> W-2 wage statements</span></label>
+              <label class="toggle-item"><span class="toggle-left"><input type="checkbox" class="doc" value="1099 forms (NEC, INT, DIV, B, K)" /> 1099 forms (NEC, INT, DIV, brokerage)</span></label>
+              <label class="toggle-item"><span class="toggle-left"><input type="checkbox" class="doc" value="1098 mortgage interest &amp; property tax" /> 1098 mortgage interest &amp; property tax</span></label>
+              <label class="toggle-item"><span class="toggle-left"><input type="checkbox" class="doc" value="Prior-year federal, state &amp; city returns" /> Prior-year federal, state &amp; city returns</span></label>
+              <label class="toggle-item"><span class="toggle-left"><input type="checkbox" class="doc" value="Business income, expense &amp; bank summaries" /> Business income &amp; expense summary</span></label>
+              <label class="toggle-item"><span class="toggle-left"><input type="checkbox" class="doc" value="Entity documents or K-1 schedules" /> Entity docs, EIN letter, or K-1 schedules</span></label>
+            </div>
+
+            <label class="field" for="clientName">Your Name (Optional)</label>
+            <input id="clientName" type="text" placeholder="Jordan Miller" />
+
+            <label class="field" for="clientPhone">Callback Phone (Optional)</label>
+            <input id="clientPhone" type="text" placeholder="614-555-0148" />
+
+            <div class="btn-row" style="margin-top:18px; margin-bottom:0;">
+              <a class="btn btn-primary" id="mailtoBtn" href="mailto:wayne.erdman.cpa@gmail.com">Request Callback via Email</a>
+              <button type="button" class="btn btn-ghost" id="copyBtn">Copy Summary</button>
+            </div>
+            <div id="copyNote" style="font-size:12px; color:var(--accent); margin-top:8px; min-height:1.2em;"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="services">
+      <div class="wrap">
+        <div class="sec-head">
+          <div class="eyebrow">Core Practice Areas</div>
+          <h2>Decades of steady, hands-on Columbus accounting.</h2>
+        </div>
+        <div class="services-grid">
+          <article class="svc"><h3>Small Business &amp; Tax Returns</h3><p>Full support for Partnerships, LLCs, C-Corps, S-Corps, and Sole Proprietorships. Bookkeeping, financial statements, and tax returns handled carefully to cut down year-round headaches.</p></article>
+          <article class="svc"><h3>Family &amp; Individual E-File</h3><p>Federal, state, and local tax preparation for hundreds of individuals each year. Personal tax return clients receive complimentary consulting whenever questions come up.</p></article>
+          <article class="svc"><h3>Business Planning &amp; Entities</h3><p>Up-front answers to cut through filings and paperwork. We work alongside your attorney to choose the entity structure that fits your goals and saves money at tax time.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="credentials" style="border-bottom:none;">
+      <div class="wrap">
+        <div class="hours-grid">
+          <div class="panel">
+            <div class="eyebrow">Columbus Office</div>
+            <h3>1051 Old Henderson Rd, Suite B</h3>
+            <p class="panel-sub" style="margin-bottom:14px;">Columbus, OH 43220</p>
+            <p style="font-size:14.5px; margin-bottom:6px;"><strong>Phone:</strong> <a href="tel:+16144420232" style="color:var(--accent); font-weight:600;">614-442-0232</a></p>
+            <p style="font-size:14.5px; margin-bottom:6px;"><strong>Fax:</strong> 614-442-0313</p>
+            <p style="font-size:14.5px;"><strong>Email:</strong> <a href="mailto:wayne.erdman.cpa@gmail.com" style="color:var(--accent); font-weight:600;">wayne.erdman.cpa@gmail.com</a></p>
+          </div>
+          <div class="panel">
+            <div class="eyebrow">About Wayne Erdman</div>
+            <h3>Over 40 Years in Small Business Accounting</h3>
+            <p style="font-size:14.5px; color:var(--muted); margin-top:10px;">Born and raised in Columbus, Wayne earned a double major in Accounting and Finance from The Ohio State University in 1978, received his CPA accreditation in 1983, and launched his independent practice in 1990. Active member of the Ohio Society of Certified Public Accountants.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot-row">
+      <span>Wayne Erdman CPA Inc. · 1051 Old Henderson Rd, Suite B, Columbus, OH 43220</span>
+      <span>Preview concept by Savit Studio</span>
+    </div>
+  </footer>
+
+  <div class="mobile-bar">
+    <span>Wayne Erdman CPA · Columbus</span>
+    <a href="tel:+16144420232">Call 614-442-0232</a>
+  </div>
+
+  <script>
+    (function () {
+      const returnType = document.getElementById("returnType");
+      const addons = Array.from(document.querySelectorAll(".addon"));
+      const docs = Array.from(document.querySelectorAll(".doc"));
+      const estimateVal = document.getElementById("estimateVal");
+      const checkCount = document.getElementById("checkCount");
+      const checkPct = document.getElementById("checkPct");
+      const barFill = document.getElementById("barFill");
+      const mailtoBtn = document.getElementById("mailtoBtn");
+      const copyBtn = document.getElementById("copyBtn");
+      const copyNote = document.getElementById("copyNote");
+      const clientName = document.getElementById("clientName");
+      const clientPhone = document.getElementById("clientPhone");
+
+      function buildSummary() {
+        const base = Number(returnType.value);
+        const selectedAddons = addons.filter((c) => c.checked);
+        const addonTotal = selectedAddons.reduce((sum, c) => sum + Number(c.value), 0);
+        const low = base + addonTotal;
+        const high = Math.round(low * 1.25 / 5) * 5;
+        estimateVal.textContent = "$" + low + " - $" + high;
+
+        const readyDocs = docs.filter((d) => d.checked).map((d) => d.value);
+        const pct = Math.round((readyDocs.length / docs.length) * 100);
+        checkCount.textContent = readyDocs.length + " of " + docs.length + " items ready";
+        checkPct.textContent = pct + "%";
+        barFill.style.width = pct + "%";
+
+        const returnLabel = returnType.options[returnType.selectedIndex].text;
+        const nameLine = clientName.value.trim() ? "Name: " + clientName.value.trim() + "\n" : "";
+        const phoneLine = clientPhone.value.trim() ? "Phone: " + clientPhone.value.trim() + "\n" : "";
+        const addonLine = selectedAddons.length ? selectedAddons.map((c) => c.dataset.label).join(", ") : "None selected";
+        const docsLine = readyDocs.length ? readyDocs.join(", ") : "Still gathering";
+
+        const summary = nameLine + phoneLine
+          + "Return Type: " + returnLabel + "\n"
+          + "Options: " + addonLine + "\n"
+          + "Planning Range: $" + low + " to $" + high + "\n"
+          + "Documents Ready (" + readyDocs.length + "/" + docs.length + "): " + docsLine;
+
+        const subject = encodeURIComponent("2027 Tax Packet Request: " + returnLabel);
+        const body = encodeURIComponent("Hi Wayne,\n\nI filled out the 2027 tax packet checklist and would like to schedule a callback or drop-off.\n\n" + summary + "\n\nBest times to reach me:\n");
+        mailtoBtn.href = "mailto:wayne.erdman.cpa@gmail.com?subject=" + subject + "&body=" + body;
+        return summary;
+      }
+
+      [returnType, clientName, clientPhone, ...addons, ...docs].forEach((el) => {
+        el.addEventListener("change", buildSummary);
+        el.addEventListener("input", buildSummary);
+      });
+
+      copyBtn.addEventListener("click", async () => {
+        const text = buildSummary();
+        try {
+          await navigator.clipboard.writeText(text);
+          copyNote.textContent = "Summary copied. Paste it into an email or message.";
+        } catch (err) {
+          copyNote.textContent = "Press Ctrl+C to copy from the email button.";
+        }
+      });
+
+      buildSummary();
+    })();
+  </script>
+</body>
+</html>
