@@ -122,13 +122,33 @@
     .offer-price-card { border-left: 1px solid var(--line); padding-left: 40px; }
     .price-num { font-family: "Cormorant Garamond", serif; font-size: 68px; color: var(--gold-soft); line-height: 0.95; }
     .price-sub { font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); margin: 8px 0 24px; }
+    .about { padding: 20px 0 80px; }
+    .about-box {
+      border: 1px solid var(--line-subtle);
+      background: linear-gradient(135deg, rgba(19, 24, 34, 0.65), rgba(14, 17, 24, 0.92));
+      padding: 40px 44px;
+      display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 36px; align-items: center;
+    }
+    .about-box h2 { font-size: clamp(32px, 3.8vw, 44px); line-height: 1.06; margin-bottom: 14px; }
+    .about-box p { color: #c7cedb; font-size: 14.5px; margin-bottom: 16px; }
+    .about-links { display: flex; flex-wrap: wrap; gap: 10px; }
+    .about-meta { border-left: 1px solid var(--line); padding-left: 32px; display: grid; gap: 10px; font-size: 13px; }
+    .about-row { display: flex; justify-content: space-between; gap: 12px; border-bottom: 1px solid var(--line-subtle); padding-bottom: 8px; }
+    .about-row:last-child { border-bottom: none; padding-bottom: 0; }
+    .about-row span { color: var(--muted); }
+    .about-row strong { color: var(--gold-soft); text-align: right; font-weight: 600; }
+    .fade-up { animation: fadeUp 0.65s var(--ease) both; }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
     footer { padding: 36px 0 56px; border-top: 1px solid var(--line-subtle); font-size: 12.5px; color: var(--muted); }
     .footer-row { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
     @media (max-width: 960px) {
       .grid { grid-template-columns: repeat(2, 1fr); }
-      .offer-box { grid-template-columns: 1fr; padding: 34px 26px; }
-      .offer-price-card { border-left: none; border-top: 1px solid var(--line); padding-left: 0; padding-top: 28px; }
+      .offer-box, .about-box { grid-template-columns: 1fr; padding: 34px 26px; }
+      .offer-price-card, .about-meta { border-left: none; border-top: 1px solid var(--line); padding-left: 0; padding-top: 24px; }
       .nav-link { display: none; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .fade-up { animation: none; opacity: 1; transform: none; }
     }
     @media (max-width: 600px) { .grid { grid-template-columns: 1fr; } }
   </style>
@@ -142,8 +162,9 @@
       </a>
       <div class="nav-actions">
         <a class="nav-link" href="#showcase">Portfolio (28)</a>
+        <a class="nav-link" href="#about">About Savit</a>
         <a class="nav-link" href="./kit/">Template Kit ($49)</a>
-        <a class="nav-link" href="#pricing">White-Label &amp; Direct</a>
+        <a class="nav-link" href="https://savitsharma.website" target="_blank" rel="noopener">savitsharma.website</a>
         <a class="nav-cta" href="https://buy.stripe.com/7sY00kddmfpybkF15D1ck00">Book $500 Launch</a>
       </div>
     </div>
@@ -239,12 +260,36 @@
         </div>
       </div>
     </section>
+    <section class="about fade-up" id="about">
+      <div class="container">
+        <div class="about-box">
+          <div>
+            <div class="eyebrow">Built by Savit Sharma · Montreal, QC</div>
+            <h2>Direct Engineering Craft. Zero Agency Middlemen.</h2>
+            <p>I am Savit Sharma, a final-year Aerospace Engineering (Co-op) student at Concordia University (May 2027). Before launching Savit Studio, I spent 12 months at Airbus Canada replacing legacy internal spreadsheets with clean web tools, built rocket telemetry and CFD models on Space Concordia's 35 to 40 kN liquid rocket, and won Best Use of MongoDB at McGill AeroHacks 2026.</p>
+            <p>When you book a site here, you deal straight with the engineer building your code: fast mobile load times, honest pricing, and clean ownership of every file.</p>
+            <div class="about-links">
+              <a class="btn btn-primary" href="https://savitsharma.website" target="_blank" rel="noopener">Visit savitsharma.website</a>
+              <a class="btn btn-ghost" href="https://savit-eacc.github.io/aerospace-studio/" target="_blank" rel="noopener">Engineering Workbench</a>
+            </div>
+          </div>
+          <div class="about-meta">
+            <div class="about-row"><span>Location</span><strong>Montreal, QC (EST)</strong></div>
+            <div class="about-row"><span>Experience</span><strong>Airbus Canada A220 (12 mo)</strong></div>
+            <div class="about-row"><span>Direct Phone</span><strong>+1 438-855-8644</strong></div>
+            <div class="about-row"><span>Web Inquiries</span><strong><a href="mailto:savit.1729@gmail.com">savit.1729@gmail.com</a></strong></div>
+            <div class="about-row"><span>Engineering</span><strong><a href="mailto:savitsharma19@gmail.com">savitsharma19@gmail.com</a></strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
   </main>
 
   <footer>
     <div class="container footer-row">
-      <span>Savit Studio · Interactive redesign concepts built for real local businesses</span>
-      <span>Contact: <a href="mailto:savit.1729@gmail.com" style="color:var(--gold-soft);">savit.1729@gmail.com</a></span>
+      <span>Savit Studio by Savit Sharma · <a href="https://savitsharma.website" target="_blank" rel="noopener" style="color:var(--gold-soft);">savitsharma.website</a> · <a href="https://savit-eacc.github.io/aerospace-studio/" target="_blank" rel="noopener" style="color:var(--gold-soft);">Engineering Workbench</a></span>
+      <span>Contact: <a href="mailto:savit.1729@gmail.com" style="color:var(--gold-soft);">savit.1729@gmail.com</a> · +1 438-855-8644</span>
     </div>
   </footer>
 
